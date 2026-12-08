@@ -1,0 +1,291 @@
+2026-11-01 07:49:54.3137|ERROR|Index_Cust|Input string was not in a correct format.
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:49:56.6802|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:50:07.4977|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 07:50:22.9548|INFO|login|Login Page Start.
+2026-11-01 07:50:24.7983|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-11-01 07:50:25.2629|INFO|login|Login successfully------------GTT01
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:51:44.6141|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-01 07:51:44.6516|INFO|_Default|default page postback
+2026-11-01 07:52:00.1242|ERROR|_Default|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-01 07:52:06.6406|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:52:06.6406|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-01 07:52:06.6406|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-01 07:52:06.6491|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:52:06.6491|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:52:06.6491|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:52:06.6491|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:53:25.0424|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|File Name: 
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 07:53:27.9262|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 07:53:38.0605|INFO|login|Login Page Start.
+2026-11-01 07:53:38.3931|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-01 07:53:38.6041|INFO|login|Login successfully------------admin
+2026-11-01 07:56:43.9040|ERROR|Winner_log|Object reference not set to an instance of an object.
+2026-11-01 07:56:43.9519|ERROR|intimationletter|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 07:57:43.1398|INFO|Winner_log|Sending email for Lot Approval Confirmation for RS01-Nozzle forgings Var 01
+2026-11-01 07:58:25.2367|ERROR|Winner_log|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 08:04:25.8396|ERROR|intimationletter|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 08:14:33.8309|ERROR|intimationletter|The process cannot access the file 'D:\Globaleauction\SIgnalRBHEL\TempPDF\Intimation_Letter_EventNo_000730_RS01.pdf' because it is being used by another process.
+2026-11-01 08:14:44.6015|ERROR|intimationletter|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 08:17:03.7999|ERROR|intimationletter|The process cannot access the file 'D:\Globaleauction\SIgnalRBHEL\TempPDF\Intimation_Letter_EventNo_000730_RS01.pdf' because it is being used by another process.
+2026-11-01 08:17:09.0488|ERROR|intimationletter|The process cannot access the file 'D:\Globaleauction\SIgnalRBHEL\TempPDF\Intimation_Letter_EventNo_000730_RS01.pdf' because it is being used by another process.
+2026-11-01 08:17:14.2025|ERROR|intimationletter|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 08:19:34.2067|ERROR|intimationletter|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.46:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-01 12:03:30.1952|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:03:30.2336|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:03:47.4423|INFO|login|Login Page Start.
+2026-11-01 12:03:48.1774|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-11-01 12:03:48.3639|INFO|login|Login successfully------------GTT01
+2026-11-01 12:04:27.2985|ERROR|Index_Cust|Input string was not in a correct format.
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:04:27.9571|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:04:42.1890|INFO|login|Login Page Start.
+2026-11-01 12:04:45.6668|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-01 12:04:45.8675|INFO|login|Login successfully------------admin
+2026-11-01 12:04:46.6168|ERROR|login|Thread was being aborted.
+2026-11-01 12:10:13.8517|ERROR|AppDetails|Thread was being aborted.
+2026-11-01 12:10:14.2192|ERROR|AppDetails|Thread was being aborted.
+2026-11-01 12:10:14.5392|ERROR|AppDetails|Thread was being aborted.
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(37): error CS0103: The name 'Label3' does not exist in the current context
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:15:12.3117|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.GetCompiledType(VirtualPath virtualPath)
+   at System.Web.Script.Services.WebServiceData.GetWebServiceData(HttpContext context, String virtualPath, Boolean failIfNoData, Boolean pageMethods, Boolean inlineScript)
+   at System.Web.Handlers.ScriptModule.OnPostAcquireRequestState(Object sender, EventArgs eventArgs)
+   at System.Web.HttpApplication.SyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(37): error CS0103: The name 'Label3' does not exist in the current context
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:15:12.7405|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.PostProcessFoundBuildResult(BuildResult result, Boolean keyFromVPP, VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetBuildResultFromCacheInternal(String cacheKey, Boolean keyFromVPP, VirtualPath virtualPath, Int64 hashCode, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultFromCacheInternal(VirtualPath virtualPath, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(37): error CS0103: The name 'Label3' does not exist in the current context
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:15:12.7729|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.PostProcessFoundBuildResult(BuildResult result, Boolean keyFromVPP, VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetBuildResultFromCacheInternal(String cacheKey, Boolean keyFromVPP, VirtualPath virtualPath, Int64 hashCode, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultFromCacheInternal(VirtualPath virtualPath, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(37): error CS0103: The name 'Label3' does not exist in the current context
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:15:12.8532|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.PostProcessFoundBuildResult(BuildResult result, Boolean keyFromVPP, VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetBuildResultFromCacheInternal(String cacheKey, Boolean keyFromVPP, VirtualPath virtualPath, Int64 hashCode, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultFromCacheInternal(VirtualPath virtualPath, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:17:59.1836|INFO|_Default|default page postback
+2026-11-01 12:18:45.3608|ERROR|Index_Cust|A transport-level error has occurred when receiving results from the server. (provider: TCP Provider, error: 0 - The semaphore timeout period has expired.)System.ComponentModel.Win32Exception (0x80004005): The semaphore timeout period has expired
+2026-11-01 12:19:00.8223|ERROR|InvigilatorPage|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-01 12:25:27.0102|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:25:27.0102|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(48): error CS0103: The name 'lblEvent' does not exist in the current context
+2026-11-01 12:25:27.0102|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:25:27.0102|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:25:27.0102|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:25:27.0248|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:25:27.0248|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\Inspection.aspx.cs(48): error CS0103: The name 'lblEvent' does not exist in the current context
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|File Name: 
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Method Name: 
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Line Number: 0
+2026-11-01 12:25:53.9401|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-01 12:33:27.5321|ERROR|Inspection|Input string was not in a correct format.
+2026-11-01 13:40:22.4513|ERROR|Inspection|Input string was not in a correct format.

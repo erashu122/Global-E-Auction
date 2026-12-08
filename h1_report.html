@@ -1,0 +1,175 @@
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>{{eventname}} - Auction Report</title>
+</head>
+<body style="font-family: Arial; font-size: 8px; color: #1f2937; border: 1px solid #000;">
+    <table width="100%" cellpadding="0" cellspacing="0"
+           style="width:100%; border-collapse:collapse;">
+        <tr>
+
+            <!-- LEFT LOGO -->
+            <td width="20%"
+                style="width:20%; text-align:left; vertical-align:top; padding:10px 0 0 20px;">
+
+                <table cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td>
+                            <img src="~/resources/images/logo.png"
+                                 width="60"
+                                 height="60" />
+
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+
+            <!-- CENTER -->
+            <td width="60%"
+                style="width:60%; text-align:center; vertical-align:top;">
+
+                <p style="margin: 0 0 2px 0; padding: 0; font-family: 'Times New Roman'; font-size: 8px; font-weight: bold; color: #ff0000;">
+                    Confidential
+                </p>
+
+                <p style="margin: 0 0 2px 0; padding: 0; font-family: 'Times New Roman'; font-size: 8px; font-weight: bold; color: #008000;">
+                    Global E Auction Pvt Ltd
+                </p>
+
+                <p style="margin:0 0 2px 0;
+                  padding:0;
+                  font-family:'Times New Roman';
+                  font-size:8px;
+                  color:#000000;">
+                    “This is a proprietary document of Global E-Auctions and E-Procurement”
+                </p>
+
+                <p style="margin:0 0 2px 0;
+                  padding:0;
+                  font-family:'Times New Roman';
+                  font-size:8px;
+                  color:#000000;">
+                    Write to us at:
+                    <span style="color:#0000ff;">
+                        operation@global-eauction.com
+                    </span>
+                </p>
+
+                <p style="margin: 0; padding: 0; font-family: 'Times New Roman'; font-size: 8px; font-weight: bold; color: #008000;">
+                    Web:
+                    <span style="color:#0000ff;
+                         text-decoration:underline;">
+                        https://bhel.globaleauction.com/
+                    </span>
+                </p>
+
+                <p style="margin:20px 0 0 0;
+                  padding:0;
+                  font-family:'Times New Roman';
+                  font-size:10px;
+                  font-weight:bold;
+                  color:#0070c0;
+                  text-decoration:underline;">
+                    AUCTION REPORT
+                </p>
+
+            </td>
+
+            <!-- RIGHT LOGO -->
+            <td width="20%"
+                style="width:20%; text-align:right; vertical-align:top; padding:20px 20px 0 0;">
+
+                <table cellpadding="0" cellspacing="0" align="right">
+                    <tr>
+                        <td>
+                            <img src="~/img/bhel.png"
+                                 width="60"
+                                 height="60" />
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+
+        </tr>
+    </table>
+    <!-- HEADER -->
+    <table width="100%" cellspacing="0" style="width: 100%;margin-top:25px">
+        <tr>
+            <td bgcolor="#164b75" style="font-family: 'Times New Roman'; background-color: #164b75; padding-top: 16px; padding-right: 20px; padding-bottom: 16px; padding-left: 20px;">
+                <p style="font-size: 12px; font-family: 'Times New Roman'; color: #ffffff; margin-top: 3px; margin-right: 0px; margin-bottom: 3px; margin-left: 0px;"><b>Organization:</b> {{organization}}</p>
+                <p style="font-size: 12px; font-family: 'Times New Roman'; color: #ffffff; margin-top: 3px; margin-right: 0px; margin-bottom: 3px; margin-left: 0px;"><b>Event:</b> {{eventname}}</p>
+                <p style="font-size: 11px; font-family: 'Times New Roman'; color: #ffffff; margin-top: 6px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; "><b>Event type: </b><span style="background-color: #e8f1f8; color: #123b63; font-weight: bold;">&#160;{{eventtype}}&#160;</span></p>
+            </td>
+        </tr>
+    </table>
+
+    <p style="font-size: 8px; margin-top: 0px; margin-bottom: 0px;">&#160;</p>
+    <!-- SUMMARY CARDS -->
+    <table width="100%" cellspacing="0" style="width: 100%;">
+        <tr>
+            <td width="23.5%" style="width: 23.5%; border: 1px solid #d7e0e8; padding-top: 10px; padding-right: 12px; padding-bottom: 10px; padding-left: 12px;">
+                <p style="font-size: 9px; font-weight: bold; color: #64748b; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">BID STARTED AT :</p>
+                <p style="font-size: 13px; font-weight: bold; color: #1f2937; margin-top: 4px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">{{start}}</p>
+            </td>
+            <td width="2%" style="width: 2%; border: 0px;">&#160;</td>
+            <td width="23.5%" style="width: 23.5%; border: 1px solid #d7e0e8; padding-top: 10px; padding-right: 12px; padding-bottom: 10px; padding-left: 12px;">
+                <p style="font-size: 9px; font-weight: bold; color: #64748b; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">BID ENDED AT :</p>
+                <p style="font-size: 13px; font-weight: bold; color: #1f2937; margin-top: 4px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">{{end}}</p>
+            </td>
+            <td width="2%" style="width: 2%; border: 0px;">&#160;</td>
+            <td width="23.5%" style="width: 23.5%; border: 1px solid #d7e0e8; padding-top: 10px; padding-right: 12px; padding-bottom: 10px; padding-left: 12px;">
+                <p style="font-size: 9px; font-weight: bold; color: #64748b; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">NO OF ITEMS :</p>
+                <p style="font-size: 13px; font-weight: bold; color: #1f2937; margin-top: 4px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">{{itemcount}}</p>
+            </td>
+            <td width="2%" style="width: 2%; border: 0px;">&#160;</td>
+            <td width="23.5%" style="width: 23.5%; border: 1px solid #d7e0e8; padding-top: 10px; padding-right: 12px; padding-bottom: 10px; padding-left: 12px;">
+                <p style="font-size: 9px; font-weight: bold; color: #64748b; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">REPORT TYPE</p>
+                <p style="font-size: 13px; font-weight: bold; color: #1f2937; margin-top: 4px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">H1</p>
+            </td>
+        </tr>
+    </table>
+
+    <p style="font-size: 8px; margin-top: 0px; margin-bottom: 0px;">&#160;</p>
+    <!-- SECTION TITLE -->
+    <table width="100%" cellspacing="0" style="width: 100%;">
+        <tr>
+            <td bgcolor="#eef5fb" style="background-color: #eef5fb; border: 1px solid #d7e0e8; padding-top: 10px; padding-right: 14px; padding-bottom: 10px; padding-left: 14px;">
+                <p style="font-size: 14px; font-family: 'Times New Roman'; font-weight: bold; color: #123b63; margin-top: 0px; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;">H1 Report</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- DATA TABLE (widths are set on each cell; no colgroup) -->
+    <table width="100%" cellspacing="0" style="width: 100%; border: 2px solid #123b63;">
+        <thead>
+            <tr>
+                <th width="4%" style="border: 1px solid #ffffff; width: 4%;  background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">SL No.</th>
+                <th width="8%" style="border: 1px solid #ffffff; width: 8%;  background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Auction No.</th>
+                <th width="17%" style="border: 1px solid #ffffff; width: 17%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Item Description</th>
+                <th width="5%" style="border: 1px solid #ffffff; width: 5%;  background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Qty</th>
+                <th width="5%" style="border: 1px solid #ffffff; width: 5%;  background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">UOM</th>
+                <th width="10%" style="border: 1px solid #ffffff; width: 10%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Start Bid/Unit(Rs.)</th>
+                <th width="10%" style="border: 1px solid #ffffff; width: 10%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Highest Bid/Unit(Rs.)</th>
+                <th width="12%" style="border: 1px solid #ffffff; width: 12%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Company</th>
+                <th width="9%" style="border: 1px solid #ffffff; width: 9%;  background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Contact</th>
+                <th width="10%" style="border: 1px solid #ffffff; width: 10%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Email</th>
+                <th width="10%" style="border: 1px solid #ffffff; width: 10%; background-color: #123b63; color: #ffffff; font-size: 8px; font-weight: bold; padding-top: 8px; padding-right: 5px; padding-bottom: 8px; padding-left: 5px; text-align: left;">Status Confirmation</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{H1Reportbody}}
+        </tbody>
+    </table>
+    <p>Our Reference Websites:-</p>
+    <p>
+        <a href="https://globaleauction.com">https://globaleauction.com</a> <span style="margin-left: 50px;">: For All Type of e-Auctions</span><br>
+        <a href="https://bhel.globaleauction.com">https://bhel.globaleauction.com</a> <span style="margin-left: 50px;">: For All Type of e-Auctions</span>
+        <br /><a href="https://globaleauctions.in">https://globaleauctions.in</a> <span style="margin-left: 50px;">: For Logistics and Bank e-Auctions</span>
+    </p>
+
+    <p style="text-align: center;"><em> *Note: This is a computer generated report and doesn't require signature</em></p>
+
+</body>
+</html>

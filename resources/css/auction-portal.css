@@ -1,0 +1,438 @@
+﻿body:is(.auction-portal, .auction-public, .auction-standalone) {
+    --portal-ink: #1b3043;
+    --portal-muted: #425669;
+    --portal-accent: #243f58;
+    --portal-border: #bacbd7;
+    --portal-canvas: #dce6ed;
+    --portal-surface: #eaf0f4;
+    --portal-field: #f0f4f7;
+    --portal-active: #d6e5ef;
+    --portal-control-border: #728899;
+    background: var(--portal-canvas);
+    color: var(--portal-ink);
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.auction-shell > #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+    height: auto;
+    min-height: 76px;
+    border-top: 3px solid #264a77;
+    padding: 12px clamp(18px, 4vw, 60px);
+    border-bottom: 1px solid var(--portal-border) !important;
+    background: var(--portal-surface);
+}
+
+.auction-shell #header #logo, .auction-shell #header ul#user {
+    float: none;
+    margin: 0;
+}
+
+.auction-shell #header #logo h1 { margin: 0; }
+
+.auction-shell #header #logo a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--portal-ink) !important;
+    font-size: clamp(1rem, 2vw, 1.23rem);
+    font-weight: 700;
+}
+
+.auction-shell #header #logo img { height: 42px !important; }
+.auction-shell #header #header-inner { display: none; }
+
+.auction-shell #header ul#user {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.auction-shell #header .portal-account-name { margin: 0; color: var(--portal-muted); font-size: .8125rem; }
+.auction-shell #header .portal-account a { color: var(--portal-accent) !important; }
+.auction-shell #header ul#user li a { font-size: .875rem; }
+.auction-shell #header ul#user i { font-size: 1rem; }
+
+.auction-shell > #content {
+    flex: 1 0 auto;
+    box-sizing: border-box;
+    background: none;
+    width: 100%;
+    max-width: 1680px;
+    min-height: 0 !important;
+    margin: 0 auto;
+    padding: 24px clamp(16px, 3vw, 48px) 40px;
+    overflow: visible;
+}
+
+.auction-shell #content > #left {
+    position: relative;
+    width: auto;
+    height: auto;
+    border-radius: 15px;
+    border: 1px solid var(--portal-border);
+    background: var(--portal-surface);
+}
+
+
+
+.auction-shell #content > #right {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+.auction-shell #content #left #menu {
+    width: auto;
+    margin: 12px;
+    padding: 0;
+}
+
+.auction-shell #content #left #menu h6, .auction-shell #content #left #menu h6.selected {
+    margin: 4px 0;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+}
+
+.auction-shell #content #left #menu h6 a, .auction-shell #content #left #menu h6.selected a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: transparent;
+    color: #334155;
+    font: 650 .9375rem/1.35 "Segoe UI", system-ui, sans-serif;
+}
+
+.auction-shell #content #left #menu h6.selected a, .auction-shell #content #left #menu h6 a:hover { background: var(--portal-active); }
+.auction-shell #content #left #menu h6 span { padding: 0; background: none; }
+
+.auction-shell #content #left #menu ul {
+    margin: 4px 0 8px;
+    padding: 0;
+    border: 0;
+    background: none;
+}
+
+.auction-shell #content #left #menu li, .auction-shell #content #left #menu li.last, .auction-shell #content #left #menu li ul li,
+.auction-shell #content #left #menu li.collapsible, .auction-shell #content #left #menu li.selected {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+}
+
+.auction-shell #content #left #menu li a, .auction-shell #content #left #menu li.collapsible a,
+.auction-shell #content #left #menu li.collapsible a.plus, .auction-shell #content #left #menu li.collapsible a.minus,
+.auction-shell #content #left #menu li.collapsible ul li a {
+    display: block;
+    float: none;
+    height: auto;
+    margin: 0;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    color: #475569;
+    font: 500 .875rem/1.4 "Segoe UI", system-ui, sans-serif;
+}
+
+.auction-shell #content #left #menu li ul li a, .auction-shell #content #left #menu li.collapsible ul li a { padding-left: 24px; }
+.auction-shell #content #left #menu li.selected a, .auction-shell #content #left #menu li a:hover,
+.auction-shell #content #left #menu li.collapsible a:hover { background: var(--portal-active); color: var(--portal-accent); }
+.auction-shell #content #left #menu li ul.expand { display: block; }
+.auction-shell #content #left #menu li a.plus::after { content: "+"; float: right; }
+.auction-shell #content #left #menu li a.minus::after { content: "−"; float: right; }
+.auction-shell #content #left #menu li.selected > a { box-shadow: inset 3px 0 #b78234; }
+
+.auction-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.auction-shell > #content:has(> #left):has(> #right) {
+    display: grid;
+    grid-template-columns: clamp(184px, 18vw, 246px) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+.auction-shell #content > #right { min-width: 0; }
+
+.portal-account {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 7px 14px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.auction-shell #header ul#user {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.auction-shell #header ul#user :is(li.first, li.last) { float: none; padding: 0; border: 0; }
+.auction-shell #header ul#user li a {
+    display: flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 5px 10px;
+    border: 1px solid var(--portal-border);
+    border-radius: 7px;
+}
+.auction-shell #header ul#user li a:hover { background: var(--portal-active); text-decoration: none; }
+
+.auction-shell #right .box {
+    border: 1px solid var(--portal-border);
+    border-radius: 12px;
+    background: var(--portal-surface);
+    box-shadow: 0 2px 4px rgba(30, 41, 59, .04);
+}
+.auction-shell #right .box div.title,
+.auction-public #content .box div.title { border-color: transparent; background: var(--portal-accent); }
+.auction-shell #right .box div.title :is(h2, h3, h4, h5, h6),
+.auction-public #content .box div.title :is(h2, h3, h4, h5, h6) { color: #fff; }
+.auction-shell #right .box table th { background-color: var(--portal-active); color: var(--portal-ink); }
+.auction-shell #right .box table td { border-color: var(--portal-border); }
+
+.auction-shell #right .box .title:has(> .links) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.auction-shell #right .box .title > .links {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.auction-shell #right .form > .fields {
+    container-type: inline-size;
+}
+
+.auction-shell #right .form .fields .field {
+    height: auto;
+    overflow: visible;
+    display: flow-root;
+}
+
+.auction-shell #right .form .fields .field > .label {
+    position: static;
+    display: block;
+    padding: 6px 12px 6px 0;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.auction-shell #right .form .fields .field > .label label {
+    color: var(--portal-ink);
+    font-size: .9375rem;
+    line-height: 1.4;
+}
+
+.auction-shell #right .form .fields .field :is(input:not([type]), input[type="text"], input[type="password"], input[type="number"], input[type="email"], select, textarea) {
+    min-height: 2.25rem;
+    border: 1px solid var(--portal-control-border);
+    border-radius: 4px;
+    background-color: var(--portal-field);
+    color: var(--portal-ink);
+    font: inherit;
+}
+
+.auction-shell #right .form .fields .field :is(input, textarea)::placeholder {
+    color: var(--portal-muted);
+    opacity: 1;
+}
+
+.auction-shell #right .form .fields .field .portal-select-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px 12px;
+}
+
+.auction-shell #right .form .fields .field .portal-select-group > select {
+    flex: 0 1 15rem;
+    min-width: 0;
+}
+
+.auction-shell #right .form .fields .field .portal-select-group > span {
+    flex: 0 0 100%;
+}
+
+.auction-shell #right .form .fields .field:has(> .label):not(.row, .box-left .field, .box-right .field) {
+    display: grid;
+    grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr);
+    align-items: start;
+}
+
+.auction-shell #right .form .fields .field:not(.row) > .label ~ * {
+    grid-column: 2;
+    min-width: 0;
+}
+
+.auction-shell #right .form .fields .field.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: 6px;
+}
+
+.auction-shell #right .form .fields .field :is(.input, .select, .textarea, .checkboxes, .radios) {
+    float: none;
+    margin-inline-start: 0;
+    min-width: 0;
+}
+
+.auction-shell #right .form .fields .field :is(input, select, textarea, iframe) {
+    max-width: 100%;
+}
+
+.auction-shell #right .form .fields .field .input input.date {
+    max-width: calc(100% - 32px);
+}
+
+.auction-shell #right .form .fields .field .textarea-editor {
+    overflow-x: auto;
+}
+
+.auction-shell #right .portal-split-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.auction-shell #right .portal-split-form > .fields {
+    flex: 3 1 32rem;
+    min-width: 0;
+}
+
+.auction-shell #right .portal-related-panel {
+    flex: 2 1 22rem;
+    min-width: 0;
+    border: 1px solid var(--portal-border);
+    border-radius: 8px;
+    overflow: auto;
+}
+
+.auction-shell #right .form .fields .field .portal-upload {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+}
+
+.auction-shell #right .form .fields .field .portal-upload > input[type="file"] {
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.auction-shell #right .form .fields .field .portal-upload > a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.auction-shell #right .portal-upload-action {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: var(--portal-accent);
+    color: #fff;
+}
+
+.auction-shell input[type="file"], .auction-public input[type="file"] {
+    max-width: 100%;
+}
+
+@container (max-width: 680px) {
+    .auction-shell #right .form .fields .field:has(> .label):not(.row, .box-left .field, .box-right .field) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .auction-shell #right .form .fields .field:not(.row) > .label ~ * {
+        grid-column: 1;
+    }
+
+    .auction-shell #right .form .fields .field.row > div {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+        padding-inline: 0;
+    }
+
+    .auction-shell #right .form .fields .buttons {
+        margin-inline-start: 0;
+    }
+}
+
+.auction-shell :is(a, button, input, select, textarea, video):focus-visible {
+    outline: 2px solid #345c8d;
+    outline-offset: 2px;
+}
+
+.auction-shell > #footer {
+    margin-top: auto;
+    border-top: 1px solid var(--portal-border);
+    background: var(--portal-surface);
+}
+.auction-shell > #footer p { color: #334155; font-size: .8125rem; }
+.auction-shell > #footer a { color: var(--portal-accent) !important; }
+
+.auction-public .header-body,
+.auction-public > #header {
+    background-color: var(--portal-surface);
+    border-bottom-color: var(--portal-border) !important;
+}
+.auction-public > .body { background-color: var(--portal-canvas); }
+.auction-public #header .header-nav-main nav > ul > li > a.active { color: var(--portal-accent); }
+.auction-public #footer { border-top: 3px solid #b78234; }
+.auction-public #content { background-image: none; }
+.auction-public #content .box {
+    border-radius: 12px;
+    background-color: var(--portal-surface);
+}
+
+.auction-standalone :is(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid #345c8d;
+    outline-offset: 2px;
+}
+
+@media (max-width: 850px) {
+    .auction-shell > #header { flex-wrap: wrap; }
+    .portal-account { justify-content: flex-start; }
+    .auction-shell > #content:has(> #left):has(> #right) {
+        grid-template-columns: 170px minmax(0, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .auction-shell > #header { padding: 10px 14px; }
+    .auction-shell > #content { padding: 14px 12px 28px; }
+    .auction-shell > #content:has(> #left):has(> #right) { grid-template-columns: minmax(0, 1fr); }
+    .auction-shell #content > #left:has(.sidenav) { border: 0; background: transparent; overflow: visible; }
+    .auction-shell #content > #right { overflow-x: auto; }
+    .auction-shell #content #left :is(.OpenButton, .Closebtn) {
+        min-height: 42px;
+        padding: 5px 12px;
+        border: 0 !important;
+        border-radius: 8px !important;
+        background: var(--portal-accent) !important;
+        color: #fff;
+    }
+    .auction-shell #content #left .OpenButton { margin: 0; }
+    .auction-shell #content #left .Closebtn { margin: 8px 12px 0 auto; }
+    .auction-shell #content #left .sidenav { z-index: 20; background: var(--portal-surface); overflow-y: auto; }
+}

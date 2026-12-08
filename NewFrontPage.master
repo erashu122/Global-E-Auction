@@ -1,0 +1,525 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="NewFrontPage.master.cs" Inherits="NewFrontPage" ClientIDMode="Static" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <title>Global E-Auction</title>
+    <meta name="keywords" content="HTML5 Template" />
+    <meta name="description" content="Porto - Responsive HTML5 Template"/>
+    <meta name="author" content="okler.net"/>
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png"/>
+    <!-- ✅ Viewport Meta Tag (must come first) -->
+     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+    
+    <!-- ✅ Google Fonts (early for text styling) -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light%7CPlayfair+Display:400&display=swap" rel="stylesheet" type="text/css" />
+    
+    <!-- ✅ Core Bootstrap CSS -->
+    <link rel="stylesheet" href="style/vendor/bootstrap/css/bootstrap-5.3.6.min.css" />
+    
+    <!-- ✅ Vendor CSS -->
+    <link rel="stylesheet" href="style/vendor/fontawesome-free/css/all.min.css" />
+    <link rel="stylesheet" href="style/vendor/animate/animate.compat.css" />
+    <link rel="stylesheet" href="style/vendor/simple-line-icons/css/simple-line-icons.min.css" />
+    <link rel="stylesheet" href="style/vendor/owl.carousel/assets/owl.carousel.min.css" />
+    <link rel="stylesheet" href="style/vendor/owl.carousel/assets/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="style/vendor/magnific-popup/magnific-popup.min.css" />
+    
+    <!-- ✅ Theme/Core Styles -->
+    <link rel="stylesheet" href="style/css/theme.css" />
+    <link rel="stylesheet" href="style/css/theme-elements.css" />
+    <link rel="stylesheet" href="style/css/theme-blog.css" />
+    <link rel="stylesheet" href="style/css/theme-shop.css" />
+    <link rel="stylesheet" href="style/css/skins/skin-corporate-3.css" />
+    
+    <!-- ✅ Custom CSS (last to allow overrides) -->
+    <link rel="stylesheet" href="style/css/custom.css" />
+    <link rel="stylesheet" href="resources/css/auction-portal.css?v=4" />
+    
+    <!-- ✅ Modernizr (must be before other scripts if feature-detecting) -->
+    <script src="style/vendor/modernizr/modernizr.min.js"></script>
+    
+    <!-- ✅ Core JS libraries -->
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+    <script src="resources/scripts/jquery-ui-1.14.1.min.js"></script>
+    
+    <!-- ✅ Bootstrap JS Bundle (includes Popper) -->
+    <script src="style/vendor/bootstrap/js/bootstrap-5.3.6.bundle.min.js"></script>
+    
+    <!-- ✅ Project-specific JS -->
+    <!-- <script src="style/master/style-switcher/style.switcher.localstorage.js"></script> -->
+
+    <script>
+        window.trustedTypes.createPolicy('default', {
+            createHTML: input => input
+        });
+    </script>
+    <style>
+        .button {
+            background-color: #808a37;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+        ::-webkit-scrollbar {
+                width: 8px;
+            }
+
+            .blinking-button {
+                padding: 8px 35px;
+                border-radius: 48px 0px;
+                border: 0px solid #6C8003;
+            }
+
+            @keyframes blink {
+                0%, 100% {
+                    background-color: #3F06FF;
+                }
+
+                50% {
+                    background-color: #8EDDBE;
+                }
+            }
+
+            .blinking-button {
+                background-color: #8EDDBE;
+                color: white;
+                animation: blink 1s linear infinite;
+            }
+
+            @media (min-width: 1200px) {
+                .container,.container-lg,.container-md,.container-sm,.container-xl {
+                    max-width: 1280px;
+                }
+            }
+    </style>
+    <script>
+        function OpenBook() {
+            bookPop.style.display = "block";
+        }
+        function closeBook() {
+            bookPop.style.display = "none";
+        }
+    </script>
+    <script>
+
+        function getCookie1(cname) {
+            var name = cname + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1);
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+    </script>
+    <script>
+        window.onbeforeunload = function (evt) {
+            alert('are you sure to close the browser?');
+        }
+    </script>
+    <style>
+        .hide {
+            display: none;
+        }
+
+        .menu-links .nav > li > a {
+            padding: 10px 15px !important;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body class="auction-public">
+    <div id='bookPop' style="width: 100%; height: 100%; background: rgba(255,255,255,0.5); display: none; position: absolute; z-index: 999999;">
+        <div style="width: 70%; margin-top: 150px; margin-left: 15%; margin-right: 15%; background: white;">
+            <img src="style/img/slides/slide3.jpg" style="width: 100%; padding: 20px;" />
+            <a href="javascript:closeBook()">Close</a>
+        </div>
+    </div>
+    <asp:Label ID="lblApp" runat="server" Visible="false"></asp:Label>
+     <asp:Label ID="lblUserId" runat="server" style="visibility:hidden;" Text="01">0</asp:Label>
+    <script>
+        function getCookie(cname) {
+            return document.getElementById('<%= lblUserId.ClientID%>').innerHTML;
+        }
+    </script>
+    <div class="body">
+        <header id="header" data-plugin-options="{'stickyEnabled': true, 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': true, 'stickyStartAt': 148, 'stickySetTop': '-148px', 'stickyChangeLogo': true}">
+            <div class="header-body border-color-primary border-top-0 box-shadow-none">
+                <div class="header-top header-top-default border-bottom-0 border-top-0" style="display: none">
+                    <div class="container" style="padding:0!important">
+                        <div class="header-row py-2">
+                            <div class="header-column justify-content-start">
+                                <div class="header-row">
+                                    <nav class="header-nav-top">
+                                        <ul class="nav nav-pills text-uppercase text-2">
+                                            <li class="nav-item nav-item-anim-icon">
+                                                <a href="#" id="panIP" style="padding-top: 0px;" data-box="login">Your IP : <b><%: Request.ServerVariables["HTTP_X_FORWARDED_FOR"] ?? Request.UserHostAddress %></b></a>
+                                            </li>
+                                            <!--<li class="nav-item nav-item-anim-icon"> <a class="nav-link" href="contact-us.html"><i class="fas fa-angle-right"></i> Contact Us</a> </li>-->
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <div class="header-column justify-content-end">
+                                <div class="header-row">
+                                    <ul class="header-social-icons social-icons d-none d-sm-block social-icons-clean">
+                                        <li class="social-icons-facebook" style="padding: 0px 10px; border-right: 1px solid #000000;"><a href="#" target="_blank"  rel="noopener noreferrer" title="">Login</a></li>
+                                        <li class="social-icons-twitter" style="padding: 0px 10px; border-left: 1px solid #000000;"><a href="#" target="_blank"  rel="noopener noreferrer" title="">Register</li>
+                                        <!--<li class="social-icons-linkedin"><a href="https://www.linkedin.com/" target="_blank"  rel="noopener noreferrer" title="Linkedin"><i class="fab fa-linkedin-in"></i></a></li>-->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-container container z-index-2"><a href="#" target="_blank"  rel="noopener noreferrer" title="">
+                    </a><div class="header-row py-2"><a href="#" target="_blank"  rel="noopener noreferrer" title="">
+                        </a><div class="header-column"><a href="#" target="_blank"  rel="noopener noreferrer" title="">
+                            </a><div class="header-row"><a href="#" target="_blank"  rel="noopener noreferrer" title="">
+
+                                </a><div class="header-logo header-logo-sticky-change" style="width: 360px; height: 65px;"><a href="#" target="_blank"  rel="noopener noreferrer" title="">
+                                    </a><a href="default.aspx">
+                                        <img class="header-logo-sticky opacity-0" alt="Porto" height="65" data-sticky-width="" data-sticky-height="" data-sticky-top="" src="style/img/logo.png" style="top: 0px; height: 65px;">
+                                        <img class="header-logo-non-sticky opacity-0" alt="Porto" src="style/img/logo.png" style="height: 65px; top: 0px;">
+
+                                    </a>
+
+                                </div>
+                                <!--<h3 style="margin-left: 15px;margin-top: 15px;text-transform:none;color:#2b8009">Global E-Auction</h3>-->
+                            </div>
+
+                        </div>
+                        <div class="header-column justify-content-end">
+                            <div class="header-row">
+                                <ul class="header-extra-info d-flex align-items-center">
+                                    <li>
+                                        <div class="header-extra-info-icon">
+                                            <i class="fab fa-whatsapp text-color-primary text-4 position-relative bottom-1"></i>
+                                        </div>
+                                        <div class="header-extra-info-text">
+                                            <strong>+91-11-47087983</strong>
+                                            <strong>+91-9667739997, +91-9717894635</strong>
+                                            <strong><a href="mailto:globaleauctionteam@gmail.com">globaleauctionteam@gmail.com</a></strong>
+                                        </div>
+                                    </li>
+                                    <div style="padding-left: 130px;" class="pad-custm">
+                                        <div id="login" style="display: block;">
+                                            <a href="login.aspx" class="button" style="font-size:18px;background-color:#a7b34c">Login</a>
+                                            <a style="padding-left: 35px;font-size:18px;background-color:#a7b34c" href="Registration.aspx" class="button">Register</a>
+                                        </div>
+                                        <div id="logout" style="display: none;">
+                                            <a href="login.aspx" class="button">My Account</a>
+                                            <a style="padding-left: 60px;" href="logout.aspx" class="button">Log out</a>
+                                        </div>
+                                    </div>
+                                </ul>
+                                <script>
+
+                                    if (getCookie("AA_User") == "") { logout.style.display = "none"; login.style.display = "block"; }
+                                    else { logout.style.display = "block"; login.style.display = "none"; }
+                                </script>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-nav-bar bg-primary" data-sticky-header-style="{'minResolution': 991}" data-sticky-header-style-active="{'background-color': 'transparent'}" data-sticky-header-style-deactive="{'background-color': '#0088cc'}">
+                    <div class="container">
+                        <div class="header-row">
+                            <div class="header-column">
+                                <div class="header-row justify-content-end">
+                                    <div class="header-nav header-nav-force-light-text justify-content-start py-2 py-lg-3" data-sticky-header-style="{'minResolution': 991}" data-sticky-header-style-active="{''}" data-sticky-header-style-deactive="{'margin-left': '0'}">
+                                        <div class="header-nav-main header-nav-main-effect-1 header-nav-main-sub-effect-1">
+                                            <nav class="collapse">
+                                                <ul class="nav nav-pills" id="mainNav">
+                                                    <li class="dropdown dropdown-full-color dropdown-light"><a href="default.aspx">Home</a></li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="#">About Us</a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="who-we-are.aspx">Who We Are</a> </li>
+                                                            <li><a class="dropdown-item" href="what-we-do.aspx">What We Do</a> </li>
+                                                            <li><a class="dropdown-item" href="our-specialities.aspx">Our Specialities</a> </li>
+                                                            <li><a class="dropdown-item" href="our-team.aspx">Our Team</a> </li>
+                                                            <li><a class="dropdown-item" href="global-presence.aspx">Global Presence</a> </li>
+                                                            <li><a class="dropdown-item" href="target-sector.aspx">Target Sector</a> </li>
+                                                               </ul>
+                                                    </li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="#">FA-Auctions</a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#forward">FA Live eAuctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#">Upcoming eAuctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#rank">E-Rank Auctions</a> </li>
+                                                             <li><a class="dropdown-item" href="eAuction.aspx#multi">Multi-Currency Auction</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#dutch">Timed Auctions</a> </li>
+                                                            <!-- <li><a class="dropdown-item" href="eAuction.aspx#japanese">Japanese Auctions</a> </li> -->
+                                                              <!-- <li><a class="dropdown-item" href="eAuction.aspx#yankee">Yankee Auction</a> </li> -->
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#vickery">One Bid Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#bank">E-Bank Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#old">E-Old Machinery Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#property">E-Property Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#surplus">E-Surplus Items/Non-Moving Parts Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#salvage">E-Salvage Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#future">E-Future Advance Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#waste">E-Auctions for E-Waste & Hazardous materials</a>
+
+ 
+
+															</li>
+
+                                                        </ul>
+                                                    </li>
+													 <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="#">RA-Auctions</a>
+                                                        <ul class="dropdown-menu">
+														<li><a class="dropdown-item" href="eAuction.aspx#reverse">RA Live eAuctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#">Upcoming eAuctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#rank">E-Rank Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#dutch">Dutch Auctions</a> </li>
+                                                              <!-- <li><a class="dropdown-item" href="eAuction.aspx#yankee">Yankee Auction</a> </li> -->
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#vickery">One Bid Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#transport">E-Transport Auctions</a> </li>
+                                                            <li><a class="dropdown-item" href="eAuction.aspx#international">E-International Shipping Auctions</a> </li>
+                                                            
+														</ul>
+														</li>
+                                                    <!-- <li class="dropdown dropdown-full-color dropdown-light"> -->
+                                                        <!-- <a class="dropdown-item dropdown-toggle" href="eTender.aspx">E-Tenders</a> -->
+                                                        <!-- <ul class="dropdown-menu"> -->
+
+                                                            <!-- <li><a class="dropdown-item" href="eTender.aspx">eTender-cum-Auctions</a> </li> -->
+                                                        <!-- </ul> -->
+                                                    <!-- </li> -->
+                                                    <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="eSCM.aspx">E-SCM Solutions</a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="eSCM.aspx#registration">Registration of Seller / Purchasers</a> </li>
+                                                            <li><a class="dropdown-item" href="eSCM.aspx#imported">Imported Items available for Sale & Purchase</a> </li>
+                                                            <li><a class="dropdown-item" href="eSCM.aspx#indigenous">Indigenous Items available for Sale & Purchase</a> </li>
+                                                            <li><a class="dropdown-item" href="eSCM.aspx#market">Market Prices & Trends</a> </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="e-marketplace.aspx">E-Market Place</a></li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light"><a href="GIeC.aspx">GIeC</a></li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light"><a href="disputes.aspx">Dispute</a></li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light">
+                                                        <a class="dropdown-item dropdown-toggle" href="#">Events</a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="News.aspx">News</a> </li>
+                                                            <li><a class="dropdown-item" href="Articles.aspx">Articles</a> </li>
+                                                            <li><a class="dropdown-item" href="Seminars_Conference.aspx">Seminar/Conference</a> </li>
+                                                            
+                                                        </ul>
+                                                    </li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light"><a href="Career.aspx">Career</a></li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light dropdown-reverse">
+                                                        <a class="dropdown-item dropdown-toggle blinking-button" href="#">Pay Online<i class="fas fa-chevron-down"></i></a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" id="regpay" style="cursor:pointer">Pay For Registration</a> </li>
+                                                            <li><a class="dropdown-item" id="emdpay" style="cursor:pointer">Pay For EMD</a> </li>
+                                                           
+                                                        </ul>
+                                                    </li>
+                                                    <li class="dropdown dropdown-full-color dropdown-light"><a href="contact.aspx">Contact</a></li>
+                                                    </ul>
+                                            </nav>
+                                        </div>
+                                        <button class="btn header-btn-collapse-nav my-2" data-toggle="collapse" data-target=".header-nav-main nav">
+                                            <i class="fas fa-bars"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div role="main" class="main">
+            <form id="form1" runat="server" autocomplete="off">
+               
+                <div>
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </form>
+        </div>
+        <footer id="footer">
+            <div class="container my-4">
+                <div class="row py-5">
+                    <div class="col-md-5 col-lg-3 mb-5 mb-lg-0">
+                        <p class="mb-1"><a href="contact.aspx" class="text-4 link-hover-style-1">Offices</a></p>
+                        <p class="mb-1"><a href="contact.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Corporate office</a></p>
+                        <p class="mb-1"><a href="contact.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Regional offices</a></p>
+                        <p class="mb-1"><a href="contact.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Global Presence</a></p>
+                        <p class="mb-1"><a href="member-trends.aspx" class="text-4 link-hover-style-1">Market Trends</a></p>
+                        <p class="mb-1" style="text-align:left;"><a href="scrap.aspx" class="text-4 link-hover-style-1">Expert Scrap Management</a></p>
+
+                    </div>
+                    <div class="col-md-7 col-lg-6 mb-5 mb-lg-0">
+                        <div class="row">
+                            <div class="col-6">
+                                <p class="mb-1"><a href="success-stories.aspx" class="text-4 link-hover-style-1">Success Stories</a></p>
+                                <p class="mb-1"><a href="default.aspx#testimonial" class="text-4 link-hover-style-1">Testimonials</a></p>
+                               
+                                <p class="mb-1" style="text-align:left;"><a href="consultancy-ecommerce.aspx" class="text-4 link-hover-style-1">Consultancy on E-Commerce</a></p>
+                                <p class="mb-1"><a href="train_ecommerce.aspx" class="text-4 link-hover-style-1">Training on E-Commerce</a></p>
+                                <p class="mb-1"><a href="complaint.aspx" class="text-4 link-hover-style-1">Feedback</a></p>
+                                
+
+                            </div>
+                            <div class="col-6">
+                                <p class="mb-1"><a href="tnc.aspx" class="text-4 link-hover-style-1">Terms &amp; Conditions</a></p>
+                                <p class="mb-1"><a href="faq.aspx" class="text-4 link-hover-style-1">FAQs</a></p>
+								<p class="mb-1"><a href="member-benefits.aspx" class="text-4 link-hover-style-1">Member Benefits</a></p>
+                                <p class="mb-1"><a href="member-conduct.aspx" class="text-4 link-hover-style-1">Member Conduct</a></p>
+                                
+                                <p class="mb-1" style="text-align:left;"><a href="disputes.aspx" class="text-4 link-hover-style-1">Commercial Dispute Resolution</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <p class="mb-1"><a href="#" class="text-4 link-hover-style-1">Events</a></p>
+                        <p class="mb-1"><a href="news.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- News</a></p>
+                        <p class="mb-1"><a href="articles.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Article</a></p>
+                        <p class="mb-1"><a href="Seminars_Conference.aspx" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Seminar / Conferences</a></p>
+                        <!--<p class="mb-1"><a href="#" class="text-4 link-hover-style-1" style="font-size: 16px !important">- Photo Gallery</a></p>-->
+
+                        <p class="mb-1"><a href="privacy.aspx" class="text-4 link-hover-style-1">Privacy Policy</a></p>
+                        <p class="mb-1"><a href="disclaimer.aspx" class="text-4 link-hover-style-1">Disclaimer</a></p>
+                        <br>
+                        <h5 class="text-3 mb-3">Follow Us</h5>
+                        <ul class="social-icons">
+                            <li class="social-icons-facebook"><a href="https://www.facebook.com/globaleauction" target="_blank"  rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                            <li class="social-icons-google"><a href="https://g.co/kgs/xg6WNCT" target="_blank"  rel="noopener noreferrer" title="Facebook"><i class="fab fa-google"></i></a></li>
+                            <li class="social-icons-twitter"><a href="https://twitter.com/auctions_e" target="_blank"  rel="noopener noreferrer" title="Twitter"><i class="fab fa-twitter"></i></a></li>
+                            <li class="social-icons-linkedin"><a href="https://www.linkedin.com/company/global-eauction" target="_blank"  rel="noopener noreferrer" title="Linkedin"><i class="fab fa-linkedin-in"></i></a></li>
+							<li class="social-icons-youtube"><a href="https://www.youtube.com/@globale-auctionande-procur5466" target="_blank"  rel="noopener noreferrer" title="Youtube"><i class="fab fa-youtube"></i></a></li>
+                        </ul>
+					
+                    </div>
+
+                </div>
+				<div style="margin-top:-26px;">
+					<p class="mb-1" style="text-align:center; color:white; font-size:20px;"><b>GST NO.: 07AAICG5834H1ZG</b></p>
+				</div>
+            </div>
+            <div class="footer-copyright footer-copyright-style-2">
+                <div class="container py-2">
+                    <div class="row py-4">
+                        <div class="col d-flex align-items-center justify-content-center mb-4 mb-lg-0">
+                            <p>© Copyright 2020. All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div id="showpayment" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: #00ffff;">
+                <h5 class="modal-title">Pay for Registration</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <img class="img-thumbnail" src="img/qrcode.png"/>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="showemdpayment" class="modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: #00ffff;">
+                <h5 class="modal-title">Pay for EMD</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <img class="img-thumbnail" src="img/qrcode.png"/>
+            </div>
+        </div>
+    </div>
+</div>
+   <!-- <script data-cfasync="false" src="../../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>-->
+    <script src="style/vendor/jquery.appear/jquery.appear.min.js"></script>
+    <script src="style/vendor/jquery.easing/jquery.easing.min.js"></script>
+    <script src="style/vendor/jquery.cookie/jquery.cookie.min.js"></script>
+    <!-- <script src="style/master/style-switcher/style.switcher.js" id="styleSwitcherScript" data-base-path="" data-skin-src=""></script> -->
+    <script src="style/vendor/common/common.min.js"></script>
+    <script src="style/vendor/jquery.gmap/jquery.gmap.min.js"></script>
+    <script src="style/vendor/jquery.lazyload/jquery.lazyload.min.js"></script>
+    <script src="style/vendor/isotope/jquery.isotope.min.js"></script>
+    <script src="style/vendor/owl.carousel/owl.carousel.min.js"></script>
+    <script src="style/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <script src="style/vendor/vide/jquery.vide.min.js"></script>
+    <script src="style/vendor/vivus/vivus.min.js"></script>
+    <script src="style/js/theme.js"></script>
+
+    <script src="style/js/views/view.contact.js"></script>
+    <script src="style/js/theme.init.js"></script>
+    <script>
+        
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+			m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-42715764-5', 'auto');
+        ga('send', 'pageview');
+    </script>
+    <script>
+        $('#regpay').on("click", function () {
+            $('#showpayment').modal('show')
+        });
+        $('#emdpay').on("click", function () {
+            $('#showemdpayment').modal('show')
+        });
+
+        async function detectWindowsVersion() {
+            console.log("Checking Windows version...");
+
+            var userAgent = window.navigator.userAgent.toLowerCase();
+            console.log("User-Agent String:", userAgent);
+            if (userAgent.includes("windows nt 6.1")) {
+                console.log("Windows 7 detected via User-Agent! Redirecting...");
+                window.location.href = "AccessDenied.aspx";
+                return;
+            }
+
+            if (userAgent.includes("windows nt 10.0") && userAgent.includes("chrome/109")) {
+                console.log("Windows 7 detected via Chrome 109 user-agent! Redirecting...");
+                window.location.href = "AccessDenied.aspx";
+                return;
+            }
+
+            console.log("Windows 7 not detected. Access allowed.");
+        }
+
+        detectWindowsVersion();
+        $('.btn.header-btn-collapse-nav.my-2').on('click', function () {
+            $('nav').toggleClass('show');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+2026-11-24 09:02:09.7753|INFO|_Default|default page postback
+2026-11-24 09:02:17.2318|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 09:02:17.2318|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 09:02:17.2318|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 09:02:17.2318|ERROR|ASP.global_asax|File Name: 
+2026-11-24 09:02:17.2318|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 09:02:17.2468|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 09:02:17.2468|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|File Name: 
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 09:03:16.1742|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 09:29:04.7357|INFO|login|Login Page Start.
+2026-11-24 09:29:10.2720|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-24 09:29:10.6921|INFO|login|Login successfully------------admin
+2026-11-24 20:11:19.7499|INFO|_Default|default page postback
+2026-11-24 20:11:30.8004|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 20:11:30.8058|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 20:11:30.8058|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 20:11:30.8058|ERROR|ASP.global_asax|File Name: 
+2026-11-24 20:11:30.8058|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 20:11:30.8058|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 20:11:30.8189|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|File Name: 
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 20:11:39.0471|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 20:12:06.9252|INFO|login|Login Page Start.
+2026-11-24 20:12:25.8174|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-24 20:12:26.2608|INFO|login|Login successfully------------admin
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|File Name: 
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 20:48:29.8218|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 20:48:29.8345|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 20:48:41.3460|INFO|login|PERF - LoginFail lookup: 74 ms
+2026-11-24 20:48:41.3460|INFO|login|PERF - Login Page_Load: 108 ms
+2026-11-24 20:48:41.7079|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 20:48:41.7079|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 20:48:41.7079|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 20:48:41.7079|ERROR|ASP.global_asax|File Name: 
+2026-11-24 20:48:41.7481|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 20:48:41.7481|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 20:48:41.7581|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 20:49:10.2631|INFO|login|PERF - LoginFail lookup: 60 ms
+2026-11-24 20:49:10.2631|INFO|login|PERF - Login Page_Load: 60 ms
+2026-11-24 20:49:10.2978|INFO|login|Login Page Start.
+2026-11-24 20:49:11.6500|INFO|login|PERF - Login user lookup: 1344 ms
+2026-11-24 20:49:13.3832|INFO|login|PERF - Register lookup: 1731 ms
+2026-11-24 20:49:13.3832|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-24 20:49:13.7066|INFO|login|Login successfully------------admin
+2026-11-24 20:49:14.5125|INFO|login|PERF - Login button: 4208 ms
+2026-11-24 21:01:19.9533|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 21:01:19.9675|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 21:01:19.9675|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 21:01:19.9675|ERROR|ASP.global_asax|File Name: 
+2026-11-24 21:01:19.9675|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 21:01:19.9675|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 21:01:19.9842|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 21:01:23.8622|INFO|login|PERF - LoginFail lookup: 156 ms
+2026-11-24 21:01:23.8622|INFO|login|PERF - Login Page_Load: 188 ms
+2026-11-24 21:01:24.1242|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 21:01:24.1242|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 21:01:24.1242|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 21:01:24.1242|ERROR|ASP.global_asax|File Name: 
+2026-11-24 21:01:24.1305|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 21:01:24.1305|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 21:01:24.1305|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 21:01:37.1805|INFO|login|PERF - LoginFail lookup: 324 ms
+2026-11-24 21:01:37.1805|INFO|login|PERF - Login Page_Load: 326 ms
+2026-11-24 21:01:37.2248|INFO|login|Login Page Start.
+2026-11-24 21:01:39.9213|INFO|login|PERF - Login user lookup: 2695 ms
+2026-11-24 21:01:42.6359|INFO|login|PERF - Register lookup: 2713 ms
+2026-11-24 21:01:42.6359|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-24 21:01:42.8844|INFO|login|Login successfully------------admin
+2026-11-24 21:01:43.6225|INFO|login|PERF - Login button: 6398 ms
+2026-11-24 23:16:58.0366|INFO|userGroups|usergroup start
+2026-11-24 23:17:03.1016|INFO|userGroups|usergroup start
+2026-11-24 23:28:49.2616|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:28:49.3836|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:28:52.6661|INFO|login|PERF - LoginFail lookup: 91 ms
+2026-11-24 23:28:52.6661|INFO|login|PERF - Login Page_Load: 124 ms
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:28:52.9784|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:30:50.7644|INFO|login|PERF - LoginFail lookup: 104 ms
+2026-11-24 23:30:50.7644|INFO|login|PERF - Login Page_Load: 106 ms
+2026-11-24 23:30:50.8269|INFO|login|Login Page Start.
+2026-11-24 23:30:52.1485|INFO|login|PERF - Login user lookup: 1320 ms
+2026-11-24 23:30:53.9104|INFO|login|PERF - Register lookup: 1757 ms
+2026-11-24 23:30:53.9114|INFO|login|Login Failed Due to Invalid ID : operation@global-eauction.com
+2026-11-24 23:30:54.1658|INFO|login|Login successfully------------operation@global-eauction.com
+2026-11-24 23:30:55.5893|INFO|login|PERF - Login button: 4762 ms
+2026-11-24 23:31:05.9854|INFO|AdminPage|customerline 39
+2026-11-24 23:31:55.1676|INFO|login|PERF - Login Page_Load: 168 ms
+2026-11-24 23:31:57.9032|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:31:57.9032|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:31:57.9032|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:31:57.9112|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:31:57.9112|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:31:57.9112|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:31:57.9112|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:32:00.5794|INFO|login|PERF - LoginFail lookup: 72 ms
+2026-11-24 23:32:00.5794|INFO|login|PERF - Login Page_Load: 105 ms
+2026-11-24 23:32:00.8759|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:32:00.8759|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:32:00.8799|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:32:00.8799|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:32:00.8799|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:32:00.8799|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:32:00.8799|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:34:31.9605|INFO|login|PERF - LoginFail lookup: 566 ms
+2026-11-24 23:34:32.0513|INFO|login|PERF - Login Page_Load: 658 ms
+2026-11-24 23:34:32.1021|INFO|login|Login Page Start.
+2026-11-24 23:34:41.3115|INFO|login|PERF - Login user lookup: 1973 ms
+2026-11-24 23:34:44.7807|INFO|login|PERF - Register lookup: 3071 ms
+2026-11-24 23:34:44.7807|INFO|login|Login Failed Due to Invalid ID : operation@global-eauction.com
+2026-11-24 23:34:44.7807|INFO|login|Login Failed Due to Incorrect Username/Password.Id = operation@global-eauction.com
+2026-11-24 23:34:45.6369|INFO|login|PERF - Login button: 13534 ms
+2026-11-24 23:34:49.5296|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:34:49.5366|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:35:04.3718|INFO|login|PERF - LoginFail lookup: 511 ms
+2026-11-24 23:35:04.3718|INFO|login|PERF - Login Page_Load: 512 ms
+2026-11-24 23:35:04.4151|INFO|login|Login Page Start.
+2026-11-24 23:35:04.4151|INFO|login|PERF - Login button: 0 ms
+2026-11-24 23:35:07.0019|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-24 23:35:07.0019|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-24 23:35:07.0019|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-24 23:35:07.0019|ERROR|ASP.global_asax|File Name: 
+2026-11-24 23:35:07.0052|ERROR|ASP.global_asax|Method Name: 
+2026-11-24 23:35:07.0052|ERROR|ASP.global_asax|Line Number: 0
+2026-11-24 23:35:07.0052|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-24 23:35:22.4175|INFO|login|PERF - LoginFail lookup: 67 ms
+2026-11-24 23:35:22.4175|INFO|login|PERF - Login Page_Load: 67 ms
+2026-11-24 23:35:22.4491|INFO|login|Login Page Start.
+2026-11-24 23:35:23.6460|INFO|login|PERF - Login user lookup: 1186 ms
+2026-11-24 23:35:25.4928|INFO|login|PERF - Register lookup: 1845 ms
+2026-11-24 23:35:25.4928|INFO|login|Login Failed Due to Invalid ID : operation@global-eauction.com
+2026-11-24 23:35:25.7261|INFO|login|Login successfully------------operation@global-eauction.com
+2026-11-24 23:35:27.2350|INFO|login|PERF - Login button: 4775 ms
+2026-11-24 23:35:42.8938|INFO|AdminPage|customerline 39
+2026-11-24 23:48:27.1253|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-24 23:48:30.2767|ERROR|Auctions|Input string was not in a correct format.

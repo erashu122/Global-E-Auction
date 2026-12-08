@@ -1,0 +1,300 @@
+2026-10-11 10:01:45.4371|ERROR|Index_Cust|Input string was not in a correct format.
+2026-10-11 10:01:46.3863|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.4111|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.4111|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.4253|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-10-11 10:01:46.6728|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.6728|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.6751|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:01:46.6751|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-10-11 10:02:00.5289|INFO|login|Login Page Start.
+2026-10-11 10:02:01.5283|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-10-11 10:02:13.2755|INFO|login|Login successfully------------GTT01
+2026-10-11 10:03:23.7609|ERROR|reports|Cell: A1, Type: Text
+2026-10-11 10:03:23.7609|ERROR|reports|Cell: B1, Type: Text
+2026-10-11 10:03:23.7609|ERROR|reports|Cell: C1, Type: Text
+2026-10-11 10:03:23.7609|ERROR|reports|Cell: D1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: E1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: F1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: G1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: H1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: I1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: J1, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: A2, Type: Number
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: B2, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: D2, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: E2, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: F2, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: G2, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: A3, Type: Number
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: B3, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: D3, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: E3, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: F3, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: G3, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: A4, Type: Number
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: B4, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: D4, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: E4, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: F4, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: G4, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: A5, Type: Number
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: B5, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: D5, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: E5, Type: DateTime
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: F5, Type: Text
+2026-10-11 10:03:23.7709|ERROR|reports|Cell: G5, Type: Text
+2026-10-11 10:04:18.8112|ERROR|reports|System.InvalidOperationException: Error in implicit conversion. Cannot convert null object.
+   at DocumentFormat.OpenXml.EnumValue`1.op_Implicit(EnumValue`1 value)
+   at ClosedXML.Excel.XLWorkbook.<>c__DisplayClass146_0.<ResolveFillWithPattern>b__0(Fill f) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3761
+   at System.Linq.Enumerable.Any[TSource](IEnumerable`1 source, Func`2 predicate)
+   at ClosedXML.Excel.XLWorkbook.ResolveFillWithPattern(Fills fills, PatternValues patternValues) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3760
+   at ClosedXML.Excel.XLWorkbook.ResolveFills(WorkbookStylesPart workbookStylesPart, Dictionary`2 sharedFills) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3730
+   at ClosedXML.Excel.XLWorkbook.GenerateWorkbookStylesPartContent(WorkbookStylesPart workbookStylesPart, SaveContext context) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3236
+   at ClosedXML.Excel.XLWorkbook.CreateParts(SpreadsheetDocument document, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 262
+   at ClosedXML.Excel.XLWorkbook.CreatePackage(Stream stream, Boolean newStream, SpreadsheetDocumentType spreadsheetDocumentType, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 136
+   at ClosedXML.Excel.XLWorkbook.SaveAs(Stream stream, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook.cs:line 611
+   at reports.btnExportExcel_Click(Object sender, EventArgs e) in d:\Globaleauction\bhel.globaleauction.com\reports.aspx.cs:line 812
+2026-10-11 10:04:19.1831|ERROR|ASP.global_asax|System.Web.HttpUnhandledException (0x80004005): Exception of type 'System.Web.HttpUnhandledException' was thrown. ---> System.InvalidOperationException: Error in implicit conversion. Cannot convert null object.
+   at DocumentFormat.OpenXml.EnumValue`1.op_Implicit(EnumValue`1 value)
+   at ClosedXML.Excel.XLWorkbook.<>c__DisplayClass146_0.<ResolveFillWithPattern>b__0(Fill f) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3761
+   at System.Linq.Enumerable.Any[TSource](IEnumerable`1 source, Func`2 predicate)
+   at ClosedXML.Excel.XLWorkbook.ResolveFillWithPattern(Fills fills, PatternValues patternValues) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3760
+   at ClosedXML.Excel.XLWorkbook.ResolveFills(WorkbookStylesPart workbookStylesPart, Dictionary`2 sharedFills) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3730
+   at ClosedXML.Excel.XLWorkbook.GenerateWorkbookStylesPartContent(WorkbookStylesPart workbookStylesPart, SaveContext context) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3236
+   at ClosedXML.Excel.XLWorkbook.CreateParts(SpreadsheetDocument document, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 262
+   at ClosedXML.Excel.XLWorkbook.CreatePackage(Stream stream, Boolean newStream, SpreadsheetDocumentType spreadsheetDocumentType, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 136
+   at ClosedXML.Excel.XLWorkbook.SaveAs(Stream stream, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook.cs:line 611
+   at reports.btnExportExcel_Click(Object sender, EventArgs e) in d:\Globaleauction\bhel.globaleauction.com\reports.aspx.cs:line 835
+   at System.Web.UI.WebControls.Button.OnClick(EventArgs e)
+   at System.Web.UI.WebControls.Button.RaisePostBackEvent(String eventArgument)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.reports_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_bru1cchw.6.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 10:06:51.9615|ERROR|reports|System.InvalidOperationException: Error in implicit conversion. Cannot convert null object.
+   at DocumentFormat.OpenXml.EnumValue`1.op_Implicit(EnumValue`1 value)
+   at ClosedXML.Excel.XLWorkbook.<>c__DisplayClass146_0.<ResolveFillWithPattern>b__0(Fill f) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3761
+   at System.Linq.Enumerable.Any[TSource](IEnumerable`1 source, Func`2 predicate)
+   at ClosedXML.Excel.XLWorkbook.ResolveFillWithPattern(Fills fills, PatternValues patternValues) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3760
+   at ClosedXML.Excel.XLWorkbook.ResolveFills(WorkbookStylesPart workbookStylesPart, Dictionary`2 sharedFills) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3730
+   at ClosedXML.Excel.XLWorkbook.GenerateWorkbookStylesPartContent(WorkbookStylesPart workbookStylesPart, SaveContext context) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3236
+   at ClosedXML.Excel.XLWorkbook.CreateParts(SpreadsheetDocument document, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 262
+   at ClosedXML.Excel.XLWorkbook.CreatePackage(Stream stream, Boolean newStream, SpreadsheetDocumentType spreadsheetDocumentType, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 136
+   at ClosedXML.Excel.XLWorkbook.SaveAs(Stream stream, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook.cs:line 611
+   at reports.btnExportExcel_Click(Object sender, EventArgs e) in d:\Globaleauction\bhel.globaleauction.com\reports.aspx.cs:line 821
+2026-10-11 10:16:38.1833|ERROR|ASP.global_asax|System.Web.HttpUnhandledException (0x80004005): Exception of type 'System.Web.HttpUnhandledException' was thrown. ---> System.InvalidOperationException: Error in implicit conversion. Cannot convert null object.
+   at DocumentFormat.OpenXml.EnumValue`1.op_Implicit(EnumValue`1 value)
+   at ClosedXML.Excel.XLWorkbook.<>c__DisplayClass146_0.<ResolveFillWithPattern>b__0(Fill f) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3761
+   at System.Linq.Enumerable.Any[TSource](IEnumerable`1 source, Func`2 predicate)
+   at ClosedXML.Excel.XLWorkbook.ResolveFillWithPattern(Fills fills, PatternValues patternValues) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3760
+   at ClosedXML.Excel.XLWorkbook.ResolveFills(WorkbookStylesPart workbookStylesPart, Dictionary`2 sharedFills) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3730
+   at ClosedXML.Excel.XLWorkbook.GenerateWorkbookStylesPartContent(WorkbookStylesPart workbookStylesPart, SaveContext context) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 3236
+   at ClosedXML.Excel.XLWorkbook.CreateParts(SpreadsheetDocument document, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 262
+   at ClosedXML.Excel.XLWorkbook.CreatePackage(Stream stream, Boolean newStream, SpreadsheetDocumentType spreadsheetDocumentType, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook_Save.cs:line 136
+   at ClosedXML.Excel.XLWorkbook.SaveAs(Stream stream, SaveOptions options) in C:\dev\ClosedXML\ClosedXML\ClosedXML\Excel\XLWorkbook.cs:line 611
+   at reports.btnExportExcel_Click(Object sender, EventArgs e) in d:\Globaleauction\bhel.globaleauction.com\reports.aspx.cs:line 844
+   at System.Web.UI.WebControls.Button.OnClick(EventArgs e)
+   at System.Web.UI.WebControls.Button.RaisePostBackEvent(String eventArgument)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.reports_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_j2x3ad4x.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 12:33:51.3429|ERROR|reports|Object reference not set to an instance of an object.
+2026-10-11 12:33:52.3286|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 12:33:52.3315|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 12:33:52.3315|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 12:33:52.3315|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-10-11 17:20:41.1656|ERROR|Index_Cust|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:20:41.8583|ERROR|login|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:20:59.6490|ERROR|ASP.global_asax|System.NullReferenceException: Object reference not set to an instance of an object.
+   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:20:59.6490|ERROR|ASP.global_asax|System.NullReferenceException: Object reference not set to an instance of an object.
+   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:20:59.6490|ERROR|ASP.global_asax|   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:20:59.6490|ERROR|ASP.global_asax|Object reference not set to an instance of an object.
+2026-10-11 17:21:23.2928|ERROR|reports|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:21:23.5355|ERROR|reports|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:21:24.0277|ERROR|login|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:21:46.0112|ERROR|ASP.global_asax|System.NullReferenceException: Object reference not set to an instance of an object.
+   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:46.0112|ERROR|ASP.global_asax|System.NullReferenceException: Object reference not set to an instance of an object.
+   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:46.0112|ERROR|ASP.global_asax|   at captcha.ProcessRequest(HttpContext context) in d:\Globaleauction\bhel.globaleauction.com\captcha.ashx:line 65
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:46.0112|ERROR|ASP.global_asax|Object reference not set to an instance of an object.
+2026-10-11 17:21:47.3003|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:47.3003|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:47.3003|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:21:47.3003|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-10-11 17:22:06.7905|INFO|login|Login Page Start.
+2026-10-11 17:22:07.8236|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-10-11 17:22:10.9979|INFO|login|Login successfully------------GTT01
+2026-10-11 17:48:43.2312|ERROR|reports|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The network location cannot be reached. For information about network troubleshooting, see Windows Help.)System.ComponentModel.Win32Exception (0x80004005): The network location cannot be reached. For information about network troubleshooting, see Windows Help
+2026-10-11 17:48:58.8715|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:48:58.8715|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:48:58.8715|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-10-11 17:48:58.8715|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-10-11 17:53:28.0462|INFO|login|Login Page Start.
+2026-10-11 17:53:28.2562|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-10-11 17:53:30.9571|INFO|login|Login successfully------------GTT01
+2026-10-11 17:53:31.1324|ERROR|login|Thread was being aborted.

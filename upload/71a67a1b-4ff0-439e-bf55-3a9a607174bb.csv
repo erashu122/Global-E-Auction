@@ -1,0 +1,2 @@
+SubEventName,Location,SubEvent Type,Rule,Serial No,StartVal,MinIncrement,Quantity,Unit,Start On,End On,Specification,Details
+Scrap Yard 1,Scrap Auction,Forward Auction,,1,8300,100,1,MT,31/10/2026 7:30:00PM,31/10/2026 8:00:00PM,,

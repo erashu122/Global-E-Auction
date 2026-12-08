@@ -1,0 +1,245 @@
+#popup_container {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    min-width: 471px; /* Dialog will be no smaller than this */
+    /* Dialog will wrap after this width */
+    background: #FFF;
+    border: solid 5px #999;
+    color: #000;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+}
+.ingrid {
+    width:60px;
+    border:1px solid  black;
+}
+
+#popup_title {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.75em;
+    color: #666;
+    background: #CCC url(images/title.gif) top repeat-x;
+    border: solid 1px #FFF;
+    border-bottom: solid 1px #999;
+    cursor: default;
+    padding: 0em;
+    margin: 0em;
+}
+
+#popup_content {
+    background: 16px 16px no-repeat url(images/info.gif);
+    padding: 1em 1.75em;
+    margin: 0em;
+}
+
+    #popup_content.alert {
+        background-image: url(images/info.gif);
+    }
+
+    #popup_content.confirm {
+        background-image: url(images/important.gif);
+    }
+
+    #popup_content.prompt {
+        background-image: url(images/help.gif);
+    }
+
+#popup_message {
+    padding-left: 48px;
+}
+
+#popup_panel {
+    text-align: center;
+    margin: 1em 0em 0em 1em;
+}
+
+#popup_prompt {
+    margin: .5em 0em;
+}
+
+#popup_content.confirm {
+    background: #ffffff !important; /* Old browsers */
+    background: -moz-linear-gradient(top, #ffffff 0%, #bfbfbf 100%) !important; /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffffff), color-stop(100%,#bfbfbf)) !important; /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* IE10+ */
+    background: linear-gradient(to bottom, #ffffff 0%,#bfbfbf 100%) !important; /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#bfbfbf',GradientType=0 ) !important; /* IE6-9 */
+}
+
+#popup_title {
+    background: #336699 none repeat scroll 0 0 !important;
+    border-bottom: 2px solid #003569 !important;
+    line-height: 35px !important;
+    color: #fff !important;
+    border-style: none !important;
+}
+
+#popup_overlay {
+    background: #000 !important;
+}
+
+#popup_container {
+    border-opacity: 0.7 !important;
+    border: 3px solid #003569 !important;
+}
+
+.tblpopup tr td {
+    font-family: arial !important;
+    font-size: 14px;
+    border-top: 1px solid !important;
+    border-bottom: 1px solid !important;
+}
+
+#popup_panel input#popup_ok {
+    background: #336699 !important;
+    border: 1px solid #003569 !important;
+    padding: 5px 10px 5px 10px !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+}
+
+#popup_panel input#popup_cancel {
+    background: #2E2E2E !important;
+    border: 1px solid #000 !important;
+    padding: 5px 10px 5px 10px !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+    margin-left: 10px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Red type alert */
+#popup_container1 {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    min-width: 471px; /* Dialog will be no smaller than this */
+    /* Dialog will wrap after this width */
+    background: #FFF;
+    border: solid 5px #999;
+    color: #000;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+}
+
+#popup_title1 {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.75em;
+    color: #666;
+    background: #CCC url(images/title.gif) top repeat-x;
+    border: solid 1px #FFF;
+    border-bottom: solid 1px #999;
+    cursor: default;
+    padding: 0em;
+    margin: 0em;
+}
+
+#popup_content1 {
+    background: 16px 16px no-repeat url(images/info.gif);
+    padding: 1em 1.75em;
+    margin: 0em;
+}
+
+    #popup_content1.alert {
+        background-image: url(images/info.gif);
+    }
+
+    #popup_content1.confirm {
+        background-image: url(images/important.gif);
+    }
+
+    #popup_content1.prompt {
+        background-image: url(images/help.gif);
+    }
+
+#popup_message1 {
+    padding-left: 48px;
+}
+
+#popup_panel1 {
+    text-align: center;
+    margin: 1em 0em 0em 1em;
+}
+
+#popup_prompt1 {
+    margin: .5em 0em;
+}
+#popup_content1.confirm {
+    background: #ffffff !important; /* Old browsers */
+    background: -moz-linear-gradient(top, #ffffff 0%, #bfbfbf 100%) !important; /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffffff), color-stop(100%,#bfbfbf)) !important; /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #ffffff 0%,#bfbfbf 100%) !important; /* IE10+ */
+    background: linear-gradient(to bottom, #ffffff 0%,#bfbfbf 100%) !important; /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#bfbfbf',GradientType=0 ) !important; /* IE6-9 */
+}
+
+#popup_title1 {
+    background: #fe2e2e none repeat scroll 0 0 !important;
+    border-bottom: 2px solid #003569 !important;
+    line-height: 35px !important;
+    color: #fff !important;
+    border-style: none !important;
+}
+
+#popup_overlay1 {
+    background: #000 !important;
+}
+
+#popup_container1 {
+    border-opacity: 0.7 !important;
+    border: 3px solid #b40404 !important;
+}
+
+.tblpopup1 tr td {
+    font-family: arial !important;
+    font-size: 17px;
+     padding:2px;
+}
+#popup_message1 div {
+     font-family: arial !important;
+    font-size: 17px;
+    text-align:center;margin-left:auto;
+    margin-right:auto;
+    font-style:italic;
+}
+#popup_panel1 input#popup_ok1 {
+    background: #088a08 !important;
+    border: 1px solid #0b3b0b !important;
+    padding: 5px 10px 5px 10px !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+}
+
+#popup_panel1 input#popup_cancel1 {
+    background: #2E2E2E !important;
+    border: 1px solid #000 !important;
+    padding: 5px 10px 5px 10px !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+    margin-left: 10px !important;
+}

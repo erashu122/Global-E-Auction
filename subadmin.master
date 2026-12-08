@@ -1,0 +1,183 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MainPage.master" AutoEventWireup="true" CodeFile="subadmin.master.cs" Inherits="subadmin" %>
+
+<asp:Content ID="ContentPlaceHolder3" ContentPlaceHolderID="mainHead" runat="server">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="ContentPlaceHolder2" ContentPlaceHolderID="ContentPlaceHolderMain" runat="server">
+    <div id="content">
+        <!-- end content / left -->
+        <div id="left">
+            <script type="text/javascript">
+                function notimplement() {
+                    alert("Not Implemented Yet!");
+                }
+            </script>
+            <button type="button" class="OpenButton Formobile" style="background: #336699; color: white; border: solid #336699; border-radius: 3px; font-size: medium;" onclick="openNav()">&#9776; Menu</button>
+            <div id="mySidenav" class="sidenav ">
+                <button type="button" class="Closebtn Formobile" style="" onclick="closeNav()">&times; </button>
+
+                <div id="menu">
+                    <h6 id="h-menu-Dashboard" class="selected"><a href="#Dashboard"><span>DashBoard</span></a></h6>
+                    <ul id="menu-Dashboard" class="opened">
+                        <li><a href="index.aspx">Dashboard</a></li>
+                        <li><a href="uploaddsc.aspx">Add DSC</a></li>
+                    </ul>
+                    <h6 id="h-menu-products" class="selected"><a href="#products"><span>Events</span></a></h6>
+                    <ul id="menu-products" class="opened">
+                       
+                        <li><a href="Approveevent.aspx">Approve Event</a></li>
+                        <li><a href="Seesubevent.aspx">Sub Event List</a></li>
+
+                    </ul>
+                   
+                   
+
+                </div>
+            </div>
+            <script type="text/javascript">
+                window.addEventListener("hashchange", function () {
+                    if (["#dashboard", "#reports", "#pages", "#invig", "#media", "#premium", "#settings", "#products"].includes(location.hash.toLowerCase())) {
+                        history.replaceState("", document.title, window.location.pathname + window.location.search);
+                    }
+                });
+                function openNav() {
+                    document.getElementById("mySidenav").style.width = "100%";
+                }
+
+                function closeNav() {
+                    document.getElementById("mySidenav").style.width = "0";
+                }
+            </script>
+            <div style="display: none;" id="date-picker"></div>
+        </div>
+        <!-- end content / left -->
+        <!-- content / right -->
+        <div id="right">
+            <div>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </div>
+        <!-- end content / right -->
+    </div>
+    <!-- end content -->
+
+    <script>
+        $(".date").datepicker({
+            showOn: 'both',
+            buttonImage: 'resources/images/ui/calendar.png',
+            buttonImageOnly: true
+        });
+    </script>
+
+    <script type="text/javascript">
+        getMenus();
+        function getMenus() {
+            var path = window.location.pathname;
+            var page = path.split("/").pop();
+            var h = document.createAttribute("class");
+            var u = document.createAttribute("class");
+            var l = document.createAttribute("class");
+
+            var child = menu.childNodes;
+
+            for (var i = 0; i < child.length; i++) {
+                if (child[i].nodeName == "H6") {
+                    He = child[i];
+                    if (He.hasAttributes("class"))
+                        He.attributes.removeNamedItem("class");
+                }
+
+                if (child[i].nodeName == "UL") {
+                    UL = child[i];
+                    u.value = "closed";
+                    var lichilds = child[i].childNodes;
+                    for (var j = 0; j < lichilds.length; j++) {
+
+                        if (lichilds[j].nodeName == "LI") {
+                            lis = lichilds[j];
+                            att = lis.attributes;
+                            l.value = "selected";
+                            if (lis.hasAttributes("class")) {
+                                if (lis.getAttribute("class").indexOf("collapsible") > -1) {
+                                    if (setSubMenu(lis, page)) {
+                                        h.value = "selected";
+                                        He.attributes.setNamedItem(h);
+                                        u.value = "opened";
+                                    }
+                                    continue;
+                                }
+                                else
+                                    lis.attributes.removeNamedItem("class");
+                            }
+
+
+                            var atag = lichilds[j].childNodes;
+                            for (var k = 0; k < atag.length; k++) {
+                                if (atag[k].nodeName == 'A') {
+                                    if (page.toLowerCase() == atag[k].attributes.getNamedItem("href").nodeValue.toLowerCase()) {
+                                        u.value = "opened";
+                                        h.value = "selected";
+                                        He.attributes.setNamedItem(h);
+                                        lis.attributes.setNamedItem(l);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    UL.className = u.value;
+                }
+            }
+        }
+        function setSubMenu(li, page) {
+            var sel = false;
+            var child = li.childNodes;
+            for (var m = 0; m < child.length; m++) {
+                var A;
+                if (child[m].nodeName == "A")
+                    A = child[m];
+                if (child[m].nodeName == "UL") {
+                    UL1 = child[m];
+                    var lichild = UL1.childNodes;
+                    for (var n = 0; n < lichild.length; n++) {
+                        if (lichild[n].nodeName == "LI") {
+                            ULI = lichild[n];
+
+                            var aChild = ULI.childNodes;
+                            for (var o = 0; o < aChild.length; o++) {
+                                if (aChild[o].nodeName == "A") {
+                                    if (page.toLowerCase() == aChild[o].attributes.getNamedItem("href").nodeValue.toLowerCase()) {
+                                        A.attributes.removeNamedItem("class");
+                                        var l = document.createAttribute("class");
+                                        l.value = "collapsible minus";
+                                        A.attributes.setNamedItem(l);
+                                        // alert(UL.attributes["class"].value)
+                                        UL1.attributes.removeNamedItem("class");
+                                        var l1 = document.createAttribute("class");
+                                        l1.value = "expand";
+                                        UL1.attributes.setNamedItem(l1);
+
+                                        var l2 = document.createAttribute("class");
+                                        l2.value = "selected";
+                                        // alert("");
+
+                                        ULI.attributes.setNamedItem(l2);
+                                        //alert('d');
+                                        sel = true;
+                                        return sel;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            return sel;
+        }
+    </script>
+
+</asp:Content>
+
+
+

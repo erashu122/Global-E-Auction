@@ -1,0 +1,368 @@
+2026-11-05 11:41:48.0328|INFO|_Default|default page postback
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|File Name: 
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 11:42:00.4197|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|File Name: 
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 11:44:27.6056|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 11:44:59.6651|INFO|login|Login Page Start.
+2026-11-05 11:45:01.3065|INFO|login|Login Failed Due to Invalid ID : operation4@global-eauction.com
+2026-11-05 11:45:01.7337|INFO|login|Login successfully------------operation4@global-eauction.com
+2026-11-05 11:47:18.9883|ERROR|EMDPayment|HDFC gateway error: {"error":{"code":"BAD_REQUEST_ERROR","description":"Order amount less than minimum amount allowed","metadata":{},"reason":"NA","source":"order","step":"NA"}}
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\EMDPayment.aspx.cs(209): error CS1502: The best overloaded method match for 'System.Collections.Generic.List<string>.Contains(string)' has some invalid arguments
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|File Name: 
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 13:35:52.2789|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\EMDPayment.aspx.cs(209): error CS1502: The best overloaded method match for 'System.Collections.Generic.List<string>.Contains(string)' has some invalid arguments
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|File Name: 
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 13:36:22.5732|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 13:43:53.6527|ERROR|EMDPayment|System.NullReferenceException: Object reference not set to an instance of an object.
+   at EMDPayment.fill_Grid() in d:\Globaleauction\SIgnalRBHEL\EMDPayment.aspx.cs:line 120
+2026-11-05 16:47:36.5010|ERROR|RefundPayment|Object reference not set to an instance of an object.
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|File Name: 
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 16:47:37.2442|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 16:47:59.9576|INFO|login|Login Page Start.
+2026-11-05 16:48:00.5736|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-05 16:48:00.7902|INFO|login|Login successfully------------admin
+2026-11-05 16:48:01.5616|ERROR|login|Thread was being aborted.
+2026-11-05 16:48:17.0009|ERROR|RefundPayment|System.Web.HttpException (0x80004005): A field or property with the name 'SubEventName' was not found on the selected data source.
+   at System.Web.UI.WebControls.BoundField.TryGetSimplePropertyValue(Object dataItem, Object& data)
+   at System.Web.UI.WebControls.BoundField.GetValue(Control controlContainer)
+   at System.Web.UI.WebControls.BoundField.OnDataBindField(Object sender, EventArgs e)
+   at System.Web.UI.Control.OnDataBinding(EventArgs e)
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.Control.DataBindChildren()
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.WebControls.GridView.CreateRow(Int32 rowIndex, Int32 dataSourceIndex, DataControlRowType rowType, DataControlRowState rowState, Boolean dataBind, Object dataItem, DataControlField[] fields, TableRowCollection rows, PagedDataSource pagedDataSource)
+   at System.Web.UI.WebControls.GridView.CreateChildControls(IEnumerable dataSource, Boolean dataBinding)
+   at System.Web.UI.WebControls.CompositeDataBoundControl.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.GridView.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.DataBoundControl.OnDataSourceViewSelectCallback(IEnumerable data)
+   at RefundPayment.fill_Grid() in d:\Globaleauction\SIgnalRBHEL\RefundPayment.aspx.cs:line 107
+2026-11-05 16:48:47.2581|ERROR|RefundPayment|System.Web.HttpException (0x80004005): A field or property with the name 'SubEventName' was not found on the selected data source.
+   at System.Web.UI.WebControls.BoundField.TryGetSimplePropertyValue(Object dataItem, Object& data)
+   at System.Web.UI.WebControls.BoundField.GetValue(Control controlContainer)
+   at System.Web.UI.WebControls.BoundField.OnDataBindField(Object sender, EventArgs e)
+   at System.Web.UI.Control.OnDataBinding(EventArgs e)
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.Control.DataBindChildren()
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.WebControls.GridView.CreateRow(Int32 rowIndex, Int32 dataSourceIndex, DataControlRowType rowType, DataControlRowState rowState, Boolean dataBind, Object dataItem, DataControlField[] fields, TableRowCollection rows, PagedDataSource pagedDataSource)
+   at System.Web.UI.WebControls.GridView.CreateChildControls(IEnumerable dataSource, Boolean dataBinding)
+   at System.Web.UI.WebControls.CompositeDataBoundControl.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.GridView.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.DataBoundControl.OnDataSourceViewSelectCallback(IEnumerable data)
+   at RefundPayment.fill_Grid() in d:\Globaleauction\SIgnalRBHEL\RefundPayment.aspx.cs:line 107
+2026-11-05 16:48:52.1883|ERROR|RefundPayment|System.Web.HttpException (0x80004005): A field or property with the name 'SubEventName' was not found on the selected data source.
+   at System.Web.UI.WebControls.BoundField.TryGetSimplePropertyValue(Object dataItem, Object& data)
+   at System.Web.UI.WebControls.BoundField.GetValue(Control controlContainer)
+   at System.Web.UI.WebControls.BoundField.OnDataBindField(Object sender, EventArgs e)
+   at System.Web.UI.Control.OnDataBinding(EventArgs e)
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.Control.DataBindChildren()
+   at System.Web.UI.Control.DataBind(Boolean raiseOnDataBinding)
+   at System.Web.UI.WebControls.GridView.CreateRow(Int32 rowIndex, Int32 dataSourceIndex, DataControlRowType rowType, DataControlRowState rowState, Boolean dataBind, Object dataItem, DataControlField[] fields, TableRowCollection rows, PagedDataSource pagedDataSource)
+   at System.Web.UI.WebControls.GridView.CreateChildControls(IEnumerable dataSource, Boolean dataBinding)
+   at System.Web.UI.WebControls.CompositeDataBoundControl.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.GridView.PerformDataBinding(IEnumerable data)
+   at System.Web.UI.WebControls.DataBoundControl.OnDataSourceViewSelectCallback(IEnumerable data)
+   at RefundPayment.fill_Grid() in d:\Globaleauction\SIgnalRBHEL\RefundPayment.aspx.cs:line 107
+2026-11-05 17:10:38.9082|INFO|_Default|default page postback
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|File Name: 
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 17:10:40.7813|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|File Name: 
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 17:10:43.5352|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 17:11:08.8386|INFO|login|Login Page Start.
+2026-11-05 17:11:09.3213|INFO|login|Login Failed Due to Invalid ID : operation4@global-eauction.com
+2026-11-05 17:11:09.5415|INFO|login|Login successfully------------operation4@global-eauction.com
+2026-11-05 18:11:08.3502|INFO|_Default|default page postback
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|File Name: 
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 18:11:16.4962|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 18:14:35.6891|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:14:39.4223|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:14:41.1303|INFO|RazorpayWebhook|  26............signature:1cde50c52e704ea69e2e3d0408b2368ee74a88f573f14b885f11bfcfc06f14ba
+2026-11-05 18:14:46.3201|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:15:12.7473|INFO|RazorpayWebhook|webhook json body:{
+  "account_id": "acc_QHL3Pv1YHzA9AY",
+  "contains": [
+    "payment",
+    "virtual_account",
+    "bank_transfer"
+  ],
+  "created_at": 1793875341,
+  "entity": "event",
+  "event": "virtual_account.credited",
+  "payload": {
+    "bank_transfer": {
+      "entity": {
+        "amount": 2500000,
+        "bank_reference": "IN42630956796881",
+        "entity": "bank_transfer",
+        "id": "bt_TwSsXBjkMcyQrT",
+        "mode": "NEFT",
+        "payer_bank_account": {
+          "account_number": "403305500188",
+          "bank_name": "ICICI Bank",
+          "entity": "bank_account",
+          "id": "ba_TwSsalFBVkhmpb",
+          "ifsc": "ICIC0SF0002",
+          "name": "ALCHEMY RECYCLERS PRIVATE LIMITED"
+        },
+        "payment_id": "pay_TwSsXGFnat7BXy",
+        "virtual_account_id": "va_TwRTXqaWY511kZ"
+      }
+    },
+    "payment": {
+      "entity": {
+        "amount": 2500000,
+        "amount_refunded": 0,
+        "amount_transferred": 0,
+        "authorized_at": 1793875340,
+        "captured": true,
+        "captured_at": 1793875340,
+        "contact": "+917878974409",
+        "created_at": 1793875340,
+        "currency": "INR",
+        "customer_id": "cust_RM3ctJTbp4Yqzz",
+        "description": "N/IN42630956796881/ZGEEMD0337569014",
+        "email": "alchemyrecyclers@gmail.com",
+        "entity": "payment",
+        "fee": 0,
+        "id": "pay_TwSsXGFnat7BXy",
+        "method": "bank_transfer",
+        "notes": {
+          "Order_Match_Status": "matched",
+          "emd_for_company": "Ultratech Cement Ltd -  Gujarat Cement Works ",
+          "firm_name": "Alchemy Recyclers Private Limited",
+          "registered_email": "alchemyrecyclers@gmail.com",
+          "registered_mobile": "+917878974409"
+        },
+        "order_id": "order_TwRTWA7jW6sXFa",
+        "status": "captured",
+        "tax": 0
+      }
+    },
+    "virtual_account": {
+      "entity": {
+        "amount_expected": 2500000,
+        "amount_paid": 2500000,
+        "created_at": 1793870398,
+        "customer_id": "cust_RM3ctJTbp4Yqzz",
+        "entity": "virtual_account",
+        "id": "va_TwRTXqaWY511kZ",
+        "name": "GLOBAL E AUCTION PRIVATE LIMITED",
+        "notes": {
+          "emd_for_company": "Ultratech Cement Ltd -  Gujarat Cement Works ",
+          "firm_name": "Alchemy Recyclers Private Limited",
+          "registered_email": "alchemyrecyclers@gmail.com",
+          "registered_mobile": "+917878974409"
+        },
+        "receivers": [
+          {
+            "account_number": "ZGEEMD0337569014",
+            "bank_name": "Indusind Bank",
+            "entity": "bank_account",
+            "id": "ba_TwRTYCcdyddMSe",
+            "ifsc": "INDB0001661",
+            "name": "GLOBAL E AUCTION PRIVATE LIMITED",
+            "notes": []
+          }
+        ],
+        "status": "active"
+      }
+    }
+  }
+}
+2026-11-05 18:15:15.3294|INFO|RazorpayWebhook|webhook eventname:virtual_account.credited
+2026-11-05 18:29:17.3234|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:29:17.3636|INFO|_Default|default page postback
+2026-11-05 18:29:17.3636|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:29:17.3636|INFO|RazorpayWebhook|  26............signature:
+2026-11-05 18:29:17.3636|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:29:17.3636|INFO|RazorpayWebhook|  26............generatedSignature:21a59baa56a67e71411d7eab2c1d2f87c5574c5bb8091d2dbc2b3ef8a9d3981c
+2026-11-05 18:29:19.1982|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 18:29:19.1982|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 18:29:19.1982|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 18:29:19.2076|ERROR|ASP.global_asax|File Name: 
+2026-11-05 18:29:19.2076|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 18:29:19.2076|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 18:29:19.2076|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|  26............signature:1cde50c52e704ea69e2e3d0408b2368ee74a88f573f14b885f11bfcfc06f14ba
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|  26............generatedSignature:1cde50c52e704ea69e2e3d0408b2368ee74a88f573f14b885f11bfcfc06f14ba
+2026-11-05 18:29:34.0529|INFO|RazorpayWebhook|webhook json body start:
+2026-11-05 18:29:34.1050|INFO|RazorpayWebhook|webhook eventname:virtual_account.credited
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx(152): error CS1061: 'System.Collections.Generic.List<clsGatewayPayment>' does not contain a definition for 'FirstOrDefault' and no extension method 'FirstOrDefault' accepting a first argument of type 'System.Collections.Generic.List<clsGatewayPayment>' could be found (are you missing a using directive or an assembly reference?)
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|File Name: 
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 18:39:02.3586|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.AssemblyBuilder.Compile()
+   at System.Web.Compilation.BuildProvidersCompiler.PerformBuild()
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResult(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean ensureIsUpToDate)
+   at System.Web.UI.SimpleHandlerFactory.System.Web.IHttpHandlerFactory2.GetHandler(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 18:39:27.2041|INFO|_Default|default page postback
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|File Name: 
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 18:39:29.2366|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Error Message: d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx(152): error CS1061: 'System.Collections.Generic.List<clsGatewayPayment>' does not contain a definition for 'FirstOrDefault' and no extension method 'FirstOrDefault' accepting a first argument of type 'System.Collections.Generic.List<clsGatewayPayment>' could be found (are you missing a using directive or an assembly reference?)
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|File Name: 
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Method Name: 
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Line Number: 0
+2026-11-05 18:39:34.0627|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.AssemblyBuilder.Compile()
+   at System.Web.Compilation.BuildProvidersCompiler.PerformBuild()
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResult(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean ensureIsUpToDate)
+   at System.Web.UI.SimpleHandlerFactory.System.Web.IHttpHandlerFactory2.GetHandler(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-05 18:40:48.1714|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:40:48.1714|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:40:48.1714|INFO|RazorpayWebhook|  26............signature:
+2026-11-05 18:40:48.1714|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:40:48.1714|INFO|RazorpayWebhook|  26............generatedSignature:21a59baa56a67e71411d7eab2c1d2f87c5574c5bb8091d2dbc2b3ef8a9d3981c
+2026-11-05 18:41:01.3622|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:41:01.3622|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:41:01.3622|INFO|RazorpayWebhook|  26............signature:1cde50c52e704ea69e2e3d0408b2368ee74a88f573f14b885f11bfcfc06f14ba
+2026-11-05 18:41:01.3622|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:41:01.3622|INFO|RazorpayWebhook|  26............generatedSignature:4207e568cdb96ed3dd2acb163f2b8c721313f23f422e6cfd4f5b3cf72b2b5758
+2026-11-05 18:41:11.3454|INFO|RazorpayWebhook|webhook start:
+2026-11-05 18:41:14.0248|INFO|RazorpayWebhook|  26............webhook:
+2026-11-05 18:41:15.8281|INFO|RazorpayWebhook|  26............signature:1cde50c52e704ea69e2e3d0408b2368ee74a88f573f14b885f11bfcfc06f14ba
+2026-11-05 18:41:17.3469|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-05 18:41:21.0744|INFO|RazorpayWebhook|  26............generatedSignature:4207e568cdb96ed3dd2acb163f2b8c721313f23f422e6cfd4f5b3cf72b2b5758
+2026-11-05 18:42:06.4418|INFO|RazorpayWebhook|webhook json body start:
+2026-11-05 18:42:08.2999|INFO|RazorpayWebhook|webhook eventname:virtual_account.credited

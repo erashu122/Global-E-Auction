@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'>
+<title>Bid Report</title>
+<style>
+body{font-family:Arial;background:#eef2f7;margin:0;padding:20px}
+.card{max-width:1100px;margin:auto;background:#fff;border-radius:10px;box-shadow:0 2px 8px #ccc;overflow:hidden}
+.header{background:linear-gradient(90deg,#0d6efd,#198754);color:#fff;padding:20px;text-align:center}
+.sec{padding:20px}
+.info{width:100%;border-collapse:collapse;margin-bottom:20px}
+.info td{padding:8px;border:1px solid #ddd}
+h2{margin:0}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{background:#0d6efd;color:#fff;padding:10px}
+.tbl td{padding:8px;border:1px solid #ddd}
+.tbl tr:nth-child(even){background:#f8f9fa}
+.badge{background:#198754;color:#fff;padding:4px 8px;border-radius:10px}
+.footer{background:#f4f4f4;text-align:center;padding:15px;font-size:12px}
+</style></head>
+<body><div class='card'>
+<div class='header'><h2>GLOBAL E-AUCTIONS</h2><div>Bid Result & Bid History Report</div></div>
+<div class='sec'>
+<table class='info'>
+<tr><td><b>Organization</b></td><td>{{organization}}</td><td><b>Event</b></td><td>{{eventname}}</td></tr>
+<tr><td><b>Event Type</b></td><td>{{eventtype}}</td><td><b>Event Starts on</b></td><td>{{start}}</td></tr>
+<tr><td><b>Ends On</b></td><td>{{end}}</td><td><b>Status</b></td><td><span class='badge'>Completed</span></td></tr>
+</table>
+
+<h2 style="background: linear-gradient(90deg,#198754,#0d6efd); color: #fff; margin-bottom: 10px; padding: 12px; text-align: center; margin-top: 20px; border-radius: 5px;">
+Bid Result Summary
+</h2>
+
+<table style="width:100%;border-collapse:collapse;font-family:Arial;font-size:13px;">
+
+<thead>
+
+    <tr style="background:#0d6efd;color:#fff;">
+
+        <th style="padding:8px;border:1px solid #ddd;">Sl No</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Auction No</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Item</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Qty</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">UOM</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Start Bid<br>Price</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">winning<br>Bid</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">L1 Party</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">L2 Party</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">L3 Party</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">L4 Party</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Bidders</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Bids</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Activated</th>
+
+        <th style="padding:8px;border:1px solid #ddd;">Login</th>
+        <th style="padding:8px;border:1px solid #ddd;">Status</th>
+
+    </tr>
+
+</thead>
+
+<tbody>
+
+{{resultbody}}
+
+</tbody>
+
+</table>
+
+<h3 style="background: linear-gradient(90deg,#198754,#0d6efd); color: #fff; padding: 12px; text-align: center; margin-top: 20px; margin-bottom: 10px; border-radius: 5px;">Bid History Report</h3>
+<table class='tbl'>
+    <thead>
+        <tr><th>Sr</th><th>Bidder</th><th>Company</th><th>Bid Amount</th><th>Company</th><th>Bid Time</th><th>IP Address</th><th>Status</th></tr>
+    </thead>
+    <tbody>{{Bidbody}}</tbody>
+</table>
+
+
+</div>
+<div class='footer'>
+<b>Global E-Auctions & E-Procurement</b><br>
+www.globaleauction.com | www.global-eauction.com<br>
+This is a computer generated report and does not require a signature.
+</div></div></body></html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sale Order</title>
+<style>
+    @page { size: A4; margin: 14mm; }
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #111;
+        background: #fff;
+        font-size: 8pt;
+        line-height: 1.2;
+    }
+    .page {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 8px;
+    }
+    h1 {
+        text-align: center;
+        font-size: 20px;
+        margin: 0 0 12px;
+        letter-spacing: .4px;
+    }
+    h2 {
+        font-size: 14px;
+        margin: 14px 0 6px;
+        border-bottom: 1px solid #222;
+        padding-bottom: 3px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 8px;
+    }
+    th, td {
+        border: 1px solid #333;
+        padding: 5px 6px;
+        vertical-align: top;
+    }
+     td div {
+        margin-bottom: 5px ;
+    }
+    th {
+        font-weight: 700;
+        text-align: center;
+        background: #f2f2f2;
+    }
+    .no-border td {
+        border: none;
+        padding: 2px 5px;
+    }
+    .two-col td { width: 50%; }
+    .label { font-weight: 700; }
+    .center { text-align: center; }
+    .right { text-align: right; }
+    .small { font-size: 10.5px; }
+    .notice {
+        border: 1px solid #333;
+        padding: 8px;
+        margin-top: 8px;
+    }
+    .footer {
+        margin-top: 16px;
+        font-size: 11px;
+    }
+    .header-line {
+        border: 0;
+        border-top: 3px solid #2365a5;
+        margin: 5px 0 20px;
+    }
+   
+    ul { margin: 5px 0 5px 18px; padding: 0; }
+    @media print {
+        .page { max-width: none; padding: 0; }
+    }
+</style>
+</head>
+<body>
+
+    <div class="page">
+        <table width="100%" border="0" cellpadding="0" cellspacing="0"
+               style="width:100%; border:0; border-collapse:collapse;">
+            <tr>
+                <td width="20%" align="left" valign="middle"
+                    border="0" style="border:0; padding:0;">
+                    <img src="resources/images/logo.png" width="90" height="70" />
+                </td>
+
+                <td width="60%" align="center" valign="middle"
+                    height="80"
+                    style="border:0; padding:0; vertical-align:middle; text-align:center;">
+
+                    <h2 style="font-size:18px;font-weight:600; margin:0; padding:0;">
+                        SALE ORDER (SO)
+                    </h2>
+
+                </td>
+
+                <td width="20%" align="right" valign="middle"
+                    border="0" style="border:0; padding:0;">
+                    <img src="img/bhel.png" width="90" height="70" />
+                </td>
+            </tr>
+        </table>
+
+        <hr class="header-line" />
+
+        <table class="two-col">
+            <tr>
+                <th>Buyer Details</th>
+                <th>Seller Details</th>
+            </tr>
+            <tr>
+                <td>
+                    <div><span class="label">Name:</span> {{CompanyName}}</div>
+                    <div><span class="label">Email ID:</span> {{Email}}</div>
+                    <div><span class="label">Owner Name:</span> {{Name}}</div>
+                    <div><span class="label">Address:</span> {{Address}}</div>
+                    <div><span class="label">Mobile No.:</span> {{Mobile}}</div>
+                    <div><span class="label">GSTIN:</span> {{GST}}</div>
+                    <div><span class="label">PAN No.:</span> {{PAN}}</div>
+                </td>
+                <td>
+                    <div><span class="label">Name:</span> BHARAT HEAVY ELECTRICALS LIMITED (BHEL), Bhopal</div>
+                    <div><span class="label">Department:</span> SDX</div>
+                    <div><span class="label">Contact Person:</span> Mr. ANSU MALI TIWARI</div>
+                    <div><span class="label">Mobile No.:</span> 9910929775</div>
+                    <div><span class="label">GSTIN:</span> 23AAACB4146P1ZN</div>
+                    <div><span class="label">PAN No.:</span> AAACB4146P</div>
+                </td>
+            </tr>
+        </table>
+
+        <h2>Seller Bank Details</h2>
+        <table>
+            <tr><td class="label">Name of Bank</td><td>State Bank of India</td></tr>
+            <tr><td class="label">Branch</td><td>HET Piplani, Bhopal – 462021 (MP)</td></tr>
+            <tr><td class="label">Account Type</td><td>Current Account</td></tr>
+            <tr><td class="label">Account Name</td><td>Bharat Heavy Electricals Limited (BHEL)</td></tr>
+            <tr><td class="label">Account No.</td><td>30855948540</td></tr>
+            <tr><td class="label">IFSC Code</td><td>SBIN0000519</td></tr>
+            <tr><td class="label">MICR Code</td><td>462002011</td></tr>
+        </table>
+
+        <table>
+            <tr>
+                <td class="label">Sale Order No.</td>
+                <td>GEAPL/BHEL-SDX-BHOPAL/260034/2600002</td>
+            </tr>
+            <tr><td class="label">Date</td><td>{{Date}}</td></tr>
+            <tr><td class="label">Event / Auction ID</td><td>{{EventNo}}</td></tr>
+            <tr><td class="label">SIM No.</td><td>260034</td></tr>
+            <tr><td class="label">Period of Auction Date &amp; Time</td><td>{{startDate}} to {{EndDate}}</td></tr>
+        </table>
+
+        <h2>Buyer Bank Details</h2>
+        <table>
+            <tr><td class="label">Bank</td><td>HDFC BANK</td></tr>
+            <tr><td class="label">Branch</td><td>62, Nav-Bahar Ground Floor, Hotel Blue Star, Hamidia Road, Near Sangam Talkies, Over Bridge Corner, Bhopal, Madhya Pradesh – 462001</td></tr>
+            <tr><td class="label">IFSC Code</td><td>HDFC0000400</td></tr>
+            <tr><td class="label">Account Number</td><td>50200067221626</td></tr>
+            <tr><td class="label">Account Type</td><td>Current Account</td></tr>
+            <tr><td class="label">Payee / Account Name</td><td>DK ENTERPRIZES</td></tr>
+        </table>
+
+        <h2>Security Deposit Details</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>NEFT Number</th>
+                <th>Favouring</th>
+                <th>Amount with GST</th>
+            </tr>
+            <tr>
+                <td>10/09/2026</td>
+                <td>UTR-HDFCH01256309076</td>
+                <td>BHEL Account</td>
+                <td>Rs. 23,843.6 /-</td>
+            </tr>
+        </table>
+
+        <h2>EMD Transfer to BHEL Details</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>NEFT Number</th>
+                <th>Favouring</th>
+                <th>Amount with GST</th>
+                <th>Transferred By</th>
+            </tr>
+            <tr>
+                <td>11/09/2026</td>
+                <td>UTR-INDBH11095177671</td>
+                <td>BHEL Account</td>
+                <td>Rs. 3792 /-</td>
+                <td>Global E Auction</td>
+            </tr>
+        </table>
+
+        <h2>Sale Order Letter</h2>
+        <p>With reference to all the above details, we are pleased to confirm your rate for the following item as per the details given below.</p>
+
+        <h2>Lot Details</h2>
+        <table class="small">
+            <tr>
+                <th>Lot No.</th>
+                <th>Location</th>
+                <th>Unit</th>
+                <th>Qty</th>
+                <th>Unit Rate</th>
+                <th>Material Value</th>
+                <th>GST %</th>
+                <th>GST Amount</th>
+                <th>TCS %</th>
+                <th>TCS Amount</th>
+                <th>Sur. Charge</th>
+                <th>Total Price with GST, TCS &amp; Surcharge</th>
+                <th>Lifting By</th>
+            </tr>
+            <tr class="center">
+                <td>1</td>
+                <td>{{Location}}</td>
+                <td>{{Unit}}</td>
+                <td>{{Quantity}}</td>
+                <td>{{HighestPrice}}/-</td>
+                <td>{{TotalAmount}}/-</td>
+                <td>{{GST}}</td>
+                <td>{{GSTAmount}}/-</td>
+                <td>{{CGST}}</td>
+                <td>{{SCTamount}}/-</td>
+                <td>0</td>
+                <td>{{TaxAmount}}/-</td>
+                <td>{{PaymentDate}}</td>
+            </tr>
+        </table>
+    </div>
+
+<div class="page">
+    <h2>Scrap Material Description</h2>
+    <p>
+        Fire extinguisher cylinders in damaged/broken, rusted/unrusted &amp; dismantelled condition with or without metallic or non-metallic attachments.
+        To be taken as is where is basis. Any kind of sorting is not allowed &amp; site is to be cleared in sweeping condition.
+        The quantity in actual may turn out to be more or less than the estimated quantity.
+        The buyer has to lift all the scrap material. (Material code-OM-16), Quantity Variation +/- 20%.
+    </p>
+
+    <p>
+        You are requested to deposit INR {{BalanceAmount}} /- by way of NEFT/RTGS favouring BHEL-Bhopal (SDX) as per payment terms of STC for the above lot.
+    </p>
+
+    <h2>Terms &amp; Conditions</h2>
+    <p>As per the STC, last date for payment &amp; lifting and delivery is as given below.</p>
+    <ol>
+        <li>Quantity Variation / tolerance +/- 20% Refer SIM details (26034) and STC as given in the Auction tender.</li>
+        <li>All terms and conditions of STC (as given in the Auction tender) to be strictly followed unless otherwise specified anywhere.</li>
+        <li>Lifting on or before – {{PaymentDate}} (as per clause 11.2 of STC of BHEL).</li>
+        <li>Payment terms – 2 installment (as per clause 11.1 of STC of BHEL).</li>
+    </ol>
+
+    <p>
+        Please note that in case you fail to make payment towards material value and other charges for any or all lots,
+        your security deposit for the corresponding lots shall be forfeited.
+        If you have already made payment towards material value and other dues, the above payment instructions may be ignored.
+    </p>
+
+    <div class="footer">
+        <p>Thanks &amp; Kind regard</p>
+        <p><strong>TEAM, GLOBAL E AUCTION</strong></p>
+        <p>E-mail: operation@global-eauction.com</p>
+        <p>Mob: 9582263207</p>
+        <p>S-10, IInd Floor "Star City Mall", Mayur Palace, Mayur Vihar-I, (Extn.) New Delhi-110091, India</p>
+        <p>Telephone: +91-11-47087983</p>
+        <p>Web: www.globaleauction.com : For All Type of e-Auctions</p>
+        <p>www.global-e-auction.com : For All Type of e-Auctions</p>
+        <p>www.globaleauctions.in : For Logistics and Bank e-Auctions</p>
+        <p>www.instituteforecommerce.com : For Imparting Training on e-Commerce</p>
+    </div>
+</div>
+
+</body>
+</html>

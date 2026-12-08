@@ -1,0 +1,3 @@
+ALTER TABLE `dbauctioners`.`tblautobids` ADD COLUMN `c_bidStatus` VARCHAR(10) NULL AFTER `t_BidTime`; 
+
+ALTER TABLE `dbauctioners`.`tblbids` ADD COLUMN `c_bidStatus` VARCHAR(10) NULL AFTER `t_BidTime`; 

@@ -1,0 +1,105 @@
+2026-06-28 08:07:00.8527|INFO|_Default|default page postback
+2026-06-28 08:07:03.5136|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:07:03.5265|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:07:06.6305|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:07:06.6305|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:07:16.2381|INFO|login|Login Page Start.
+2026-06-28 08:07:28.1086|INFO|login|Login Failed Due to Invalid ID : admin
+2026-06-28 08:07:58.3877|INFO|login|Login successfully------------admin
+2026-06-28 08:08:15.1829|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:08:15.1829|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:09:01.9666|INFO|login|Login Page Start.
+2026-06-28 08:09:09.0807|INFO|login|Login Failed Due to Invalid ID : support@global-eauction.com
+2026-06-28 08:09:27.7297|INFO|login|Login successfully------------support@global-eauction.com
+2026-06-28 08:09:27.8516|ERROR|login|Thread was being aborted.
+2026-06-28 08:09:50.4694|INFO|_Default|default page postback
+2026-06-28 08:09:51.0680|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:09:51.0680|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:09:53.7309|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:09:53.7309|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:10:26.2354|INFO|login|Login Page Start.
+2026-06-28 08:10:36.5433|INFO|login|Login Failed Due to Invalid ID : sunnypr24@gmail.com
+2026-06-28 08:11:01.4428|INFO|login|Login successfully------------sunnypr24@gmail.com
+2026-06-28 08:11:08.9044|INFO|AdminPage|customerline 39
+2026-06-28 08:11:28.6991|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-06-28 08:11:28.6991|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-06-28 08:11:54.0680|INFO|login|Login Page Start.
+2026-06-28 08:12:02.9775|INFO|login|Login Failed Due to Invalid ID : globaleauction01
+2026-06-28 08:12:20.9946|INFO|login|Login successfully------------globaleauction01
+2026-06-28 08:13:27.0993|INFO|DscImplementation|VerifyDSC Page Start.
+2026-06-28 08:13:44.1667|ERROR|Index_Cust|Specified argument was out of the range of valid values.
+Parameter name: index
+2026-06-28 08:14:44.5490|ERROR|Index_Cust|Specified argument was out of the range of valid values.
+Parameter name: index
+2026-06-28 08:15:31.2328|ERROR|Index_Cust|Specified argument was out of the range of valid values.
+Parameter name: index
+2026-06-28 08:18:40.7099|INFO|AcceptTNC|Term & condition accepted by :sunnypr24@gmail.com and id is 1884
+2026-06-28 08:22:57.4553|INFO|grid_details|bid placed  by :sunnypr24@gmail.com  for subevent 3754
+2026-06-28 08:23:25.7540|INFO|grid_details|bid placed  by :sunnypr24@gmail.com  for subevent 3755
+2026-06-28 08:24:01.2700|INFO|grid_details|bid placed  by :support@global-eauction.com  for subevent 3755
+2026-06-28 08:25:24.9041|INFO|grid_details|bid placed  by :sunnypr24@gmail.com  for subevent 3755
+2026-06-28 08:26:15.7186|ERROR|grid_details|Object reference not set to an instance of an object.
+2026-06-28 08:26:52.5218|ERROR|grid_details|Input string was not in a correct format.
+2026-06-28 08:32:07.2337|ERROR|grid_details|Object reference not set to an instance of an object.
+2026-06-28 08:33:53.1153|ERROR|grid_details|Input string was not in a correct format.
+2026-06-28 08:42:54.3450|INFO|grid_details|left time in second :
+2026-06-28 08:42:54.4166|ERROR|GenralFunction|Could not find file 'D:\bhel.globaleauction.com\logs.txt'.
+2026-06-28 08:42:54.4400|INFO|grid_details|bid placed  by :support@global-eauction.com  for subevent 3755
+2026-06-28 08:42:58.7517|ERROR|AppDetails|Object reference not set to an instance of an object.
+2026-06-28 08:43:21.7648|INFO|grid_details|left time in second :
+2026-06-28 08:43:21.8481|ERROR|GenralFunction|Could not find file 'D:\bhel.globaleauction.com\logs.txt'.
+2026-06-28 08:43:21.9484|INFO|grid_details|bid placed  by :sunnypr24@gmail.com  for subevent 3754
+2026-06-28 08:43:24.6526|ERROR|AppDetails|Object reference not set to an instance of an object.
+2026-06-28 08:44:36.2510|ERROR|clsBiddetails|Object reference not set to an instance of an object.
+2026-06-28 08:44:40.3726|INFO|grid_details|left time in second :
+2026-06-28 08:44:40.4313|ERROR|GenralFunction|Could not find file 'D:\bhel.globaleauction.com\logs.txt'.
+2026-06-28 08:44:40.4912|INFO|grid_details|bid placed  by :sunnypr24@gmail.com  for subevent 3755
+2026-06-28 08:44:57.8417|ERROR|AppDetails|Object reference not set to an instance of an object.

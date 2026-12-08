@@ -1,0 +1,1124 @@
+2026-09-10 13:41:51.1853|INFO|_Default|default page postback
+2026-09-10 13:41:56.3792|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:41:56.3792|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:41:56.3849|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:41:56.3849|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-09-10 13:42:00.4053|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:42:00.4053|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:42:00.4053|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:42:00.4053|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-09-10 13:42:23.3650|INFO|login|Login Page Start.
+2026-09-10 13:42:24.0694|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-09-10 13:42:52.5695|INFO|login|Login successfully------------GTT01
+2026-09-10 13:56:31.1051|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx(97): error CS1061: 'ASP.index_invi_aspx' does not contain a definition for 'GridView1_RowDataBound' and no extension method 'GridView1_RowDataBound' accepting a first argument of type 'ASP.index_invi_aspx' could be found (are you missing a using directive or an assembly reference?)
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:56:31.1051|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx(97): error CS1061: 'ASP.index_invi_aspx' does not contain a definition for 'GridView1_RowDataBound' and no extension method 'GridView1_RowDataBound' accepting a first argument of type 'ASP.index_invi_aspx' could be found (are you missing a using directive or an assembly reference?)
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:56:31.1051|ERROR|ASP.global_asax|   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:56:31.1051|ERROR|ASP.global_asax|d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx(97): error CS1061: 'ASP.index_invi_aspx' does not contain a definition for 'GridView1_RowDataBound' and no extension method 'GridView1_RowDataBound' accepting a first argument of type 'ASP.index_invi_aspx' could be found (are you missing a using directive or an assembly reference?)
+2026-09-10 13:59:59.1679|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60885
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: 30UzUYtbvEvI7DEMTTVijRIllK/XbhhesJh0AOtjXfqSpLm/Z3mYD6NxYDZ9T8prxg63PPrBXambwpJwqULYKCU2Ivysx7IMvlEeHLjnlJKT+raQuvbet/033pFDyHoO2vFVDGCnX5YnUNWZETILLMT4cNq1uSEGQ0Af3lkCUEIg7Ue1U9leObS3KeO44k/c6+C5Lm491kdo4sLBXLQpMbBePnmO0zezCNRs6EkSrKDibFN3G3kblASIWflmIiqtsZkyCbRD8m+DXhwvD0hJPnyn2jXGr/FuLUNIw9rj3YrrtxON3DegflnBg/0/v+F/EyJpDz1DH1PjQtz6xl6fy5ELcUw7Qe4gHSGDwbqFbjdbksMJO5FYDt9cKWuq2PmiVN88PYU2uWV9JtdL0HvaMJHsHZTvabmlXEwQd2JdiSApvrnfPZxpjQEF3Zw+Lej4M1w+CxAQkiIUOCM9oBmgoUtCNN1UXaajbNq+I6Qruem7WSxDy3Kjz15R1AZp5HofJYslNI286mdM05u842bR5GGp38ip0I/caf8OS0G/oBTSQbOghpasoSnD+Q2sgblNZoK4UIl23/5q+zIF70oKkQN8NVEhzKqe5gsXpkKY/dvrEmmsOJSQ3MnZxpBiPj4/vfswHV3hpOpXWx5v2GBnSUdzLpEgGs9yngXRdIUF99nS9Ma6HSOUWwQpx29gqguLiuSJy3Sz1FVjm+oF1PzIPb4E2ksLUFczSU82tTCxXkCwBX71KQIgWtBg8... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_1dixsv2e.8.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:59:59.1679|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60885
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: 30UzUYtbvEvI7DEMTTVijRIllK/XbhhesJh0AOtjXfqSpLm/Z3mYD6NxYDZ9T8prxg63PPrBXambwpJwqULYKCU2Ivysx7IMvlEeHLjnlJKT+raQuvbet/033pFDyHoO2vFVDGCnX5YnUNWZETILLMT4cNq1uSEGQ0Af3lkCUEIg7Ue1U9leObS3KeO44k/c6+C5Lm491kdo4sLBXLQpMbBePnmO0zezCNRs6EkSrKDibFN3G3kblASIWflmIiqtsZkyCbRD8m+DXhwvD0hJPnyn2jXGr/FuLUNIw9rj3YrrtxON3DegflnBg/0/v+F/EyJpDz1DH1PjQtz6xl6fy5ELcUw7Qe4gHSGDwbqFbjdbksMJO5FYDt9cKWuq2PmiVN88PYU2uWV9JtdL0HvaMJHsHZTvabmlXEwQd2JdiSApvrnfPZxpjQEF3Zw+Lej4M1w+CxAQkiIUOCM9oBmgoUtCNN1UXaajbNq+I6Qruem7WSxDy3Kjz15R1AZp5HofJYslNI286mdM05u842bR5GGp38ip0I/caf8OS0G/oBTSQbOghpasoSnD+Q2sgblNZoK4UIl23/5q+zIF70oKkQN8NVEhzKqe5gsXpkKY/dvrEmmsOJSQ3MnZxpBiPj4/vfswHV3hpOpXWx5v2GBnSUdzLpEgGs9yngXRdIUF99nS9Ma6HSOUWwQpx29gqguLiuSJy3Sz1FVjm+oF1PzIPb4E2ksLUFczSU82tTCxXkCwBX71KQIgWtBg8... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_1dixsv2e.8.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:59:59.1679|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_1dixsv2e.8.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 13:59:59.1679|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:10:17.4990|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 49746
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:10:17.4990|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 49746
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:10:17.4990|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:10:17.4990|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:04.3633|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55975
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:04.3633|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55975
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:04.3633|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:04.3633|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:05.4629|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 63845
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:05.4629|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 63845
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:05.4629|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:05.4629|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:08.7791|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 61738
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:08.7791|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 61738
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:08.7791|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:08.7791|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:15.4252|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60557
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.4252|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60557
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.4252|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.4252|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:15.9086|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55539
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.9086|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55539
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.9086|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:15.9086|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:16.4680|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55615
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.4680|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 55615
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.4680|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.4680|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:16.9415|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60328
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.9415|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 60328
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.9415|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:16.9415|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:18.2531|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 49310
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:18.2531|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 49310
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:18.2531|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:18.2531|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:22.3317|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 54888
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:22.3317|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 54888
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:22.3317|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:22.3317|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:36.6732|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 53926
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:36.6732|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 53926
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:36.6732|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:36.6808|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:12:37.1828|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 59500
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:37.1828|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 59500
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: bIH3pw2F7PqNy2RLIxfItFHjlNlC9YN01zKPXjzTezvzhXiv4Vhrq34tlOe/ofRDiJzdJW61TsLRsuwVrBIqMqVPB3Q7eN0kZu//kCrEJisDTK4WKRMMPUBbVtkD88fNAssvvk2ERBarMDYs6huahj4GxYQ1kolH5wc0hob6JHHAj39LDP6fbAwDcu2rBkgwTO7w/BdwEOjd033ixyx3WLBEHDTmKZ4k3CutRMKzTlZauLhXXy7Y+C0i6yrv3DG4tCGIMZaNKX1hoXb9hLoN5o7K3JZJgnpVtYVrdl+f3PPEbD7p+pgWCCUFOyy3bCkGnYkwUsJmVAsGzkuVS2laQJ4YwXg8GkWg5mAFwwa+E8G2gZQ8Ww0PA4IH6xlAjCtHd7UW7VWpVUTGIRmAjdH5nRmvGjSbrSzQPkBCmigYSOaV2wCSivs7GVpeKuYNzvtoaGkHVBprA3Yt+pNmDj3cdcem+U3hD7pchUj+rm48ErCL3MbIN+61k8hXJemOLHG56lWFchNFdDl66yVkQ3McUNTew/VCHdGCeY/ljhfQrMJi5pULcPtExGzQJXRVBgQRbZ2vtHET2/fMxj6NhWYF/ymTa0GOAoFmQBaLFrAlVCxjJiZS8xGsm4GRgl6m//6UypT8fRbqnqLbV4Ryr3e3y+wXxfIhylVUDxT9r+ErBrhZu54FaZjHI+CBcQdgdcvYjlyowoRNgv6nudjjVVy3Fay7qtRPLhh9+bW7N9YYlqk5/pl7itjo257pc... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:37.1828|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_cr4vxz1w.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:12:37.1828|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:25:11.0247|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 58824
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: g8mXRQ6qWxrikZTydGqXIw7MzHXRFryfBhdBvXR706+dDPGrV1EwVFoTYnZUQcGi3NlAPWZgf4a+TyvaahtNQq/iSyhVcjy8aK2rGbW+wp7KrxqvyJBqJFxkHrPcXvDQ9B0Pt6SgbUmn/pYFNjx4IFNyb4l2HD2qws19dlmQ6EMP7u9IPTuEC61ZymyH1BVlq3oKzqTtoFmma5YxHVpx1LkgYB91HnAtviJEZ7xQlUDaV7G4jjMI7Psjgj+mE5Po3812r2odL9yGcyVTTgVr/Mypdhxr79I8zvWjB8xfNfiWewgLeFWlgLmo4w3UG8yr57XaBUFobkQXAsd1OybovkaKvEELlexD7AdP8bHP9Kjz/9KXE2YO4zgbjQ9zh7ir10MINhKTo/QiklWDQ1V9ROwbAxbzougQdI8WtfCPgATdTKo1KfHTycAJjKn3VzEZ8v54J2SqBgU03PUF/7I7ZPmHUTMRoJTT7JP/2uJ5JlWJ043Ux4t/e4+sxRXHKSGzNxtAK+mXbWCpAfoCmIT3eoZorLa9ygrRl55qUT17ZaDRtv1ZUW65oOO5Z6z23RJXV7/NMMr+ep9rXTRYzDyRyp0evR0ygQC2oV9+Zb+pbIIVaj6RM6YOXOZwUR1RakVgepl4FxuZOLI8PvzkbjzKPZbpggNeR1LYE7uLJMfwMyM6I6clvxCqb/1RCpilgikfySilUgnPhtzr3xH0du2ZoaDUH8PoRyKIZizf16lCIWuQ21tkKWvZ5ZBj7... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_rzkuptv5.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:25:11.0609|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The client disconnected. ---> System.Web.UI.ViewStateException: Invalid viewstate. 
+	Client IP: ::1
+	Port: 58824
+	Referer: http://localhost:52573/Index-Invi.aspx
+	Path: /Index-Invi.aspx
+	User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 Edg/152.0.0.0
+	ViewState: g8mXRQ6qWxrikZTydGqXIw7MzHXRFryfBhdBvXR706+dDPGrV1EwVFoTYnZUQcGi3NlAPWZgf4a+TyvaahtNQq/iSyhVcjy8aK2rGbW+wp7KrxqvyJBqJFxkHrPcXvDQ9B0Pt6SgbUmn/pYFNjx4IFNyb4l2HD2qws19dlmQ6EMP7u9IPTuEC61ZymyH1BVlq3oKzqTtoFmma5YxHVpx1LkgYB91HnAtviJEZ7xQlUDaV7G4jjMI7Psjgj+mE5Po3812r2odL9yGcyVTTgVr/Mypdhxr79I8zvWjB8xfNfiWewgLeFWlgLmo4w3UG8yr57XaBUFobkQXAsd1OybovkaKvEELlexD7AdP8bHP9Kjz/9KXE2YO4zgbjQ9zh7ir10MINhKTo/QiklWDQ1V9ROwbAxbzougQdI8WtfCPgATdTKo1KfHTycAJjKn3VzEZ8v54J2SqBgU03PUF/7I7ZPmHUTMRoJTT7JP/2uJ5JlWJ043Ux4t/e4+sxRXHKSGzNxtAK+mXbWCpAfoCmIT3eoZorLa9ygrRl55qUT17ZaDRtv1ZUW65oOO5Z6z23RJXV7/NMMr+ep9rXTRYzDyRyp0evR0ygQC2oV9+Zb+pbIIVaj6RM6YOXOZwUR1RakVgepl4FxuZOLI8PvzkbjzKPZbpggNeR1LYE7uLJMfwMyM6I6clvxCqb/1RCpilgikfySilUgnPhtzr3xH0du2ZoaDUH8PoRyKIZizf16lCIWuQ21tkKWvZ5ZBj7... ---> System.FormatException: Invalid length for a Base-64 char array or string.
+   at System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at System.Web.UI.ObjectStateFormatter.Deserialize(String inputString, Purpose purpose)
+   at System.Web.UI.Util.DeserializeWithAssert(IStateFormatter2 formatter, String serializedState, Purpose purpose)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   --- End of inner exception stack trace ---
+   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_rzkuptv5.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:25:11.0609|ERROR|ASP.global_asax|   at System.Web.UI.ViewStateException.ThrowError(Exception inner, String persistedState, String errorPageMessage, Boolean macValidationError)
+   at System.Web.UI.HiddenFieldPageStatePersister.Load()
+   at System.Web.UI.Page.LoadPageStateFromPersistenceMedium()
+   at System.Web.UI.Page.LoadAllState()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.index_invi_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_rzkuptv5.14.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:25:11.0609|ERROR|ASP.global_asax|The client disconnected.
+2026-09-10 14:58:25.9125|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(328): error CS0103: The name 'gvReport' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:58:25.9138|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(328): error CS0103: The name 'gvReport' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:58:25.9138|ERROR|ASP.global_asax|   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 14:58:25.9138|ERROR|ASP.global_asax|d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(328): error CS0103: The name 'gvReport' does not exist in the current context
+2026-09-10 15:09:15.1660|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(343): error CS0103: The name 'reportBody' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:09:15.1840|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(343): error CS0103: The name 'reportBody' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:09:15.1840|ERROR|ASP.global_asax|   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:09:15.2019|ERROR|ASP.global_asax|d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(343): error CS0103: The name 'reportBody' does not exist in the current context
+2026-09-10 15:28:09.1120|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'reportBody' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:28:09.1120|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'reportBody' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:28:09.1120|ERROR|ASP.global_asax|   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:28:09.1120|ERROR|ASP.global_asax|d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'reportBody' does not exist in the current context
+2026-09-10 15:33:34.7812|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'ltReportRows' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:33:34.7812|ERROR|ASP.global_asax|System.Web.HttpCompileException (0x80004005): d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'ltReportRows' does not exist in the current context
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:33:34.7812|ERROR|ASP.global_asax|   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-09-10 15:33:34.7894|ERROR|ASP.global_asax|d:\Globaleauction\bhel.globaleauction.com\Index-Invi.aspx.cs(344): error CS0103: The name 'ltReportRows' does not exist in the current context

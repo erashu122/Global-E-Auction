@@ -1,0 +1,965 @@
+2026-07-26 12:14:02.2108|ERROR|ASP.global_asax|System.Web.HttpUnhandledException (0x80004005): Exception of type 'System.Web.HttpUnhandledException' was thrown. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at griddetail.Page_Load(Object sender, EventArgs e) in d:\Globaleauction\bhel.globaleauction.com\griddetail.aspx.cs:line 75
+   at System.Web.UI.Control.OnLoad(EventArgs e)
+   at System.Web.UI.Control.LoadRecursive()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.griddetail_aspx.ProcessRequest(HttpContext context) in c:\Users\Pc\AppData\Local\Temp\Temporary ASP.NET Files\vs\f23a111c\529a26ef\App_Web_pjuttkwe.1.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:14:04.7903|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:14:04.7903|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:14:04.7941|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:14:04.7941|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-07-26 12:16:40.1220|INFO|login|Login Page Start.
+2026-07-26 12:16:40.8719|INFO|login|Login Failed Due to Invalid ID : admin
+2026-07-26 12:16:59.6942|INFO|login|Login successfully------------admin
+2026-07-26 12:18:43.9843|INFO|CreateEvent|Event created. name:forward auct
+2026-07-26 12:18:59.4582|INFO|CreateSubEvent|SubEvent created. name:auct12
+2026-07-26 12:18:59.4582|INFO|CreateSubEvent|SubEvent start date :26-Jul-2026  and start time:12:30 pm
+2026-07-26 12:19:08.8925|INFO|DscImplementation|VerifyDSC Page Start.
+2026-07-26 12:22:30.2991|INFO|_Default|default page postback
+2026-07-26 12:22:31.2476|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:31.2476|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:31.2476|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:31.2476|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-07-26 12:22:34.4221|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:34.4221|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:34.4221|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:34.4221|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-07-26 12:22:55.1031|INFO|login|Login Page Start.
+2026-07-26 12:22:55.5044|INFO|login|Login Failed Due to Invalid ID : xyz@123.com
+2026-07-26 12:22:57.8533|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:57.8533|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:57.8559|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:22:57.8559|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-07-26 12:25:12.0696|INFO|login|Login Page Start.
+2026-07-26 12:25:12.5212|INFO|login|Login Failed Due to Invalid ID : xyz@123.com
+2026-07-26 12:25:29.5754|INFO|login|Login successfully------------xyz@123.com
+2026-07-26 12:26:21.4179|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:26:21.4190|ERROR|ASP.global_asax|System.Web.HttpException (0x80004005): The file '/register.aspx' does not exist.
+   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:26:21.4190|ERROR|ASP.global_asax|   at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-07-26 12:26:21.4190|ERROR|ASP.global_asax|The file '/register.aspx' does not exist.
+2026-07-26 12:27:16.8165|INFO|login|Login Page Start.
+2026-07-26 12:27:18.6130|INFO|login|Login Failed Due to Invalid ID : sunny11@yopmail.com
+2026-07-26 12:27:33.2363|INFO|login|Login successfully------------sunny11@yopmail.com
+2026-07-26 12:27:58.7288|INFO|AcceptTNC|Term & condition accepted by :xyz@123.com and id is 1245
+2026-07-26 12:30:34.4973|INFO|griddetail|evt:11198
+2026-07-26 12:36:26.8582|INFO|griddetail|evt:11198
+2026-07-26 12:36:27.4408|INFO|griddetail|evt:11198
+2026-07-26 12:36:28.4574|INFO|griddetail|evt:11198
+2026-07-26 12:36:29.4572|INFO|griddetail|evt:11198
+2026-07-26 12:36:30.4486|INFO|griddetail|evt:11198
+2026-07-26 12:36:31.4455|INFO|griddetail|evt:11198
+2026-07-26 12:36:32.4428|INFO|griddetail|evt:11198
+2026-07-26 12:36:33.4387|INFO|griddetail|evt:11198
+2026-07-26 12:36:34.4525|INFO|griddetail|evt:11198
+2026-07-26 12:36:40.7872|INFO|griddetail|evt:11198
+2026-07-26 12:36:58.6008|INFO|griddetail|evt:11198
+2026-07-26 12:36:59.4375|INFO|griddetail|evt:11198
+2026-07-26 12:37:00.4365|INFO|griddetail|evt:11198
+2026-07-26 12:37:01.4412|INFO|griddetail|evt:11198
+2026-07-26 12:37:02.4494|INFO|griddetail|evt:11198
+2026-07-26 12:37:03.4413|INFO|griddetail|evt:11198
+2026-07-26 12:37:04.4396|INFO|griddetail|evt:11198
+2026-07-26 12:37:06.5510|INFO|griddetail|evt:11198
+2026-07-26 12:37:06.6876|INFO|griddetail|EnteredBid: 10110, HighestBid: 10100, nextbid: 10110, increment: 10
+2026-07-26 12:37:06.8827|INFO|griddetail|bid placed  by :xyz@123.com  for subevent 3761
+2026-07-26 12:37:07.1837|INFO|griddetail|evt:11198
+2026-07-26 12:37:07.4299|INFO|griddetail|evt:11198
+2026-07-26 12:37:08.4610|INFO|griddetail|evt:11198
+2026-07-26 12:37:09.4404|INFO|griddetail|evt:11198
+2026-07-26 12:37:10.9986|INFO|griddetail|evt:11198
+2026-07-26 12:37:12.0026|INFO|griddetail|evt:11198
+2026-07-26 12:37:13.0040|INFO|griddetail|evt:11198
+2026-07-26 12:37:13.6161|INFO|AcceptTNC|Term & condition accepted by :sunny11@yopmail.com and id is 3741
+2026-07-26 12:37:14.0089|INFO|griddetail|evt:11198
+2026-07-26 12:37:15.0031|INFO|griddetail|evt:11198
+2026-07-26 12:37:16.0173|INFO|griddetail|evt:11198
+2026-07-26 12:37:17.0090|INFO|griddetail|evt:11198
+2026-07-26 12:37:17.9986|INFO|griddetail|evt:11198
+2026-07-26 12:37:19.0078|INFO|griddetail|evt:11198
+2026-07-26 12:37:20.0241|INFO|griddetail|evt:11198
+2026-07-26 12:37:21.0223|INFO|griddetail|evt:11198
+2026-07-26 12:37:21.3484|INFO|griddetail|evt:11198
+2026-07-26 12:37:22.0104|INFO|griddetail|evt:11198
+2026-07-26 12:37:22.3329|INFO|griddetail|evt:11198
+2026-07-26 12:37:23.0037|INFO|griddetail|evt:11198
+2026-07-26 12:37:23.3311|INFO|griddetail|evt:11198
+2026-07-26 12:37:24.0092|INFO|griddetail|evt:11198
+2026-07-26 12:37:24.3251|INFO|griddetail|evt:11198
+2026-07-26 12:37:25.0078|INFO|griddetail|evt:11198
+2026-07-26 12:37:25.3477|INFO|griddetail|evt:11198
+2026-07-26 12:37:26.0024|INFO|griddetail|evt:11198
+2026-07-26 12:37:26.3302|INFO|griddetail|evt:11198
+2026-07-26 12:37:27.0029|INFO|griddetail|evt:11198
+2026-07-26 12:37:27.3250|INFO|griddetail|evt:11198
+2026-07-26 12:37:28.0181|INFO|griddetail|evt:11198
+2026-07-26 12:37:28.3327|INFO|griddetail|evt:11198
+2026-07-26 12:37:29.0083|INFO|griddetail|evt:11198
+2026-07-26 12:37:29.3257|INFO|griddetail|evt:11198
+2026-07-26 12:37:30.0078|INFO|griddetail|evt:11198
+2026-07-26 12:37:31.0130|INFO|griddetail|evt:11198
+2026-07-26 12:37:31.3263|INFO|griddetail|evt:11198
+2026-07-26 12:37:31.6653|INFO|griddetail|evt:11198
+2026-07-26 12:37:32.0069|INFO|griddetail|evt:11198
+2026-07-26 12:37:32.6461|INFO|griddetail|evt:11198
+2026-07-26 12:37:33.0010|INFO|griddetail|evt:11198
+2026-07-26 12:37:33.6448|INFO|griddetail|evt:11198
+2026-07-26 12:37:33.9987|INFO|griddetail|evt:11198
+2026-07-26 12:37:34.6470|INFO|griddetail|evt:11198
+2026-07-26 12:37:35.0062|INFO|griddetail|evt:11198
+2026-07-26 12:37:35.6452|INFO|griddetail|evt:11198
+2026-07-26 12:37:36.0052|INFO|griddetail|evt:11198
+2026-07-26 12:37:36.6589|INFO|griddetail|evt:11198
+2026-07-26 12:37:37.0073|INFO|griddetail|evt:11198
+2026-07-26 12:37:37.6518|INFO|griddetail|evt:11198
+2026-07-26 12:37:38.0074|INFO|griddetail|evt:11198
+2026-07-26 12:37:38.6507|INFO|griddetail|evt:11198
+2026-07-26 12:37:39.0084|INFO|griddetail|evt:11198
+2026-07-26 12:37:39.6490|INFO|griddetail|evt:11198
+2026-07-26 12:37:40.0059|INFO|griddetail|evt:11198
+2026-07-26 12:37:40.6452|INFO|griddetail|evt:11198
+2026-07-26 12:37:41.0075|INFO|griddetail|evt:11198
+2026-07-26 12:37:41.6380|INFO|griddetail|evt:11198
+2026-07-26 12:37:42.0068|INFO|griddetail|evt:11198
+2026-07-26 12:37:42.6479|INFO|griddetail|evt:11198
+2026-07-26 12:37:42.9963|INFO|griddetail|evt:11198
+2026-07-26 12:37:43.6674|INFO|griddetail|evt:11198
+2026-07-26 12:37:43.9683|INFO|griddetail|evt:11198
+2026-07-26 12:37:44.6144|INFO|griddetail|evt:11198
+2026-07-26 12:37:45.0053|INFO|griddetail|evt:11198
+2026-07-26 12:37:45.6500|INFO|griddetail|evt:11198
+2026-07-26 12:37:45.9990|INFO|griddetail|evt:11198
+2026-07-26 12:37:46.6923|INFO|griddetail|evt:11198
+2026-07-26 12:37:47.0182|INFO|griddetail|evt:11198
+2026-07-26 12:37:47.6435|INFO|griddetail|evt:11198
+2026-07-26 12:37:48.0066|INFO|griddetail|evt:11198
+2026-07-26 12:37:48.7522|INFO|griddetail|evt:11198
+2026-07-26 12:37:48.9803|INFO|griddetail|evt:11198
+2026-07-26 12:37:49.6160|INFO|griddetail|evt:11198
+2026-07-26 12:37:50.0191|INFO|griddetail|evt:11198
+2026-07-26 12:37:50.6494|INFO|griddetail|evt:11198
+2026-07-26 12:37:50.9959|INFO|griddetail|evt:11198
+2026-07-26 12:37:51.6557|INFO|griddetail|evt:11198
+2026-07-26 12:37:52.0287|INFO|griddetail|evt:11198
+2026-07-26 12:37:52.6531|INFO|griddetail|evt:11198
+2026-07-26 12:37:53.0197|INFO|griddetail|evt:11198
+2026-07-26 12:37:54.0096|INFO|griddetail|evt:11198
+2026-07-26 12:37:54.0902|INFO|griddetail|evt:11198
+2026-07-26 12:37:55.0260|INFO|griddetail|evt:11198
+2026-07-26 12:37:55.1238|INFO|griddetail|evt:11198
+2026-07-26 12:37:56.0252|INFO|griddetail|evt:11198
+2026-07-26 12:37:56.0936|INFO|griddetail|evt:11198
+2026-07-26 12:37:57.0171|INFO|griddetail|evt:11198
+2026-07-26 12:37:57.0987|INFO|griddetail|evt:11198
+2026-07-26 12:37:58.0173|INFO|griddetail|evt:11198
+2026-07-26 12:37:58.0839|INFO|griddetail|evt:11198
+2026-07-26 12:37:59.0382|INFO|griddetail|evt:11198
+2026-07-26 12:37:59.0433|INFO|griddetail|evt:11198
+2026-07-26 12:37:59.9987|INFO|griddetail|evt:11198
+2026-07-26 12:38:00.0539|INFO|griddetail|evt:11198
+2026-07-26 12:38:01.0153|INFO|griddetail|evt:11198
+2026-07-26 12:38:01.1156|INFO|griddetail|evt:11198
+2026-07-26 12:38:02.0092|INFO|griddetail|evt:11198
+2026-07-26 12:38:02.1118|INFO|griddetail|evt:11198
+2026-07-26 12:38:03.0058|INFO|griddetail|evt:11198
+2026-07-26 12:38:03.1204|INFO|griddetail|evt:11198
+2026-07-26 12:38:04.0129|INFO|griddetail|evt:11198
+2026-07-26 12:38:04.1108|INFO|griddetail|evt:11198
+2026-07-26 12:38:05.0149|INFO|griddetail|evt:11198
+2026-07-26 12:38:05.1134|INFO|griddetail|evt:11198
+2026-07-26 12:38:06.0210|INFO|griddetail|evt:11198
+2026-07-26 12:38:06.1115|INFO|griddetail|evt:11198
+2026-07-26 12:38:07.0614|INFO|griddetail|evt:11198
+2026-07-26 12:38:07.1104|INFO|griddetail|evt:11198
+2026-07-26 12:38:08.0603|INFO|griddetail|evt:11198
+2026-07-26 12:38:08.0603|INFO|griddetail|evt:11198
+2026-07-26 12:38:09.0093|INFO|griddetail|evt:11198
+2026-07-26 12:38:09.1157|INFO|griddetail|evt:11198
+2026-07-26 12:38:10.0153|INFO|griddetail|evt:11198
+2026-07-26 12:38:11.0149|INFO|griddetail|evt:11198
+2026-07-26 12:38:12.0108|INFO|griddetail|evt:11198
+2026-07-26 12:38:13.0089|INFO|griddetail|evt:11198
+2026-07-26 12:38:14.0075|INFO|griddetail|evt:11198
+2026-07-26 12:38:15.0046|INFO|griddetail|evt:11198
+2026-07-26 12:38:16.0190|INFO|griddetail|evt:11198
+2026-07-26 12:38:17.0118|INFO|griddetail|evt:11198
+2026-07-26 12:38:18.0054|INFO|griddetail|evt:11198
+2026-07-26 12:38:19.0108|INFO|griddetail|evt:11198
+2026-07-26 12:38:20.0145|INFO|griddetail|evt:11198
+2026-07-26 12:38:21.0132|INFO|griddetail|evt:11198
+2026-07-26 12:38:22.0166|INFO|griddetail|evt:11198
+2026-07-26 12:38:23.0131|INFO|griddetail|evt:11198
+2026-07-26 12:38:24.0078|INFO|griddetail|evt:11198
+2026-07-26 12:38:24.3454|INFO|griddetail|evt:11198
+2026-07-26 12:38:25.0156|INFO|griddetail|evt:11198
+2026-07-26 12:38:26.0189|INFO|griddetail|evt:11198
+2026-07-26 12:38:26.4295|INFO|griddetail|evt:11198
+2026-07-26 12:38:27.0037|INFO|griddetail|evt:11198
+2026-07-26 12:38:27.4416|INFO|griddetail|evt:11198
+2026-07-26 12:38:28.0117|INFO|griddetail|evt:11198
+2026-07-26 12:38:29.0489|INFO|griddetail|evt:11198
+2026-07-26 12:38:29.0489|INFO|griddetail|evt:11198
+2026-07-26 12:38:30.0623|INFO|griddetail|evt:11198
+2026-07-26 12:38:30.1068|INFO|griddetail|evt:11198
+2026-07-26 12:38:31.0400|INFO|griddetail|evt:11198
+2026-07-26 12:38:31.0755|INFO|griddetail|evt:11198
+2026-07-26 12:38:32.0408|INFO|griddetail|evt:11198
+2026-07-26 12:38:32.0477|INFO|griddetail|evt:11198
+2026-07-26 12:38:33.0156|INFO|griddetail|evt:11198
+2026-07-26 12:38:33.0715|INFO|griddetail|evt:11198
+2026-07-26 12:38:34.0126|INFO|griddetail|evt:11198
+2026-07-26 12:38:34.0692|INFO|griddetail|evt:11198
+2026-07-26 12:38:35.0414|INFO|griddetail|evt:11198
+2026-07-26 12:38:35.0781|INFO|griddetail|evt:11198
+2026-07-26 12:38:36.0429|INFO|griddetail|evt:11198
+2026-07-26 12:38:36.0832|INFO|griddetail|evt:11198
+2026-07-26 12:38:37.0037|INFO|griddetail|evt:11198
+2026-07-26 12:38:37.0938|INFO|griddetail|evt:11198
+2026-07-26 12:38:38.0434|INFO|griddetail|evt:11198
+2026-07-26 12:38:38.0434|INFO|griddetail|evt:11198
+2026-07-26 12:38:39.0467|INFO|griddetail|evt:11198
+2026-07-26 12:38:39.0901|INFO|griddetail|evt:11198
+2026-07-26 12:38:40.0453|INFO|griddetail|evt:11198
+2026-07-26 12:38:40.0823|INFO|griddetail|evt:11198
+2026-07-26 12:38:41.0415|INFO|griddetail|evt:11198
+2026-07-26 12:38:41.0836|INFO|griddetail|evt:11198
+2026-07-26 12:38:42.0390|INFO|griddetail|evt:11198
+2026-07-26 12:38:42.0757|INFO|griddetail|evt:11198
+2026-07-26 12:38:43.0427|INFO|griddetail|evt:11198
+2026-07-26 12:38:43.0837|INFO|griddetail|evt:11198
+2026-07-26 12:38:44.0382|INFO|griddetail|evt:11198
+2026-07-26 12:38:44.0769|INFO|griddetail|evt:11198
+2026-07-26 12:38:45.0154|INFO|griddetail|evt:11198
+2026-07-26 12:38:45.0770|INFO|griddetail|evt:11198
+2026-07-26 12:38:46.0304|INFO|griddetail|evt:11198
+2026-07-26 12:38:46.1035|INFO|griddetail|evt:11198
+2026-07-26 12:38:47.0398|INFO|griddetail|evt:11198
+2026-07-26 12:38:47.0398|INFO|griddetail|evt:11198
+2026-07-26 12:38:48.0481|INFO|griddetail|evt:11198
+2026-07-26 12:38:48.0912|INFO|griddetail|evt:11198
+2026-07-26 12:38:49.0453|INFO|griddetail|evt:11198
+2026-07-26 12:38:49.0453|INFO|griddetail|evt:11198
+2026-07-26 12:38:50.0412|INFO|griddetail|evt:11198
+2026-07-26 12:38:50.0837|INFO|griddetail|evt:11198
+2026-07-26 12:38:51.0187|INFO|griddetail|evt:11198
+2026-07-26 12:38:51.0925|INFO|griddetail|evt:11198
+2026-07-26 12:38:52.0080|INFO|griddetail|evt:11198
+2026-07-26 12:38:52.1133|INFO|griddetail|evt:11198
+2026-07-26 12:38:53.0167|INFO|griddetail|evt:11198
+2026-07-26 12:38:53.0898|INFO|griddetail|evt:11198
+2026-07-26 12:38:54.0064|INFO|griddetail|evt:11198
+2026-07-26 12:38:55.0060|INFO|griddetail|evt:11198
+2026-07-26 12:38:56.0092|INFO|griddetail|evt:11198
+2026-07-26 12:38:57.0056|INFO|griddetail|evt:11198
+2026-07-26 12:38:58.0053|INFO|griddetail|evt:11198
+2026-07-26 12:38:59.0111|INFO|griddetail|evt:11198
+2026-07-26 12:39:00.0062|INFO|griddetail|evt:11198
+2026-07-26 12:39:01.0067|INFO|griddetail|evt:11198
+2026-07-26 12:39:02.0008|INFO|griddetail|evt:11198
+2026-07-26 12:39:03.0124|INFO|griddetail|evt:11198
+2026-07-26 12:39:04.4443|INFO|griddetail|evt:11198
+2026-07-26 12:39:05.4468|INFO|griddetail|evt:11198
+2026-07-26 12:39:06.4364|INFO|griddetail|evt:11198
+2026-07-26 12:39:07.0129|INFO|griddetail|evt:11198
+2026-07-26 12:39:07.4402|INFO|griddetail|evt:11198
+2026-07-26 12:39:08.4412|INFO|griddetail|evt:11198
+2026-07-26 12:39:09.4465|INFO|griddetail|evt:11198
+2026-07-26 12:39:10.4387|INFO|griddetail|evt:11198
+2026-07-26 12:39:11.4392|INFO|griddetail|evt:11198
+2026-07-26 12:39:12.9973|INFO|griddetail|evt:11198
+2026-07-26 12:39:14.0066|INFO|griddetail|evt:11198
+2026-07-26 12:39:15.0132|INFO|griddetail|evt:11198
+2026-07-26 12:39:15.9988|INFO|griddetail|evt:11198
+2026-07-26 12:39:16.9865|INFO|griddetail|evt:11198
+2026-07-26 12:39:18.0088|INFO|griddetail|evt:11198
+2026-07-26 12:39:19.0078|INFO|griddetail|evt:11198
+2026-07-26 12:39:20.0085|INFO|griddetail|evt:11198
+2026-07-26 12:39:21.0027|INFO|griddetail|evt:11198
+2026-07-26 12:39:22.0182|INFO|griddetail|evt:11198
+2026-07-26 12:39:23.0026|INFO|griddetail|evt:11198
+2026-07-26 12:39:24.0187|INFO|griddetail|evt:11198
+2026-07-26 12:39:25.0045|INFO|griddetail|evt:11198
+2026-07-26 12:39:26.0015|INFO|griddetail|evt:11198
+2026-07-26 12:39:27.0034|INFO|griddetail|evt:11198
+2026-07-26 12:39:28.0115|INFO|griddetail|evt:11198
+2026-07-26 12:39:29.0054|INFO|griddetail|evt:11198
+2026-07-26 12:39:29.9918|INFO|griddetail|evt:11198
+2026-07-26 12:39:31.0047|INFO|griddetail|evt:11198
+2026-07-26 12:39:32.0088|INFO|griddetail|evt:11198
+2026-07-26 12:39:33.0396|INFO|griddetail|evt:11198
+2026-07-26 12:39:34.0191|INFO|griddetail|evt:11198
+2026-07-26 12:39:35.0215|INFO|griddetail|evt:11198
+2026-07-26 12:39:36.0163|INFO|griddetail|evt:11198
+2026-07-26 12:39:37.0182|INFO|griddetail|evt:11198
+2026-07-26 12:39:37.9996|INFO|griddetail|evt:11198
+2026-07-26 12:39:38.9994|INFO|griddetail|evt:11198
+2026-07-26 12:39:40.0062|INFO|griddetail|evt:11198
+2026-07-26 12:39:40.9938|INFO|griddetail|evt:11198
+2026-07-26 12:39:41.9966|INFO|griddetail|evt:11198
+2026-07-26 12:39:43.0020|INFO|griddetail|evt:11198
+2026-07-26 12:39:43.9996|INFO|griddetail|evt:11198
+2026-07-26 12:39:44.9968|INFO|griddetail|evt:11198
+2026-07-26 12:39:46.0078|INFO|griddetail|evt:11198
+2026-07-26 12:39:46.9986|INFO|griddetail|evt:11198
+2026-07-26 12:39:48.0006|INFO|griddetail|evt:11198
+2026-07-26 12:39:48.9986|INFO|griddetail|evt:11198
+2026-07-26 12:39:49.9916|INFO|griddetail|evt:11198
+2026-07-26 12:39:50.9958|INFO|griddetail|evt:11198
+2026-07-26 12:39:51.9958|INFO|griddetail|evt:11198
+2026-07-26 12:39:52.4306|INFO|griddetail|evt:11198
+2026-07-26 12:39:53.4338|INFO|griddetail|evt:11198
+2026-07-26 12:39:54.4367|INFO|griddetail|evt:11198
+2026-07-26 12:39:55.4358|INFO|griddetail|evt:11198
+2026-07-26 12:39:58.3233|INFO|griddetail|evt:11198
+2026-07-26 12:39:59.4336|INFO|griddetail|evt:11198
+2026-07-26 12:40:00.4314|INFO|griddetail|evt:11198
+2026-07-26 12:40:01.4543|INFO|griddetail|evt:11198
+2026-07-26 12:40:02.4332|INFO|griddetail|evt:11198
+2026-07-26 12:40:03.9975|INFO|griddetail|evt:11198
+2026-07-26 12:40:05.0003|INFO|griddetail|evt:11198
+2026-07-26 12:40:06.0138|INFO|griddetail|evt:11198
+2026-07-26 12:40:06.7812|INFO|griddetail|evt:11198
+2026-07-26 12:40:07.0127|INFO|griddetail|evt:11198
+2026-07-26 12:40:07.6546|INFO|griddetail|evt:11198
+2026-07-26 12:40:08.0063|INFO|griddetail|evt:11198
+2026-07-26 12:40:08.6495|INFO|griddetail|evt:11198
+2026-07-26 12:40:09.0140|INFO|griddetail|evt:11198
+2026-07-26 12:40:10.0078|INFO|griddetail|evt:11198
+2026-07-26 12:40:10.7715|INFO|griddetail|evt:11198
+2026-07-26 12:40:10.8883|INFO|griddetail|EnteredBid: 510, HighestBid: 500, nextbid: 510, increment: 10
+2026-07-26 12:40:11.0376|INFO|griddetail|evt:11198
+2026-07-26 12:40:11.1423|INFO|griddetail|bid placed  by :sunny11@yopmail.com  for subevent 3761
+2026-07-26 12:40:11.4058|INFO|griddetail|evt:11198
+2026-07-26 12:40:11.6489|INFO|griddetail|evt:11198
+2026-07-26 12:40:12.0024|INFO|griddetail|evt:11198
+2026-07-26 12:40:12.6505|INFO|griddetail|evt:11198
+2026-07-26 12:40:13.0034|INFO|griddetail|evt:11198
+2026-07-26 12:40:14.0002|INFO|griddetail|evt:11198
+2026-07-26 12:40:14.0882|INFO|griddetail|evt:11198
+2026-07-26 12:40:15.0027|INFO|griddetail|evt:11198
+2026-07-26 12:40:15.1010|INFO|griddetail|evt:11198
+2026-07-26 12:40:16.0198|INFO|griddetail|evt:11198
+2026-07-26 12:40:16.0941|INFO|griddetail|evt:11198
+2026-07-26 12:40:16.9995|INFO|griddetail|evt:11198
+2026-07-26 12:40:17.0522|INFO|griddetail|evt:11198
+2026-07-26 12:40:18.0053|INFO|griddetail|evt:11198
+2026-07-26 12:40:18.0922|INFO|griddetail|evt:11198
+2026-07-26 12:40:18.8555|INFO|griddetail|evt:11198
+2026-07-26 12:40:19.0066|INFO|griddetail|evt:11198
+2026-07-26 12:40:19.4337|INFO|griddetail|evt:11198
+2026-07-26 12:40:20.0038|INFO|griddetail|evt:11198
+2026-07-26 12:40:20.9980|INFO|griddetail|evt:11198
+2026-07-26 12:40:21.0724|INFO|griddetail|evt:11198
+2026-07-26 12:40:22.0079|INFO|griddetail|evt:11198
+2026-07-26 12:40:22.0452|INFO|griddetail|evt:11198
+2026-07-26 12:40:23.0485|INFO|griddetail|evt:11198
+2026-07-26 12:40:23.0485|INFO|griddetail|evt:11198
+2026-07-26 12:40:23.9984|INFO|griddetail|evt:11198
+2026-07-26 12:40:24.0883|INFO|griddetail|evt:11198
+2026-07-26 12:40:24.9708|INFO|griddetail|evt:11198
+2026-07-26 12:40:25.0115|INFO|griddetail|evt:11198
+2026-07-26 12:40:25.4383|INFO|griddetail|evt:11198
+2026-07-26 12:40:26.0072|INFO|griddetail|evt:11198
+2026-07-26 12:40:26.4389|INFO|griddetail|evt:11198
+2026-07-26 12:40:26.9952|INFO|griddetail|evt:11198
+2026-07-26 12:40:27.4334|INFO|griddetail|evt:11198
+2026-07-26 12:40:27.9991|INFO|griddetail|evt:11198
+2026-07-26 12:40:28.4511|INFO|griddetail|evt:11198
+2026-07-26 12:40:29.0031|INFO|griddetail|evt:11198
+2026-07-26 12:40:29.4385|INFO|griddetail|evt:11198
+2026-07-26 12:40:30.0014|INFO|griddetail|evt:11198
+2026-07-26 12:40:30.4481|INFO|griddetail|evt:11198
+2026-07-26 12:40:31.0037|INFO|griddetail|evt:11198
+2026-07-26 12:40:32.0022|INFO|griddetail|evt:11198
+2026-07-26 12:40:33.0382|INFO|griddetail|evt:11198
+2026-07-26 12:40:33.0382|INFO|griddetail|evt:11198
+2026-07-26 12:40:33.2954|INFO|griddetail|evt:11198
+2026-07-26 12:40:33.6316|INFO|griddetail|evt:11198
+2026-07-26 12:40:33.9977|INFO|griddetail|evt:11198
+2026-07-26 12:40:34.4376|INFO|griddetail|evt:11198
+2026-07-26 12:40:35.0019|INFO|griddetail|evt:11198
+2026-07-26 12:40:35.4304|INFO|griddetail|evt:11198
+2026-07-26 12:40:35.9998|INFO|griddetail|evt:11198
+2026-07-26 12:40:36.4293|INFO|griddetail|evt:11198
+2026-07-26 12:40:37.0020|INFO|griddetail|evt:11198
+2026-07-26 12:40:37.4356|INFO|griddetail|evt:11198
+2026-07-26 12:40:37.9711|INFO|griddetail|evt:11198
+2026-07-26 12:40:38.9755|INFO|griddetail|evt:11198
+2026-07-26 12:40:38.9986|INFO|griddetail|evt:11198
+2026-07-26 12:40:39.9698|INFO|griddetail|evt:11198
+2026-07-26 12:40:39.9836|INFO|griddetail|evt:11198
+2026-07-26 12:40:40.9766|INFO|griddetail|evt:11198
+2026-07-26 12:40:40.9915|INFO|griddetail|evt:11198
+2026-07-26 12:40:41.9752|INFO|griddetail|evt:11198
+2026-07-26 12:40:42.0046|INFO|griddetail|evt:11198
+2026-07-26 12:40:42.9739|INFO|griddetail|evt:11198
+2026-07-26 12:40:42.9864|INFO|griddetail|evt:11198
+2026-07-26 12:40:43.9754|INFO|griddetail|evt:11198
+2026-07-26 12:40:43.9878|INFO|griddetail|evt:11198
+2026-07-26 12:40:44.9715|INFO|griddetail|evt:11198
+2026-07-26 12:40:45.0019|INFO|griddetail|evt:11198
+2026-07-26 12:40:45.9730|INFO|griddetail|evt:11198
+2026-07-26 12:40:46.0102|INFO|griddetail|evt:11198
+2026-07-26 12:40:46.9731|INFO|griddetail|evt:11198
+2026-07-26 12:40:46.9986|INFO|griddetail|evt:11198
+2026-07-26 12:40:47.9707|INFO|griddetail|evt:11198
+2026-07-26 12:40:48.0038|INFO|griddetail|evt:11198
+2026-07-26 12:40:48.9736|INFO|griddetail|evt:11198
+2026-07-26 12:40:49.0036|INFO|griddetail|evt:11198
+2026-07-26 12:40:49.9742|INFO|griddetail|evt:11198
+2026-07-26 12:40:49.9889|INFO|griddetail|evt:11198
+2026-07-26 12:40:50.9734|INFO|griddetail|evt:11198
+2026-07-26 12:40:50.9854|INFO|griddetail|evt:11198
+2026-07-26 12:40:51.9735|INFO|griddetail|evt:11198
+2026-07-26 12:40:51.9852|INFO|griddetail|evt:11198
+2026-07-26 12:40:52.9752|INFO|griddetail|evt:11198
+2026-07-26 12:40:52.9890|INFO|griddetail|evt:11198
+2026-07-26 12:40:53.9727|INFO|griddetail|evt:11198
+2026-07-26 12:40:54.0018|INFO|griddetail|evt:11198
+2026-07-26 12:40:54.9699|INFO|griddetail|evt:11198
+2026-07-26 12:40:54.9939|INFO|griddetail|evt:11198
+2026-07-26 12:40:55.9844|INFO|griddetail|evt:11198
+2026-07-26 12:40:55.9844|INFO|griddetail|evt:11198
+2026-07-26 12:40:56.9743|INFO|griddetail|evt:11198
+2026-07-26 12:40:56.9977|INFO|griddetail|evt:11198
+2026-07-26 12:40:57.9734|INFO|griddetail|evt:11198
+2026-07-26 12:40:57.9896|INFO|griddetail|evt:11198
+2026-07-26 12:40:58.9713|INFO|griddetail|evt:11198
+2026-07-26 12:40:58.9889|INFO|griddetail|evt:11198
+2026-07-26 12:40:59.9732|INFO|griddetail|evt:11198
+2026-07-26 12:40:59.9997|INFO|griddetail|evt:11198
+2026-07-26 12:41:00.9756|INFO|griddetail|evt:11198
+2026-07-26 12:41:01.0015|INFO|griddetail|evt:11198
+2026-07-26 12:41:01.9708|INFO|griddetail|evt:11198
+2026-07-26 12:41:01.9837|INFO|griddetail|evt:11198
+2026-07-26 12:41:02.9726|INFO|griddetail|evt:11198
+2026-07-26 12:41:03.0009|INFO|griddetail|evt:11198
+2026-07-26 12:41:03.9720|INFO|griddetail|evt:11198
+2026-07-26 12:41:04.0037|INFO|griddetail|evt:11198
+2026-07-26 12:41:05.0123|INFO|griddetail|evt:11198
+2026-07-26 12:41:05.0489|INFO|griddetail|evt:11198
+2026-07-26 12:41:06.0032|INFO|griddetail|evt:11198
+2026-07-26 12:41:06.0813|INFO|griddetail|evt:11198
+2026-07-26 12:41:07.0076|INFO|griddetail|evt:11198
+2026-07-26 12:41:07.1114|INFO|griddetail|evt:11198
+2026-07-26 12:41:07.9993|INFO|griddetail|evt:11198
+2026-07-26 12:41:08.6635|INFO|griddetail|evt:11198
+2026-07-26 12:41:09.0045|INFO|griddetail|evt:11198
+2026-07-26 12:41:09.6437|INFO|griddetail|evt:11198
+2026-07-26 12:41:10.0007|INFO|griddetail|evt:11198
+2026-07-26 12:41:10.6386|INFO|griddetail|evt:11198
+2026-07-26 12:41:11.0016|INFO|griddetail|evt:11198
+2026-07-26 12:41:11.6551|INFO|griddetail|evt:11198
+2026-07-26 12:41:12.0020|INFO|griddetail|evt:11198
+2026-07-26 12:41:12.6536|INFO|griddetail|evt:11198
+2026-07-26 12:41:13.0018|INFO|griddetail|evt:11198
+2026-07-26 12:41:14.0047|INFO|griddetail|evt:11198
+2026-07-26 12:41:18.9204|INFO|griddetail|evt:11198
+2026-07-26 12:41:46.1977|INFO|griddetail|evt:11198
+2026-07-26 12:42:09.0486|INFO|griddetail|evt:11198
+2026-07-26 12:42:34.5134|INFO|griddetail|evt:11198
+2026-07-26 12:42:58.7676|INFO|griddetail|evt:11198
+2026-07-26 12:42:59.7752|INFO|griddetail|evt:11198
+2026-07-26 12:43:00.6402|INFO|griddetail|evt:11198
+2026-07-26 12:43:01.6578|INFO|griddetail|evt:11198
+2026-07-26 12:43:03.6574|INFO|griddetail|evt:11198
+2026-07-26 12:43:04.6522|INFO|griddetail|evt:11198
+2026-07-26 12:43:05.6629|INFO|griddetail|evt:11198
+2026-07-26 12:43:06.6426|INFO|griddetail|evt:11198
+2026-07-26 12:43:07.0044|INFO|griddetail|evt:11198
+2026-07-26 12:43:07.6660|INFO|griddetail|evt:11198
+2026-07-26 12:43:08.9694|INFO|griddetail|evt:11198
+2026-07-26 12:43:09.9707|INFO|griddetail|evt:11198
+2026-07-26 12:43:10.9701|INFO|griddetail|evt:11198
+2026-07-26 12:43:11.9684|INFO|griddetail|evt:11198
+2026-07-26 12:43:12.9688|INFO|griddetail|evt:11198
+2026-07-26 12:43:13.9692|INFO|griddetail|evt:11198
+2026-07-26 12:43:14.9682|INFO|griddetail|evt:11198
+2026-07-26 12:43:15.9681|INFO|griddetail|evt:11198
+2026-07-26 12:43:16.9712|INFO|griddetail|evt:11198
+2026-07-26 12:43:17.9695|INFO|griddetail|evt:11198
+2026-07-26 12:43:18.9695|INFO|griddetail|evt:11198
+2026-07-26 12:43:19.9686|INFO|griddetail|evt:11198
+2026-07-26 12:43:20.9765|INFO|griddetail|evt:11198
+2026-07-26 12:43:21.9678|INFO|griddetail|evt:11198
+2026-07-26 12:43:22.9726|INFO|griddetail|evt:11198
+2026-07-26 12:43:23.9679|INFO|griddetail|evt:11198
+2026-07-26 12:43:24.8691|INFO|griddetail|evt:11198
+2026-07-26 12:43:25.0019|INFO|griddetail|evt:11198
+2026-07-26 12:43:25.9950|INFO|griddetail|evt:11198
+2026-07-26 12:43:26.4388|INFO|griddetail|evt:11198
+2026-07-26 12:43:27.0116|INFO|griddetail|evt:11198
+2026-07-26 12:43:27.9987|INFO|griddetail|evt:11198
+2026-07-26 12:43:28.7550|INFO|griddetail|evt:11198
+2026-07-26 12:43:28.8677|INFO|griddetail|EnteredBid: 620, HighestBid: 610, nextbid: 620, increment: 10
+2026-07-26 12:43:29.0162|INFO|griddetail|evt:11198
+2026-07-26 12:43:29.1538|INFO|griddetail|bid placed  by :xyz@123.com  for subevent 3761
+2026-07-26 12:43:29.4852|INFO|griddetail|evt:11198
+2026-07-26 12:43:30.0023|INFO|griddetail|evt:11198
+2026-07-26 12:43:30.4375|INFO|griddetail|evt:11198
+2026-07-26 12:43:30.9998|INFO|griddetail|evt:11198
+2026-07-26 12:43:31.9965|INFO|griddetail|evt:11198
+2026-07-26 12:43:32.0850|INFO|griddetail|evt:11198
+2026-07-26 12:43:33.0071|INFO|griddetail|evt:11198
+2026-07-26 12:43:33.0852|INFO|griddetail|evt:11198
+2026-07-26 12:43:34.0070|INFO|griddetail|evt:11198
+2026-07-26 12:43:34.0833|INFO|griddetail|evt:11198
+2026-07-26 12:43:35.0212|INFO|griddetail|evt:11198
+2026-07-26 12:43:35.0985|INFO|griddetail|evt:11198
+2026-07-26 12:43:36.0050|INFO|griddetail|evt:11198
+2026-07-26 12:43:36.1077|INFO|griddetail|evt:11198
+2026-07-26 12:43:36.9985|INFO|griddetail|evt:11198
+2026-07-26 12:43:37.0651|INFO|griddetail|evt:11198
+2026-07-26 12:43:38.0115|INFO|griddetail|evt:11198
+2026-07-26 12:43:38.0435|INFO|griddetail|evt:11198
+2026-07-26 12:43:39.0104|INFO|griddetail|evt:11198
+2026-07-26 12:43:39.0443|INFO|griddetail|evt:11198
+2026-07-26 12:43:40.0034|INFO|griddetail|evt:11198
+2026-07-26 12:43:40.0867|INFO|griddetail|evt:11198
+2026-07-26 12:43:41.0013|INFO|griddetail|evt:11198
+2026-07-26 12:43:41.0988|INFO|griddetail|evt:11198
+2026-07-26 12:43:42.0096|INFO|griddetail|evt:11198
+2026-07-26 12:43:42.0443|INFO|griddetail|evt:11198
+2026-07-26 12:43:43.0427|INFO|griddetail|evt:11198
+2026-07-26 12:43:43.0438|INFO|griddetail|evt:11198
+2026-07-26 12:43:44.0138|INFO|griddetail|evt:11198
+2026-07-26 12:43:44.0517|INFO|griddetail|evt:11198
+2026-07-26 12:43:45.0089|INFO|griddetail|evt:11198
+2026-07-26 12:43:45.0490|INFO|griddetail|evt:11198
+2026-07-26 12:43:45.9995|INFO|griddetail|evt:11198
+2026-07-26 12:43:46.0753|INFO|griddetail|evt:11198
+2026-07-26 12:43:46.4338|INFO|griddetail|evt:11198
+2026-07-26 12:43:46.9970|INFO|griddetail|evt:11198
+2026-07-26 12:43:47.4483|INFO|griddetail|evt:11198
+2026-07-26 12:43:47.9967|INFO|griddetail|evt:11198
+2026-07-26 12:43:48.4374|INFO|griddetail|evt:11198
+2026-07-26 12:43:48.9964|INFO|griddetail|evt:11198
+2026-07-26 12:43:49.4344|INFO|griddetail|evt:11198
+2026-07-26 12:43:49.9999|INFO|griddetail|evt:11198
+2026-07-26 12:43:50.4293|INFO|griddetail|evt:11198
+2026-07-26 12:43:51.0052|INFO|griddetail|evt:11198
+2026-07-26 12:43:51.4365|INFO|griddetail|evt:11198
+2026-07-26 12:43:51.9978|INFO|griddetail|evt:11198
+2026-07-26 12:43:52.4288|INFO|griddetail|evt:11198
+2026-07-26 12:43:52.9990|INFO|griddetail|evt:11198
+2026-07-26 12:43:53.4372|INFO|griddetail|evt:11198
+2026-07-26 12:43:54.0024|INFO|griddetail|evt:11198
+2026-07-26 12:43:55.0003|INFO|griddetail|evt:11198
+2026-07-26 12:43:55.6593|INFO|griddetail|evt:11198
+2026-07-26 12:43:55.7931|INFO|griddetail|EnteredBid: 640, HighestBid: 630, nextbid: 640, increment: 10
+2026-07-26 12:43:56.0783|INFO|griddetail|evt:11198
+2026-07-26 12:43:56.1514|INFO|griddetail|bid placed  by :xyz@123.com  for subevent 3761
+2026-07-26 12:43:56.4552|INFO|griddetail|evt:11198
+2026-07-26 12:43:57.0005|INFO|griddetail|evt:11198
+2026-07-26 12:43:57.4377|INFO|griddetail|evt:11198
+2026-07-26 12:43:58.0085|INFO|griddetail|evt:11198
+2026-07-26 12:43:58.4379|INFO|griddetail|evt:11198
+2026-07-26 12:43:59.0003|INFO|griddetail|evt:11198
+2026-07-26 12:43:59.4379|INFO|griddetail|evt:11198
+2026-07-26 12:44:00.0033|INFO|griddetail|evt:11198
+2026-07-26 12:44:00.4493|INFO|griddetail|evt:11198
+2026-07-26 12:44:00.9895|INFO|griddetail|evt:11198
+2026-07-26 12:44:01.4575|INFO|griddetail|evt:11198
+2026-07-26 12:44:02.0176|INFO|griddetail|evt:11198
+2026-07-26 12:44:03.0145|INFO|griddetail|evt:11198
+2026-07-26 12:44:03.4441|INFO|griddetail|evt:11198
+2026-07-26 12:44:04.0035|INFO|griddetail|evt:11198
+2026-07-26 12:44:04.4314|INFO|griddetail|evt:11198
+2026-07-26 12:44:04.9965|INFO|griddetail|evt:11198
+2026-07-26 12:44:05.9967|INFO|griddetail|evt:11198
+2026-07-26 12:44:06.9974|INFO|griddetail|evt:11198
+2026-07-26 12:44:07.0776|INFO|griddetail|evt:11198
+2026-07-26 12:44:07.2664|INFO|griddetail|evt:11198
+2026-07-26 12:44:07.4900|INFO|griddetail|evt:11198
+2026-07-26 12:44:08.0416|INFO|griddetail|evt:11198
+2026-07-26 12:44:08.4348|INFO|griddetail|evt:11198
+2026-07-26 12:44:09.4340|INFO|griddetail|evt:11198
+2026-07-26 12:44:10.4339|INFO|griddetail|evt:11198
+2026-07-26 12:44:11.4489|INFO|griddetail|evt:11198
+2026-07-26 12:44:12.4338|INFO|griddetail|evt:11198
+2026-07-26 12:44:13.4334|INFO|griddetail|evt:11198
+2026-07-26 12:44:14.1637|INFO|griddetail|evt:11198
+2026-07-26 12:44:15.0034|INFO|griddetail|evt:11198
+2026-07-26 12:44:15.6538|INFO|griddetail|evt:11198
+2026-07-26 12:44:16.0198|INFO|griddetail|evt:11198
+2026-07-26 12:44:16.6415|INFO|griddetail|evt:11198
+2026-07-26 12:44:17.0074|INFO|griddetail|evt:11198
+2026-07-26 12:44:17.6437|INFO|griddetail|evt:11198
+2026-07-26 12:44:18.0049|INFO|griddetail|evt:11198
+2026-07-26 12:44:18.6405|INFO|griddetail|evt:11198
+2026-07-26 12:44:18.9928|INFO|griddetail|evt:11198
+2026-07-26 12:44:19.6444|INFO|griddetail|evt:11198
+2026-07-26 12:44:20.0014|INFO|griddetail|evt:11198
+2026-07-26 12:44:21.0178|INFO|griddetail|evt:11198
+2026-07-26 12:44:21.4693|INFO|griddetail|evt:11198
+2026-07-26 12:44:21.6200|INFO|griddetail|evt:11198
+2026-07-26 12:44:22.0580|INFO|griddetail|evt:11198
+2026-07-26 12:44:22.0590|INFO|griddetail|evt:11198
+2026-07-26 12:44:22.6452|INFO|griddetail|evt:11198
+2026-07-26 12:44:23.0011|INFO|griddetail|evt:11198
+2026-07-26 12:44:23.6478|INFO|griddetail|evt:11198
+2026-07-26 12:44:24.0117|INFO|griddetail|evt:11198
+2026-07-26 12:44:24.6416|INFO|griddetail|evt:11198
+2026-07-26 12:44:25.0018|INFO|griddetail|evt:11198
+2026-07-26 12:44:25.6488|INFO|griddetail|evt:11198
+2026-07-26 12:44:26.0010|INFO|griddetail|evt:11198
+2026-07-26 12:44:26.6473|INFO|griddetail|evt:11198
+2026-07-26 12:44:27.0030|INFO|griddetail|evt:11198
+2026-07-26 12:44:27.6454|INFO|griddetail|evt:11198
+2026-07-26 12:44:28.0003|INFO|griddetail|evt:11198
+2026-07-26 12:44:28.6439|INFO|griddetail|evt:11198
+2026-07-26 12:44:29.0022|INFO|griddetail|evt:11198
+2026-07-26 12:44:29.6423|INFO|griddetail|evt:11198
+2026-07-26 12:44:30.0085|INFO|griddetail|evt:11198
+2026-07-26 12:44:30.6425|INFO|griddetail|evt:11198
+2026-07-26 12:44:31.0054|INFO|griddetail|evt:11198
+2026-07-26 12:44:31.6478|INFO|griddetail|evt:11198
+2026-07-26 12:44:32.0001|INFO|griddetail|evt:11198
+2026-07-26 12:44:32.6406|INFO|griddetail|evt:11198
+2026-07-26 12:44:33.0014|INFO|griddetail|evt:11198
+2026-07-26 12:44:33.6465|INFO|griddetail|evt:11198
+2026-07-26 12:44:34.0031|INFO|griddetail|evt:11198
+2026-07-26 12:44:34.6464|INFO|griddetail|evt:11198
+2026-07-26 12:44:35.0117|INFO|griddetail|evt:11198
+2026-07-26 12:44:35.6438|INFO|griddetail|evt:11198
+2026-07-26 12:44:36.0057|INFO|griddetail|evt:11198
+2026-07-26 12:44:36.6424|INFO|griddetail|evt:11198
+2026-07-26 12:44:37.0051|INFO|griddetail|evt:11198
+2026-07-26 12:44:37.6454|INFO|griddetail|evt:11198
+2026-07-26 12:44:37.9986|INFO|griddetail|evt:11198
+2026-07-26 12:44:38.6422|INFO|griddetail|evt:11198
+2026-07-26 12:44:39.0029|INFO|griddetail|evt:11198
+2026-07-26 12:44:39.6453|INFO|griddetail|evt:11198
+2026-07-26 12:44:39.9968|INFO|griddetail|evt:11198
+2026-07-26 12:44:40.6429|INFO|griddetail|evt:11198
+2026-07-26 12:44:41.0009|INFO|griddetail|evt:11198
+2026-07-26 12:44:41.6387|INFO|griddetail|evt:11198
+2026-07-26 12:44:42.0008|INFO|griddetail|evt:11198
+2026-07-26 12:44:42.6455|INFO|griddetail|evt:11198
+2026-07-26 12:44:42.9996|INFO|griddetail|evt:11198
+2026-07-26 12:44:43.6474|INFO|griddetail|evt:11198
+2026-07-26 12:44:44.0031|INFO|griddetail|evt:11198
+2026-07-26 12:44:44.6431|INFO|griddetail|evt:11198
+2026-07-26 12:44:45.0050|INFO|griddetail|evt:11198
+2026-07-26 12:44:45.6464|INFO|griddetail|evt:11198
+2026-07-26 12:44:45.9986|INFO|griddetail|evt:11198
+2026-07-26 12:44:46.6437|INFO|griddetail|evt:11198
+2026-07-26 12:44:47.0019|INFO|griddetail|evt:11198
+2026-07-26 12:44:47.6446|INFO|griddetail|evt:11198
+2026-07-26 12:44:47.9961|INFO|griddetail|evt:11198
+2026-07-26 12:44:48.6438|INFO|griddetail|evt:11198
+2026-07-26 12:44:48.9988|INFO|griddetail|evt:11198
+2026-07-26 12:44:49.6442|INFO|griddetail|evt:11198
+2026-07-26 12:44:49.9997|INFO|griddetail|evt:11198
+2026-07-26 12:44:50.6430|INFO|griddetail|evt:11198
+2026-07-26 12:44:50.9978|INFO|griddetail|evt:11198
+2026-07-26 12:44:51.6416|INFO|griddetail|evt:11198
+2026-07-26 12:44:52.0008|INFO|griddetail|evt:11198
+2026-07-26 12:44:52.6480|INFO|griddetail|evt:11198
+2026-07-26 12:44:52.9966|INFO|griddetail|evt:11198
+2026-07-26 12:44:53.6385|INFO|griddetail|evt:11198
+2026-07-26 12:44:54.0001|INFO|griddetail|evt:11198
+2026-07-26 12:44:54.6391|INFO|griddetail|evt:11198
+2026-07-26 12:44:55.0000|INFO|griddetail|evt:11198
+2026-07-26 12:44:55.6419|INFO|griddetail|evt:11198
+2026-07-26 12:44:55.9966|INFO|griddetail|evt:11198
+2026-07-26 12:44:56.6475|INFO|griddetail|evt:11198
+2026-07-26 12:44:57.0002|INFO|griddetail|evt:11198
+2026-07-26 12:44:57.6440|INFO|griddetail|evt:11198
+2026-07-26 12:44:57.9971|INFO|griddetail|evt:11198
+2026-07-26 12:44:58.6452|INFO|griddetail|evt:11198
+2026-07-26 12:44:58.9966|INFO|griddetail|evt:11198
+2026-07-26 12:44:59.6422|INFO|griddetail|evt:11198
+2026-07-26 12:45:00.0029|INFO|griddetail|evt:11198
+2026-07-26 12:45:00.6441|INFO|griddetail|evt:11198
+2026-07-26 12:45:00.9664|INFO|griddetail|evt:11198
+2026-07-26 12:45:01.9820|INFO|griddetail|evt:11198
+2026-07-26 12:45:01.9820|INFO|griddetail|evt:11198
+2026-07-26 12:45:02.9752|INFO|griddetail|evt:11198
+2026-07-26 12:45:02.9866|INFO|griddetail|evt:11198
+2026-07-26 12:45:03.9847|INFO|griddetail|evt:11198
+2026-07-26 12:45:03.9847|INFO|griddetail|evt:11198
+2026-07-26 12:45:04.9716|INFO|griddetail|evt:11198
+2026-07-26 12:45:05.0008|INFO|griddetail|evt:11198
+2026-07-26 12:45:05.9729|INFO|griddetail|evt:11198
+2026-07-26 12:45:06.0049|INFO|griddetail|evt:11198
+2026-07-26 12:45:06.9724|INFO|griddetail|evt:11198
+2026-07-26 12:45:06.9887|INFO|griddetail|evt:11198
+2026-07-26 12:45:07.9839|INFO|griddetail|evt:11198
+2026-07-26 12:45:07.9839|INFO|griddetail|evt:11198
+2026-07-26 12:45:08.9775|INFO|griddetail|evt:11198
+2026-07-26 12:45:08.9887|INFO|griddetail|evt:11198
+2026-07-26 12:45:10.0046|INFO|griddetail|evt:11198
+2026-07-26 12:45:10.0046|INFO|griddetail|evt:11198
+2026-07-26 12:45:10.9704|INFO|griddetail|evt:11198
+2026-07-26 12:45:10.9986|INFO|griddetail|evt:11198
+2026-07-26 12:45:11.9699|INFO|griddetail|evt:11198
+2026-07-26 12:45:11.9984|INFO|griddetail|evt:11198
+2026-07-26 12:45:12.9721|INFO|griddetail|evt:11198
+2026-07-26 12:45:12.9962|INFO|griddetail|evt:11198
+2026-07-26 12:45:13.9685|INFO|griddetail|evt:11198
+2026-07-26 12:45:14.9700|INFO|griddetail|evt:11198
+2026-07-26 12:45:15.9691|INFO|griddetail|evt:11198
+2026-07-26 12:45:16.9688|INFO|griddetail|evt:11198
+2026-07-26 12:45:17.9773|INFO|griddetail|evt:11198
+2026-07-26 12:45:18.9694|INFO|griddetail|evt:11198
+2026-07-26 12:45:19.9716|INFO|griddetail|evt:11198
+2026-07-26 12:45:20.9721|INFO|griddetail|evt:11198
+2026-07-26 12:45:21.9669|INFO|griddetail|evt:11198
+2026-07-26 12:45:22.9709|INFO|griddetail|evt:11198
+2026-07-26 12:45:23.9687|INFO|griddetail|evt:11198
+2026-07-26 12:45:24.9681|INFO|griddetail|evt:11198
+2026-07-26 12:45:25.9698|INFO|griddetail|evt:11198
+2026-07-26 12:45:26.9681|INFO|griddetail|evt:11198
+2026-07-26 12:45:27.9705|INFO|griddetail|evt:11198
+2026-07-26 12:45:28.9677|INFO|griddetail|evt:11198
+2026-07-26 12:45:29.9704|INFO|griddetail|evt:11198
+2026-07-26 12:45:30.9703|INFO|griddetail|evt:11198
+2026-07-26 12:45:31.9696|INFO|griddetail|evt:11198
+2026-07-26 12:45:32.9685|INFO|griddetail|evt:11198
+2026-07-26 12:45:33.9682|INFO|griddetail|evt:11198
+2026-07-26 12:45:34.9696|INFO|griddetail|evt:11198
+2026-07-26 12:45:35.9699|INFO|griddetail|evt:11198
+2026-07-26 12:45:36.9694|INFO|griddetail|evt:11198
+2026-07-26 12:45:37.9687|INFO|griddetail|evt:11198
+2026-07-26 12:45:38.9698|INFO|griddetail|evt:11198
+2026-07-26 12:45:39.9694|INFO|griddetail|evt:11198
+2026-07-26 12:45:40.9698|INFO|griddetail|evt:11198
+2026-07-26 12:45:41.9685|INFO|griddetail|evt:11198
+2026-07-26 12:45:42.9695|INFO|griddetail|evt:11198
+2026-07-26 12:45:43.9682|INFO|griddetail|evt:11198
+2026-07-26 12:45:44.9706|INFO|griddetail|evt:11198
+2026-07-26 12:45:45.9743|INFO|griddetail|evt:11198
+2026-07-26 12:45:46.9712|INFO|griddetail|evt:11198
+2026-07-26 12:45:47.9914|INFO|griddetail|evt:11198
+2026-07-26 12:45:48.9691|INFO|griddetail|evt:11198
+2026-07-26 12:45:49.9696|INFO|griddetail|evt:11198
+2026-07-26 12:45:50.9684|INFO|griddetail|evt:11198
+2026-07-26 12:45:51.9711|INFO|griddetail|evt:11198
+2026-07-26 12:45:52.9752|INFO|griddetail|evt:11198
+2026-07-26 12:45:53.9726|INFO|griddetail|evt:11198
+2026-07-26 12:45:54.9708|INFO|griddetail|evt:11198
+2026-07-26 12:45:55.9736|INFO|griddetail|evt:11198
+2026-07-26 12:45:56.9698|INFO|griddetail|evt:11198
+2026-07-26 12:45:57.9775|INFO|griddetail|evt:11198
+2026-07-26 12:45:58.9695|INFO|griddetail|evt:11198
+2026-07-26 12:45:59.9700|INFO|griddetail|evt:11198
+2026-07-26 12:46:06.9876|INFO|griddetail|evt:11198
+2026-07-26 12:46:06.9876|INFO|griddetail|evt:11198
+2026-07-26 12:47:06.9818|INFO|griddetail|evt:11198
+2026-07-26 12:47:06.9818|INFO|griddetail|evt:11198
+2026-07-26 12:48:06.9944|INFO|griddetail|evt:11198
+2026-07-26 12:48:07.0036|INFO|griddetail|evt:11198
+2026-07-26 12:48:54.0949|INFO|griddetail|evt:0
+2026-07-26 12:49:06.9890|INFO|griddetail|evt:0
+2026-07-26 12:50:06.9979|INFO|griddetail|evt:0
+2026-07-26 12:51:07.4920|INFO|griddetail|evt:0
+2026-07-26 12:52:07.5064|INFO|griddetail|evt:0
+2026-07-26 12:53:09.6795|INFO|griddetail|evt:0
+2026-07-26 12:54:11.1141|INFO|griddetail|evt:0
+2026-07-26 12:54:14.0905|INFO|griddetail|evt:0
+2026-07-26 12:54:15.6602|INFO|griddetail|evt:0
+2026-07-26 12:54:16.9769|INFO|griddetail|evt:0
+2026-07-26 12:54:18.4823|INFO|griddetail|evt:0
+2026-07-26 12:54:19.0393|INFO|griddetail|evt:0
+2026-07-26 12:54:19.9891|INFO|griddetail|evt:0
+2026-07-26 12:54:20.9762|INFO|griddetail|evt:0
+2026-07-26 12:54:22.0067|INFO|griddetail|evt:0
+2026-07-26 12:54:22.9816|INFO|griddetail|evt:0
+2026-07-26 12:54:23.9764|INFO|griddetail|evt:0
+2026-07-26 12:54:24.9800|INFO|griddetail|evt:0
+2026-07-26 12:54:26.0053|INFO|griddetail|evt:0
+2026-07-26 12:54:26.9871|INFO|griddetail|evt:0
+2026-07-26 12:54:27.9710|INFO|griddetail|evt:0
+2026-07-26 12:54:29.0033|INFO|griddetail|evt:0
+2026-07-26 12:54:30.8253|INFO|griddetail|evt:0
+2026-07-26 12:54:31.9762|INFO|griddetail|evt:0
+2026-07-26 12:54:32.9732|INFO|griddetail|evt:0
+2026-07-26 12:54:33.9650|INFO|griddetail|evt:0
+2026-07-26 12:54:34.9778|INFO|griddetail|evt:0
+2026-07-26 12:54:35.9934|INFO|griddetail|evt:0
+2026-07-26 12:54:37.0086|INFO|griddetail|evt:0
+2026-07-26 12:54:38.4769|INFO|griddetail|evt:0
+2026-07-26 12:54:38.9824|INFO|griddetail|evt:0
+2026-07-26 12:54:39.9821|INFO|griddetail|evt:0
+2026-07-26 12:54:40.9839|INFO|griddetail|evt:0
+2026-07-26 12:54:42.0308|INFO|griddetail|evt:0
+2026-07-26 12:54:42.9782|INFO|griddetail|evt:0
+2026-07-26 12:54:43.9763|INFO|griddetail|evt:0
+2026-07-26 12:54:44.9759|INFO|griddetail|evt:0
+2026-07-26 12:54:45.9743|INFO|griddetail|evt:0
+2026-07-26 12:54:48.4959|INFO|griddetail|evt:0
+2026-07-26 12:54:48.9764|INFO|griddetail|evt:0
+2026-07-26 12:54:49.9816|INFO|griddetail|evt:0
+2026-07-26 12:54:50.9897|INFO|griddetail|evt:0
+2026-07-26 12:54:52.4902|INFO|griddetail|evt:0
+2026-07-26 12:54:52.9732|INFO|griddetail|evt:0
+2026-07-26 12:54:53.9696|INFO|griddetail|evt:0
+2026-07-26 12:54:55.0098|INFO|griddetail|evt:0
+2026-07-26 12:54:55.9833|INFO|griddetail|evt:0
+2026-07-26 12:54:56.9786|INFO|griddetail|evt:0
+2026-07-26 12:54:57.9727|INFO|griddetail|evt:0
+2026-07-26 12:54:58.9704|INFO|griddetail|evt:0
+2026-07-26 12:55:00.4873|INFO|griddetail|evt:0
+2026-07-26 12:55:00.9703|INFO|griddetail|evt:0
+2026-07-26 12:55:01.9801|INFO|griddetail|evt:0
+2026-07-26 12:55:02.9886|INFO|griddetail|evt:0
+2026-07-26 12:55:03.9774|INFO|griddetail|evt:0
+2026-07-26 12:55:05.0413|INFO|griddetail|evt:0
+2026-07-26 12:55:06.7101|INFO|griddetail|evt:0
+2026-07-26 12:55:07.9756|INFO|griddetail|evt:0
+2026-07-26 12:55:08.9671|INFO|griddetail|evt:0
+2026-07-26 12:55:09.9627|INFO|griddetail|evt:0
+2026-07-26 12:55:10.9606|INFO|griddetail|evt:0
+2026-07-26 12:55:11.9740|INFO|griddetail|evt:0
+2026-07-26 12:55:12.9624|INFO|griddetail|evt:0
+2026-07-26 12:55:13.9716|INFO|griddetail|evt:0
+2026-07-26 12:55:14.9705|INFO|griddetail|evt:0
+2026-07-26 12:56:06.9805|INFO|griddetail|evt:0
+2026-07-26 12:57:06.9641|INFO|griddetail|evt:0
+2026-07-26 12:58:06.9773|INFO|griddetail|evt:0
+2026-07-26 12:59:06.9745|INFO|griddetail|evt:0
+2026-07-26 13:01:21.4033|INFO|griddetail|evt:0
+2026-07-26 13:02:07.5334|INFO|griddetail|evt:0
+2026-07-26 13:03:06.9813|INFO|griddetail|evt:0
+2026-07-26 13:04:06.9691|INFO|griddetail|evt:0
+2026-07-26 13:05:06.9954|INFO|griddetail|evt:0
+2026-07-26 13:06:06.9788|INFO|griddetail|evt:0
+2026-07-26 13:07:06.9579|INFO|griddetail|evt:0

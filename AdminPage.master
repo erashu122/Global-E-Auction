@@ -1,0 +1,276 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MainPage.master" AutoEventWireup="true" CodeFile="AdminPage.master.cs" Inherits="AdminPage" %>
+
+<asp:Content ID="ContentPlaceHolder3" ContentPlaceHolderID="mainHead" runat="server">
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="ContentPlaceHolder2" ContentPlaceHolderID="ContentPlaceHolderMain" runat="server">
+    <div id="content" class="admin-content">
+        <!-- end content / left -->
+        <div id="left">
+            <script type="text/javascript">
+                function notimplement() {
+                    alert("Not Implemented Yet!");
+                }
+            </script>
+            <button type="button" class="OpenButton Formobile" style="background: #336699; color: white; border: solid #336699; border-radius: 3px; font-size: medium;" onclick="openNav()">&#9776; Menu</button>
+            <div id="mySidenav" class="sidenav ">
+                <button type="button" class="Closebtn Formobile" style="" onclick="closeNav()">&times; </button>
+
+                <div id="menu">
+                    
+                    <h6 id="h-menu-Dashboard" class="selected"><a href="#Dashboard"><span>DashBoard</span></a></h6>
+                    <ul id="menu-Dashboard" class="opened">
+                        <li><a href="index.aspx">Dashboard</a></li>
+                        <li><a href="uploaddsc.aspx">Add DSC</a></li>
+                    </ul>
+                    <h6 id="h-menu-products" class="selected"><a href="#products"><span>Events</span></a></h6>
+                    <ul id="menu-products" class="opened">
+                        <li><a href="CreateEvent.aspx">Add Events</a></li>
+                        <li><a href="CreateSubEvent.aspx">Add Sub-Events</a></li>
+                        <li><a href="UploadSubEvent.aspx">Upload Sub-Events List</a></li>
+                        <li><a href="UploadSubEventImages.aspx">Upload Sub-Events Images</a></li>
+                        <li><a href="SetTaxesandemd.aspx">Auction EMD and Taxes</a></li>
+                        <li><a href="AuctionTimeExtend.aspx">Auction Time Extend</a></li>
+                        <li><a href="AuctionFlashMessage.aspx">Auction Flash Message</a></li>
+                        <li><a href="Approveevent.aspx">Approve Event</a></li>
+                        <li><a href="Permissions.aspx">Manage Permissions</a></li>
+                        <li><a href="viewdoc.aspx">Doc Download </a></li>
+                        <!-- <li><a href="uploadSignature.aspx">Upload Signature</a></li> -->
+                        <li><a href="MebershipPlan.aspx">Membership Plan</a></li>
+                        <!-- <li><a href="addEmails.aspx">Add Email IDs</a></li> -->
+                        <!-- <li><a href="TenderListDownload.aspx">Download Tenders</a></li> -->
+                        <li><a href="setcurrencyamount.aspx">Set Currency Amount</a></li>
+                        <li><a href="sendemail.aspx">Send Auction Info</a></li>
+                    </ul>
+                    <h6 id="h-menu-Media" class="selected"><a href="#Media"><span>Media & Gallery</span></a></h6>
+                    <ul id="menu-Media" class="opened">
+                        <li><a href="WriteUps.aspx">News/Articles/Seminar</a></li>
+
+                    </ul>
+                    <h6 id="h-menu-Premium" class="selected"><a href="#Premium"><span>E-Market Place User</span></a></h6>
+                    <ul id="menu-Premium" class="opened">
+                        <li><a href="CreatePremiumUser.aspx">Create E-Market Place User</a></li>
+                        <li><a href="createListing.aspx">Create Listing</a></li>
+                        <li><a href="UploadListingImages.aspx">Upload Listing Images</a></li>
+                        <li><a href="approveListing.aspx">Approve Listing</a></li>
+                        <li><a href="CreateAdvertisement.aspx">Create Advertisement</a></li>
+                    </ul>
+                    <h6 id="h-menu-Invig" class="selected"><a href="#Invig"><span>Guest / Client</span></a></h6>
+                    <ul id="menu-Invig" class="opened">
+                        <li><a href="CreateUser.aspx">Create Guest / Client</a></li>
+                    </ul>
+                    <h6 id="h-menu-pages" class="selected"><a href="#pages"><span>Users</span></a></h6>
+                    <ul id="menu-pages" class="opened">
+                        <li><a href="viewform.aspx">User / Client Profile</a></li>
+                        <li><a href="userGroups.aspx">Users Groups</a></li>
+                        <li><a href="ManageUser.aspx">Manage User / Client</a></li>
+                        <li><a href="UnblockIPs.aspx">Unblock IPs</a></li>
+                        <li><a href="UnregisteredUsers.aspx">Invalid Registrations</a></li>
+                        <li><a href="InactiveUser.aspx">Inactive Users</a></li>
+                        <li><a href="ExpiredUser.aspx">Expired Users</a></li>
+                        <!-- <li><a href="viewdocdownldr.aspx">Document Downloders List</a></li> -->
+                        <li><a href="UserLogs.aspx">Logs</a></li>
+                        <li class="collapsible last">
+                            <a href="#" class="collapsible plus">Requests</a>
+                            <ul class="collapsed">
+                                <li><a href="TenderRequest.aspx">Auction Participation</a></li>
+                                <li><a href="ResetRequest.aspx">Password Reset</a></li>
+                                <li><a href="BlockRequest.aspx">IP Unblock</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h6 id="h-menu-reports" class="selected"><a href="#reports"><span>Reports</span></a></h6>
+                    <ul id="menu-reports" class="opened">
+                        <li><a href="ActiveParticipants.aspx">Active Participants</a></li>
+                        <li><a href="EventParticipantStatua.aspx">Participants Status</a></li>
+                        <li><a href="Bid_Sequence.aspx">Bid Sequences for the Event</a></li>
+                        <li><a href="QuoteSequence.aspx">Quote Sequence</a></li>
+                        <li><a href="BidHistory.aspx">Bid History for all the Event </a></li>
+                        <li><a href="ClientHistory.aspx">Client wise History</a></li>
+                        <li><a href="viewTNCAccept.aspx">View T&C Accept</a></li>
+                        <li><a href="viewEMDSubmit.aspx">View EMD Submit</a></li>
+                        <li><a href="BidLogs_Details.aspx">Bid Logs for an Auction</a></li>
+                        <li><a href="AutoBidReport.aspx">Auto bid logs for an Auction</a></li>
+                        <li><a href="Bid_Participant.aspx">Bidder Participated in the Event </a></li>
+                        <li><a href="Event_Participant.aspx">Event Allowed Bidders List</a></li>
+                        <li><a href="intimationletter.aspx">Send sale order</a></li>
+                        <li><a href="RankwiseReport.aspx">Rank Report</a></li>
+                        <li><a href="TransporterReport.aspx">Transporter Report</a></li>
+                        <li class="collapsible last">
+                            <a href="#" class="collapsible plus">Auctions Result</a>
+                            <ul class="collapsed">
+                                <li><a href="Rank_Analysis.aspx">Rank Analysis</a></li>
+                                <li><a href="Winner_log.aspx">Results</a></li>
+                            </ul>
+                        </li>
+                        <li class="collapsible last">
+                            <a href="#" class="collapsible plus">One Bid Result</a>
+                            <ul class="collapsed">
+                                <li><a href="Tender_Analysis.aspx">Rank Analysis</a></li>
+                                <li><a href="TenderWinner_log.aspx">Results</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h6 id="h-menu-settings" class="selected"><a href="#settings"><span>Settings</span></a></h6>
+                    <ul id="menu-settings" class="opened">
+                        <li><a href="Changepwd.aspx">Change Password</a></li>
+                        <li><a href="logout.aspx">Logout</a></li>
+                    </ul>
+                    <h6 class="selected"><a href="careerlist.aspx"><span>Career List</span></a></h6>
+                    <h6 class="selected"><a href="contactquery.aspx"><span>Contact Query</span></a></h6>
+                </div>
+            </div>
+            <script type="text/javascript">
+                function openNav() {
+                    document.getElementById("mySidenav").style.width = "100%";
+                }
+
+                function closeNav() {
+                    document.getElementById("mySidenav").style.width = "0";
+                }
+                window.addEventListener("hashchange", function () {
+                    if (["#dashboard", "#reports", "#pages", "#invig","#media","#premium","#settings", "#products"].includes(location.hash.toLowerCase())) {
+                        history.replaceState("", document.title, window.location.pathname + window.location.search);
+                    }
+                });
+            </script>
+            <div style="display: none;" id="date-picker"></div>
+        </div>
+        <!-- end content / left -->
+        <!-- content / right -->
+        <div id="right">
+            <div>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </div>
+        <!-- end content / right -->
+    </div>
+    <!-- end content -->
+
+    <script>
+        $(".date").datepicker({
+            showOn: 'both',
+            buttonImage: 'resources/images/ui/calendar.png',
+            buttonImageOnly: true,
+            dateFormat: "dd-M-yy",
+            minDate: 0
+        });
+    </script>
+
+    <script type="text/javascript">
+        getMenus();
+        function getMenus() {
+            var path = window.location.pathname;
+            var page = path.split("/").pop();
+            var h = document.createAttribute("class");
+            var u = document.createAttribute("class");
+            var l = document.createAttribute("class");
+
+            var child = menu.childNodes;
+
+            for (var i = 0; i < child.length; i++) {
+                if (child[i].nodeName == "H6") {
+                    He = child[i];
+                    if (He.hasAttributes("class"))
+                        He.attributes.removeNamedItem("class");
+                }
+
+                if (child[i].nodeName == "UL") {
+                    UL = child[i];
+                    u.value = "closed";
+                    var lichilds = child[i].childNodes;
+                    for (var j = 0; j < lichilds.length; j++) {
+
+                        if (lichilds[j].nodeName == "LI") {
+                            lis = lichilds[j];
+                            att = lis.attributes;
+                            l.value = "selected";
+                            if (lis.hasAttributes("class")) {
+                                if (lis.getAttribute("class").indexOf("collapsible") > -1) {
+                                    if (setSubMenu(lis, page)) {
+                                        h.value = "selected";
+                                        He.attributes.setNamedItem(h);
+                                        u.value = "opened";
+                                    }
+                                    continue;
+                                }
+                                else
+                                    lis.attributes.removeNamedItem("class");
+                            }
+
+
+                            var atag = lichilds[j].childNodes;
+                            for (var k = 0; k < atag.length; k++) {
+                                if (atag[k].nodeName == 'A') {
+                                    if (page.toLowerCase() == atag[k].attributes.getNamedItem("href").nodeValue.toLowerCase()) {
+                                        u.value = "opened";
+                                        h.value = "selected";
+                                        He.attributes.setNamedItem(h);
+                                        lis.attributes.setNamedItem(l);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    UL.className = u.value;
+                }
+            }
+        }
+        function setSubMenu(li, page) {
+            var sel = false;
+            var child = li.childNodes;
+            for (var m = 0; m < child.length; m++) {
+                var A;
+                if (child[m].nodeName == "A")
+                    A = child[m];
+                if (child[m].nodeName == "UL") {
+                    UL1 = child[m];
+                    var lichild = UL1.childNodes;
+                    for (var n = 0; n < lichild.length; n++) {
+                        if (lichild[n].nodeName == "LI") {
+                            ULI = lichild[n];
+
+                            var aChild = ULI.childNodes;
+                            for (var o = 0; o < aChild.length; o++) {
+                                if (aChild[o].nodeName == "A") {
+                                    if (page.toLowerCase() == aChild[o].attributes.getNamedItem("href").nodeValue.toLowerCase()) {
+                                        A.attributes.removeNamedItem("class");
+                                        var l = document.createAttribute("class");
+                                        l.value = "collapsible minus";
+                                        A.attributes.setNamedItem(l);
+                                        // alert(UL.attributes["class"].value)
+                                        UL1.attributes.removeNamedItem("class");
+                                        var l1 = document.createAttribute("class");
+                                        l1.value = "expand";
+                                        UL1.attributes.setNamedItem(l1);
+
+                                        var l2 = document.createAttribute("class");
+                                        l2.value = "selected";
+                                        // alert("");
+
+                                        ULI.attributes.setNamedItem(l2);
+                                        //alert('d');
+                                        sel = true;
+                                        return sel;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            return sel;
+        }
+    </script>
+
+</asp:Content>
+
+
+
+
+
+
+
+

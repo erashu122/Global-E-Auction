@@ -1,0 +1,34 @@
+2026-11-11 16:16:12.9600|ERROR|RazorpayWebhook|Razorpay Webhook Exception | Message: Row not found or changed. | Type: System.Data.Linq.ChangeConflictException | StackTrace:    at System.Data.Linq.ChangeProcessor.SubmitChanges(ConflictMode failureMode)
+   at System.Data.Linq.DataContext.SubmitChanges(ConflictMode failureMode)
+   at clsGatewayPayment.update_Data() in d:\Globaleauction\SIgnalRBHEL\App_Code\ClassMethod.cs:line 3879
+   at RazorpayWebhook.Updatetransaction(String orderid, String status, String Paymentid, String refundid, String refund_status, Decimal Refund_Amount)
+   at RazorpayWebhook.ProcessRequest(HttpContext context) | TargetSite: Void SubmitChanges(System.Data.Linq.ConflictMode) | Source: System.Data.Linq | InnerException: NULL
+2026-11-11 16:19:50.7063|ERROR|RazorpayWebhook|Razorpay Webhook Exception | Message: A query parameter cannot be of type 'System.Object'. | Type: System.NotSupportedException | StackTrace:    at System.Data.Linq.SqlClient.SqlTypeSystem.ProviderBase.InitializeParameter(ProviderType type, DbParameter parameter, Object value)
+   at System.Data.Linq.SqlClient.SqlProvider.AssignParameters(DbCommand cmd, ReadOnlyCollection`1 parms, Object[] userArguments, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.Execute(Expression query, QueryInfo queryInfo, IObjectReaderFactory factory, Object[] parentArgs, Object[] userArgs, ICompiledSubQuery[] subQueries, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.ExecuteAll(Expression query, QueryInfo[] queryInfos, IObjectReaderFactory factory, Object[] userArguments, ICompiledSubQuery[] subQueries)
+   at System.Data.Linq.SqlClient.SqlProvider.System.Data.Linq.Provider.IProvider.Execute(Expression query)
+   at System.Data.Linq.DataContext.ExecuteCommand(String command, Object[] parameters)
+   at RazorpayWebhook.Updatetransaction(String orderid, String status, String Paymentid, String refundid, String refund_status, Decimal Refund_Amount) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 155
+   at RazorpayWebhook.ProcessRequest(HttpContext context) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 19 | TargetSite: Void InitializeParameter(System.Data.Linq.SqlClient.ProviderType, System.Data.Common.DbParameter, System.Object) | Source: System.Data.Linq | InnerException: NULL
+2026-11-11 16:24:45.8006|ERROR|RazorpayWebhook|Razorpay Webhook Exception | Message: A query parameter cannot be of type 'System.Object'. | Type: System.NotSupportedException | StackTrace:    at System.Data.Linq.SqlClient.SqlTypeSystem.ProviderBase.InitializeParameter(ProviderType type, DbParameter parameter, Object value)
+   at System.Data.Linq.SqlClient.SqlProvider.AssignParameters(DbCommand cmd, ReadOnlyCollection`1 parms, Object[] userArguments, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.Execute(Expression query, QueryInfo queryInfo, IObjectReaderFactory factory, Object[] parentArgs, Object[] userArgs, ICompiledSubQuery[] subQueries, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.ExecuteAll(Expression query, QueryInfo[] queryInfos, IObjectReaderFactory factory, Object[] userArguments, ICompiledSubQuery[] subQueries)
+   at System.Data.Linq.SqlClient.SqlProvider.System.Data.Linq.Provider.IProvider.Execute(Expression query)
+   at System.Data.Linq.DataContext.ExecuteCommand(String command, Object[] parameters)
+   at RazorpayWebhook.Updatetransaction(String orderid, String status, String Paymentid, String refundid, String refund_status, Decimal Refund_Amount) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 187
+   at RazorpayWebhook.ProcessRequest(HttpContext context) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 19 | TargetSite: Void InitializeParameter(System.Data.Linq.SqlClient.ProviderType, System.Data.Common.DbParameter, System.Object) | Source: System.Data.Linq | InnerException: NULL
+2026-11-11 16:27:07.1500|ERROR|RazorpayWebhook|Razorpay Webhook Exception | Message: A query parameter cannot be of type 'System.Object'. | Type: System.NotSupportedException | StackTrace:    at System.Data.Linq.SqlClient.SqlTypeSystem.ProviderBase.InitializeParameter(ProviderType type, DbParameter parameter, Object value)
+   at System.Data.Linq.SqlClient.SqlProvider.AssignParameters(DbCommand cmd, ReadOnlyCollection`1 parms, Object[] userArguments, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.Execute(Expression query, QueryInfo queryInfo, IObjectReaderFactory factory, Object[] parentArgs, Object[] userArgs, ICompiledSubQuery[] subQueries, Object lastResult)
+   at System.Data.Linq.SqlClient.SqlProvider.ExecuteAll(Expression query, QueryInfo[] queryInfos, IObjectReaderFactory factory, Object[] userArguments, ICompiledSubQuery[] subQueries)
+   at System.Data.Linq.SqlClient.SqlProvider.System.Data.Linq.Provider.IProvider.Execute(Expression query)
+   at System.Data.Linq.DataContext.ExecuteCommand(String command, Object[] parameters)
+   at RazorpayWebhook.Updatetransaction(String orderid, String status, String Paymentid, String refundid, String refund_status, Decimal Refund_Amount) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 187
+   at RazorpayWebhook.ProcessRequest(HttpContext context) in d:\Globaleauction\SIgnalRBHEL\RazorpayWebhook.ashx:line 19 | TargetSite: Void InitializeParameter(System.Data.Linq.SqlClient.ProviderType, System.Data.Common.DbParameter, System.Object) | Source: System.Data.Linq | InnerException: NULL
+2026-11-11 16:29:47.8869|INFO|RazorpayWebhook|webhook start:
+2026-11-11 16:29:47.8869|INFO|RazorpayWebhook|  26............webhook:
+2026-11-11 16:29:47.8869|INFO|RazorpayWebhook|  26............signature:
+2026-11-11 16:29:47.8869|INFO|RazorpayWebhook|  26............webhookSecret:GEA_RZP_WEBHOOK_8f3c91a7d2e64b0f9a5c71e83d4b6a20
+2026-11-11 16:29:47.9022|INFO|RazorpayWebhook|  26............generatedSignature:21a59baa56a67e71411d7eab2c1d2f87c5574c5bb8091d2dbc2b3ef8a9d3981c

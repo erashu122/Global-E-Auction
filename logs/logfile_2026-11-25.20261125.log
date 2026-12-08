@@ -1,0 +1,720 @@
+2026-11-25 00:01:10.5776|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 00:01:10.7254|INFO|_Default|default page postback
+2026-11-25 00:01:10.7254|INFO|login|PERF - LoginFail lookup: 79 ms
+2026-11-25 00:01:10.7734|INFO|login|PERF - Login Page_Load: 128 ms
+2026-11-25 00:01:17.9196|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 00:01:45.9026|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 00:01:49.0247|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 00:07:06.2693|INFO|_Default|default page postback
+2026-11-25 00:07:08.5447|INFO|login|PERF - LoginFail lookup: 73 ms
+2026-11-25 00:07:08.5447|INFO|login|PERF - Login Page_Load: 74 ms
+2026-11-25 00:07:09.6505|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 00:07:12.7404|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 00:07:21.4836|INFO|_Default|default page postback
+2026-11-25 00:07:25.2926|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 00:07:28.3295|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 00:07:28.3690|INFO|_Default|default page postback
+2026-11-25 00:07:32.0153|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 00:07:35.0917|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 22:21:05.9399|INFO|_Default|default page postback
+2026-11-25 22:21:15.0906|INFO|_Default|default page postback
+2026-11-25 22:21:56.4477|INFO|_Default|default page postback
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|File Name: 
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 22:22:01.6383|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 22:22:04.5696|INFO|login|PERF - LoginFail lookup: 177 ms
+2026-11-25 22:22:04.5706|INFO|login|PERF - Login Page_Load: 179 ms
+2026-11-25 22:22:04.8477|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:22:04.8477|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 22:22:04.8477|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 22:22:04.8477|ERROR|ASP.global_asax|File Name: 
+2026-11-25 22:22:04.8515|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 22:22:04.8515|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 22:22:04.8515|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 22:22:20.9304|INFO|login|PERF - LoginFail lookup: 69 ms
+2026-11-25 22:22:20.9587|INFO|login|PERF - Login Page_Load: 97 ms
+2026-11-25 22:22:20.9697|INFO|login|Login Page Start.
+2026-11-25 22:22:22.4524|INFO|login|PERF - Login user lookup: 372 ms
+2026-11-25 22:22:23.1207|INFO|login|PERF - Register lookup: 663 ms
+2026-11-25 22:22:23.1207|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-25 22:22:23.4754|INFO|login|Login successfully------------admin
+2026-11-25 22:22:25.0035|INFO|login|PERF - Login button: 4034 ms
+2026-11-25 22:28:33.5136|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|File Name: d:\website\SIgnalRBHEL\CreateEvent.aspx.cs
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|Line Number: 23
+2026-11-25 22:28:33.5412|ERROR|ASP.global_asax|Stack Trace:    at CreateEvent.Page_PreInit(Object sender, EventArgs e) in d:\website\SIgnalRBHEL\CreateEvent.aspx.cs:line 23
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+2026-11-25 22:34:24.2300|ERROR|UploadDocs|Input string was not in a correct format.
+2026-11-25 22:34:24.9874|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|File Name: d:\website\SIgnalRBHEL\CreateEvent.aspx.cs
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|Line Number: 23
+2026-11-25 22:34:25.0049|ERROR|ASP.global_asax|Stack Trace:    at CreateEvent.Page_PreInit(Object sender, EventArgs e) in d:\website\SIgnalRBHEL\CreateEvent.aspx.cs:line 23
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+2026-11-25 22:34:25.3693|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|File Name: d:\website\SIgnalRBHEL\UploadSubEvent.aspx.cs
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|Line Number: 30
+2026-11-25 22:34:25.3829|ERROR|ASP.global_asax|Stack Trace:    at UploadSubEvent.Page_PreInit(Object sender, EventArgs e) in d:\website\SIgnalRBHEL\UploadSubEvent.aspx.cs:line 30
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+2026-11-25 22:34:25.7145|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|File Name: d:\website\SIgnalRBHEL\CreateSubEvent.aspx.cs
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|Line Number: 22
+2026-11-25 22:34:25.7317|ERROR|ASP.global_asax|Stack Trace:    at CreateSubEvent.Page_PreInit(Object sender, EventArgs e) in d:\website\SIgnalRBHEL\CreateSubEvent.aspx.cs:line 22
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+2026-11-25 22:44:34.5166|INFO|_Default|default page postback
+2026-11-25 22:44:35.2540|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|File Name: d:\website\SIgnalRBHEL\CreateEvent.aspx.cs
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|Line Number: 23
+2026-11-25 22:44:35.2744|ERROR|ASP.global_asax|Stack Trace:    at CreateEvent.Page_PreInit(Object sender, EventArgs e) in d:\website\SIgnalRBHEL\CreateEvent.aspx.cs:line 23
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+2026-11-25 22:46:35.1803|INFO|CreateEvent|Event created. name:DEMO test
+2026-11-25 22:47:14.1687|INFO|CreateSubEvent|SubEvent created. name:Item 1
+2026-11-25 22:47:14.1687|INFO|CreateSubEvent|SubEvent start date :25-Nov-2026  and start time:10:55 pm
+2026-11-25 22:47:48.1879|INFO|DscImplementation|VerifyDSC Page Start.
+2026-11-25 22:49:14.0239|ERROR|ApproveEvent|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.45:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-25 22:51:00.1917|ERROR|Permissions|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.45:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-25 22:52:48.8728|ERROR|Permissions|Failure sending mail.System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 111.118.186.45:25
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.ServicePoint.GetConnection(PooledStream PooledStream, Object owner, Boolean async, IPAddress& address, Socket& abortSocket, Socket& abortSocket6)
+   at System.Net.PooledStream.Activate(Object owningObject, Boolean async, GeneralAsyncDelegate asyncCallback)
+   at System.Net.ConnectionPool.GetConnection(Object owningObject, GeneralAsyncDelegate asyncCallback, Int32 creationTimeout)
+   at System.Net.Mail.SmtpConnection.GetConnection(ServicePoint servicePoint)
+   at System.Net.Mail.SmtpClient.GetConnection()
+   at System.Net.Mail.SmtpClient.Send(MailMessage message)
+2026-11-25 22:54:11.7159|INFO|_Default|default page postback
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|File Name: 
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 22:54:17.3994|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:00:30.6492|INFO|login|PERF - LoginFail lookup: 105 ms
+2026-11-25 23:00:30.7086|INFO|login|PERF - Login Page_Load: 167 ms
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:00:31.1260|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:00:45.5475|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:00:57.0897|INFO|login|PERF - LoginFail lookup: 73 ms
+2026-11-25 23:00:57.0897|INFO|login|PERF - Login Page_Load: 74 ms
+2026-11-25 23:00:57.0897|INFO|login|Login Page Start.
+2026-11-25 23:00:57.4837|INFO|login|PERF - Login user lookup: 382 ms
+2026-11-25 23:00:58.0789|INFO|login|PERF - Register lookup: 593 ms
+2026-11-25 23:00:58.0789|INFO|login|Login Failed Due to Invalid ID : operation@global-eauction.com
+2026-11-25 23:00:58.3173|INFO|login|Login successfully------------operation@global-eauction.com
+2026-11-25 23:00:59.0834|INFO|login|PERF - Login button: 1983 ms
+2026-11-25 23:01:02.4026|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:01:14.9824|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:01:28.2542|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:01:31.8212|INFO|AcceptTNC|Term & condition accepted by :operation@global-eauction.com and id is 158
+2026-11-25 23:01:41.5221|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:01:41.5270|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:09:17.3628|ERROR|GenralFunction|Could not find file 'D:\website\SIgnalRBHEL\logs.txt'.
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:09:26.1341|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:09:35.6949|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:09:54.9069|ERROR|clsMail|Auction notification email failed.
+2026-11-25 23:11:04.0693|ERROR|Permissions|A transport-level error has occurred when receiving results from the server. (provider: TCP Provider, error: 0 - The semaphore timeout period has expired.)System.ComponentModel.Win32Exception (0x80004005): The semaphore timeout period has expired
+2026-11-25 23:11:44.1373|INFO|_Default|default page postback
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:11:46.2378|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:11:46.2436|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:12:12.8699|INFO|login|PERF - LoginFail lookup: 146 ms
+2026-11-25 23:12:12.8699|INFO|login|PERF - Login Page_Load: 147 ms
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:12:13.0795|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:12:41.0261|INFO|login|PERF - LoginFail lookup: 553 ms
+2026-11-25 23:12:41.0261|INFO|login|PERF - Login Page_Load: 553 ms
+2026-11-25 23:12:41.0261|INFO|login|Login Page Start.
+2026-11-25 23:12:44.2413|INFO|login|PERF - Login user lookup: 3201 ms
+2026-11-25 23:12:53.8446|INFO|login|PERF - Register lookup: 9598 ms
+2026-11-25 23:12:53.8446|INFO|login|Login Failed Due to Invalid ID : specialist3@global-eauction.com
+2026-11-25 23:12:54.2335|INFO|login|Login successfully------------specialist3@global-eauction.com
+2026-11-25 23:12:56.8403|INFO|login|PERF - Login button: 15801 ms
+2026-11-25 23:14:35.3593|INFO|AcceptTNC|Term & condition accepted by :specialist3@global-eauction.com and id is 161
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:14:44.6881|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:14:53.1709|ERROR|GenralFunction|Could not find file 'D:\website\SIgnalRBHEL\logs.txt'.
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:15:06.7746|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:19:25.0525|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:19:25.0525|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:19:25.0525|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:19:25.0525|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:19:25.0525|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:19:25.0545|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:19:25.0545|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:19:25.0545|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:20:27.9192|ERROR|GenralFunction|Could not find file 'D:\website\SIgnalRBHEL\logs.txt'.
+2026-11-25 23:23:59.8240|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:23:59.8810|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:23:59.8810|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:23:59.8810|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:23:59.8810|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:23:59.8810|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:23:59.8840|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:23:59.8840|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-25 23:24:30.4238|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-25 23:25:43.9111|INFO|_Default|default page postback
+2026-11-25 23:25:51.2116|INFO|login|PERF - LoginFail lookup: 115 ms
+2026-11-25 23:25:51.2116|INFO|login|PERF - Login Page_Load: 116 ms
+2026-11-25 23:25:51.4794|ERROR|Auctions|Object reference not set to an instance of an object.
+2026-11-25 23:25:51.9502|ERROR|Auctions|Input string was not in a correct format.
+2026-11-25 23:25:52.4626|ERROR|TimedAuctions|Input string was not in a correct format.
+2026-11-25 23:30:41.9557|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:30:41.9874|INFO|login|PERF - LoginFail lookup: 397 ms
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|Error Message: d:\website\SIgnalRBHEL\Auctions.aspx.cs(99): error CS1502: The best overloaded method match for 'System.Collections.Generic.HashSet<long?>.Contains(long?)' has some invalid arguments
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|Error Type: System.Web.HttpCompileException
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:30:42.0793|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Compilation.BuildManager.PostProcessFoundBuildResult(BuildResult result, Boolean keyFromVPP, VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetBuildResultFromCacheInternal(String cacheKey, Boolean keyFromVPP, VirtualPath virtualPath, Int64 hashCode, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.WebDirectoryBatchCompiler.AddBuildProviders(Boolean retryIfDeletionHappens)
+2026-11-25 23:30:42.0793|INFO|login|PERF - Login Page_Load: 530 ms
+2026-11-25 23:30:41.9557|INFO|_Default|default page postback
+2026-11-25 23:30:53.7373|INFO|login|PERF - LoginFail lookup: 122 ms
+2026-11-25 23:30:53.7373|INFO|login|PERF - Login Page_Load: 122 ms
+2026-11-25 23:32:36.1010|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:36.1020|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:36.1020|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:36.1807|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:38.5097|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:40.6006|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:40.6006|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:40.6016|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:40.6016|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:40.6016|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:40.6016|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:40.6016|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:41.8458|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:41.8458|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:41.8565|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:41.8565|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:41.8565|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:41.8565|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:41.8565|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:42.8400|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:43.5941|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:45.0670|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:45.9586|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:46.7435|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:32:49.2313|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:04.2295|INFO|_Default|default page postback
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:33:06.9506|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:33:08.5971|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:33:10.1203|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:33:11.3732|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:19.7312|ERROR|_Default|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-25 23:33:19.7312|ERROR|login|System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.) ---> System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Linq.SqlClient.SqlConnectionManager.UseConnection(IConnectionUser user)
+   at System.Data.Linq.SqlClient.SqlProvider.get_IsSqlCe()
+   at System.Data.Linq.SqlClient.SqlProvider.InitializeProviderMode()
+   at System.Data.Linq.SqlClient.SqlProvider.System.Data.Linq.Provider.IProvider.Execute(Expression query)
+   at System.Data.Linq.Table`1.GetEnumerator()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at clsLoginFail.get_GetList()
+   at login.GetRequestFailure()
+   at login.Page_Load(Object sender, EventArgs e)
+ClientConnectionId:d6ea52d5-d2e6-44e9-b49e-4175aa72834c
+Error Number:258,State:0,Class:20
+2026-11-25 23:33:19.7312|INFO|login|PERF - Login Page_Load: 3258 ms
+2026-11-25 23:33:19.8489|ERROR|TimedAuctions|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-25 23:33:19.9232|ERROR|Auctions|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-25 23:33:19.9934|ERROR|Auctions|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-25 23:33:20.2470|ERROR|sealedbids|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+2026-11-25 23:33:20.8524|ERROR|AcceptTNC|Input string was not in a correct format.
+2026-11-25 23:33:20.9442|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:33:20.9452|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:33:21.0989|ERROR|login|System.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.) ---> System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Linq.SqlClient.SqlConnectionManager.UseConnection(IConnectionUser user)
+   at System.Data.Linq.SqlClient.SqlProvider.get_IsSqlCe()
+   at System.Data.Linq.SqlClient.SqlProvider.InitializeProviderMode()
+   at System.Data.Linq.SqlClient.SqlProvider.System.Data.Linq.Provider.IProvider.Execute(Expression query)
+   at System.Data.Linq.Table`1.GetEnumerator()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at clsLoginFail.get_GetList()
+   at login.GetRequestFailure()
+   at login.Page_Load(Object sender, EventArgs e)
+ClientConnectionId:d6ea52d5-d2e6-44e9-b49e-4175aa72834c
+Error Number:258,State:0,Class:20
+2026-11-25 23:33:21.0989|INFO|login|PERF - Login Page_Load: 0 ms
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:14.5325|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:16.8826|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:18.1421|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:19.0344|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:22.3077|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:23.1242|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Error Message: The wait operation timed out
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Error Type: System.ComponentModel.Win32Exception
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|File Name: 
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Method Name: 
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Line Number: 0
+2026-11-25 23:39:26.8107|ERROR|ASP.global_asax|Stack Trace: 
+2026-11-25 23:54:17.0001|INFO|_Default|default page postback
+2026-11-25 23:54:17.0001|INFO|_Default|default page postback
+2026-11-25 23:54:32.0908|ERROR|_Default|Timeout expired.  The timeout period elapsed prior to obtaining a connection from the pool.  This may have occurred because all pooled connections were in use and max pool size was reached.
+2026-11-25 23:54:32.4460|ERROR|_Default|A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - The wait operation timed out.)System.ComponentModel.Win32Exception (0x80004005): The wait operation timed out

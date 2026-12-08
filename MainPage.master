@@ -1,0 +1,192 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MainPage.master.cs" Inherits="MainPage" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Global E-Auction</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+
+     <!-- Stylesheets -->
+    <link href="resources/font-awesome-4.3.0/css/font-awesome.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="resources/css/reset.css" />
+    <link rel="stylesheet" type="text/css" href="resources/css/style.css" media="screen" />
+    <link rel="stylesheet" type="text/css" href="resources/css/colors/blue.css" id="color" />
+    <link rel="stylesheet" type="text/css" href="resources/css/responsive.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.png" />
+	<link rel="stylesheet" href="assets/vendors/bootstrap/css/bootstrap.min.css" />
+
+    <!-- jQuery and Bootstrap -->
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+	    <script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+		<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+
+    <script src="resources/scripts/jquery-ui-1.14.1.min.js"></script> 
+	
+
+    <!-- Custom Scripts -->
+    <script src="resources/scripts/jquery.ui.selectmenu.js"></script>
+    <script src="resources/scripts/jquery.flot.min.js"></script>
+    <script src="1.2.2/ng_lite.js"></script>
+    <script src="1.2.2/components/timepicker_lite.js"></script>
+    <script src="resources/scripts/smooth.js"></script>
+    <script src="resources/scripts/smooth.menu.js"></script>
+    <script src="resources/scripts/smooth.chart.js"></script>
+    <script src="resources/scripts/smooth.table.js"></script>
+    <script src="resources/scripts/smooth.form.js?v=3" data-editor-src="https://cdn.tiny.cloud/1/ez4wwcji2yur0mn2lx76t5yy55kg8jyg274nv6x8qsozkhqk/tinymce/6/tinymce.min.js"></script>
+    <script src="resources/scripts/smooth.dialog.js"></script>
+    <script src="resources/scripts/smooth.autocomplete.js"></script>
+    
+    <script>
+        window.trustedTypes.createPolicy('default', {
+            createHTML: input => input
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('a').forEach(function (el) {
+                el.addEventListener('click', function (e) {
+                    window.location.href = this.href;
+                });
+            });
+        });
+    </script>
+    <!-- Prevent Back Button -->
+    <script type="text/javascript">
+        function preventBack() {
+            window.history.forward();
+        }
+        setTimeout("preventBack()", 0);
+        window.onunload = function () { null };
+    </script>
+
+    <!-- jQuery Initialization -->
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+            $("#box-tabs, #box-left-tabs").tabs();
+
+            $("table").parent('div').css("overflow", "auto");
+        });
+    </script>
+
+    <!-- Custom Styling -->
+    <style>
+	html,
+body {
+    min-height: 100%;
+    margin: 0;
+}
+
+        .pagination table {
+            width: 0 !important;
+            float: right;
+        }
+        .pagination table td {
+            border: none !important;
+            padding: 0px 1px !important;
+            vertical-align: middle !important;
+        }
+        .pagination table span {
+            padding: 6px;
+            background: #b4b4b4 url("../images/pager_selected.png") repeat-x !important;
+            border: 1px solid #ccc;
+        }
+        .pagination table a {
+            float: left;
+            padding: 6px;
+            background: #ebebeb url("../images/pager.png") repeat-x;
+            border: 1px solid #cfcfcf;
+            color: #4A4A4A;
+            font-weight: bold;
+        }
+        #footer {
+            margin-top: auto;
+            text-align: center;
+        }
+        #copyright p {
+            margin: 0;
+            width: 100%;
+            padding: 5px 12px;
+        }
+        .hide { display: none; }
+        .btn-Primary {
+            margin: 3px 5px;
+            padding: 8px 9px;
+            background: #336699;
+            color: white;
+            width:auto;
+        }
+        .lable label {
+            color: #393939;
+            font-weight: bold;
+            padding: 8px 0 0 5px;
+            position: absolute;
+        }
+        #user li a { color: #039DCD !important; }
+        #header ul#user li { float: right; }
+        #header ul#user li.last {
+            border-left: none;
+            border-right: 1px solid #b4b4b4;
+        }
+        #header ul#user li.first { border-right: none; }
+        #header ul#user p {
+            padding-bottom: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        #header ul#user p a { color: #5FADC5; }
+        .pagination { display: contents !important; }
+    </style>
+
+    <link rel="stylesheet" href="resources/css/auction-portal.css?v=4" />
+    <asp:ContentPlaceHolder ID="mainHead" runat="server" />
+</head>
+<body class="auction-portal">
+    <form id="form1" class="auction-shell" runat="server">
+        <!-- Header -->
+        <div id="header" style="border-bottom:2px solid #039DCD">
+            <div id="logo">
+                <h1>
+                    <a href="#" title="Global E-Auction" style="color:#336699;">
+                        <img src="resources/images/logo.png" style="height:50px;" alt="Global e-Auction and E-Procurement" />
+                        Global e-Auction and E-Procurement
+                    </a>
+                </h1>
+            </div>
+            <div class="portal-account">
+                <p class="portal-account-name">Welcome, <a href="#"><asp:Label ID="lbluser" runat="server">asfsd</asp:Label></a></p>
+                <ul id="user">
+                    <li class="last"><a href="Default.aspx" aria-label="Home"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+                    <li class="first"><a href="logout.aspx">Log out</a></li>
+                </ul>
+            </div>
+            <div id="header-inner" style="background-color:transparent; height : 0px;">
+                <ul id="quick" style="display:none;">
+                    <li><a href="Default.aspx" title="Products"><span class="icon"><i class="fa fa-home fa-2x" style="font-size: 14px;"></i></span><span>Home</span></a></li>
+                    <li><a href="#" title="About Us"><span class="icon"><i class="fa fa-info-circle fa-2x" style="font-size: 14px;"></i></span><span>About Us</span></a></li>
+                    <li><a href="Auctions.aspx" title="Auctions"><span class="icon"><i class="fa fa-legal fa-2x" style="font-size: 14px;"></i></span><span>Auctions</span></a></li>
+                    <li><a href="login.aspx" title="Pages"><span class="icon"><i class="fa fa-sign-in fa-2x" style="font-size: 14px;"></i></span><span>Login</span></a></li>
+                    <li><a href="#" title="Links"><span class="icon"><i class="fa fa-edit fa-2x" style="font-size: 14px;"></i></span><span>Register</span></a></li>
+                    <li><a href="#" title="Settings"><span class="icon"><i class="fa fa-phone-square fa-2x" style="font-size: 14px;"></i></span><span>Contact Us</span></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <asp:ContentPlaceHolder ID="ContentPlaceHolderMain" runat="server" />
+
+        <!-- Footer -->
+        <div id="footer">
+            <div id="copyright" class="row mx-0">
+                <p class="col-md-4">COPYRIGHT &copy; 2020 - Global e-Auction.</p>
+                <p class="col-md-4">ALL RIGHTS RESERVED</p>
+                <p class="col-md-4">Design & Developed by
+                    <a href="https://globaleauction.com" target="_blank" rel="noopener noreferrer" style="color: #009dcd;">Global E Auction Pvt. Ltd.</a>
+                </p>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

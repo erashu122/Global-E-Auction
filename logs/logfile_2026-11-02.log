@@ -1,0 +1,431 @@
+2026-11-02 11:57:18.6927|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|File Name: 
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 11:57:18.8065|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 11:57:37.1819|INFO|login|Login Page Start.
+2026-11-02 11:57:40.0060|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-02 11:57:40.4239|INFO|login|Login successfully------------admin
+2026-11-02 13:24:09.8016|INFO|_Default|default page postback
+2026-11-02 13:24:11.2284|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:24:11.2284|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 13:24:11.2284|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 13:24:11.2284|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:24:11.2375|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:24:11.2375|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:24:11.2375|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:24:44.7276|INFO|login|Login Page Start.
+2026-11-02 13:24:47.2166|INFO|login|Login Failed Due to Invalid ID : operation4@global-eauction.com
+2026-11-02 13:24:47.4359|INFO|login|Login successfully------------operation4@global-eauction.com
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:25:05.3505|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:25:09.9853|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:25:18.8771|INFO|login|Login Page Start.
+2026-11-02 13:25:19.7107|INFO|login|Login Failed Due to Invalid ID : GTT01
+2026-11-02 13:25:19.9131|INFO|login|Login successfully------------GTT01
+2026-11-02 13:25:24.8595|INFO|AdminPage|invigilatorline 39
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:46:20.4944|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:46:20.5187|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:46:29.6481|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:46:29.6679|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:46:29.6977|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:46:30.2661|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:46:30.2921|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:50:50.7751|INFO|_Default|default page postback
+2026-11-02 13:50:52.2986|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:50:52.2986|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 13:50:52.2986|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 13:50:52.2986|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:50:52.2986|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:50:52.3044|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:50:52.3044|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:51:00.5878|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:51:43.2556|INFO|login|Login Page Start.
+2026-11-02 13:51:44.0383|INFO|login|Login Failed Due to Invalid ID : operation4@global-eauction.com
+2026-11-02 13:51:44.2542|INFO|login|Login successfully------------operation4@global-eauction.com
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:52:19.3865|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:52:19.4504|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:52:22.2653|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:52:22.2681|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:52:22.2917|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:52:22.7873|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:52:22.8006|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:02.7479|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:02.7479|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 13:57:02.7479|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 13:57:02.7479|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:57:02.7545|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:57:02.7545|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:57:02.7545|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:57:02.7978|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:57:14.0154|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:57:14.0403|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:57:14.5729|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:57:14.6031|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|File Name: 
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 13:57:45.9501|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 13:57:46.0103|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:57:48.8533|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:57:48.8781|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 13:57:49.3721|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 13:57:49.3721|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 13:57:49.3721|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 13:57:49.3721|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 13:57:49.3851|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 13:57:49.3851|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 13:57:49.3851|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 13:57:49.4126|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:04:36.1391|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|File Name: 
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 14:04:36.1434|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 14:04:36.1890|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 14:04:38.9675|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 14:04:38.9827|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:04:39.5004|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:04:39.5004|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 14:04:39.5004|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 14:04:39.5004|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 14:04:39.5004|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 14:04:39.5028|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 14:04:39.5028|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 14:04:39.5334|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|File Name: 
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 14:06:43.7928|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 14:06:43.8002|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 14:06:43.8607|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\Global.asax
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|Method Name: Application_PreSendRequestHeaders
+2026-11-02 14:07:27.9286|ERROR|ASP.global_asax|Line Number: 6
+2026-11-02 14:07:27.9443|ERROR|ASP.global_asax|Stack Trace:    at ASP.global_asax.Application_PreSendRequestHeaders() in d:\Globaleauction\SIgnalRBHEL\Global.asax:line 6
+2026-11-02 14:07:27.9760|ERROR|ASP.global_asax|Error inside Application_Error
+2026-11-02 14:08:46.0580|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|Error Message: WebSockets is unsupported in the current application configuration. To enable this, set the following configuration switch in Web.config:
+<system.web>
+  <httpRuntime targetFramework="4.5" />
+</system.web>
+For more information, see http://go.microsoft.com/fwlink/?LinkId=252465.
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|Error Type: System.InvalidOperationException
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|File Name: 
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|Method Name: 
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|Line Number: 0
+2026-11-02 14:08:46.1985|ERROR|ASP.global_asax|Stack Trace:    at System.Web.Util.SynchronizationContextUtil.ValidateMode(SynchronizationContextMode currentMode, SynchronizationContextMode requiredMode, String specificErrorMessage)
+   at System.Web.HttpContext.AcceptWebSocketRequest(Func`2 userFunc, AspNetWebSocketOptions options)
+   at Microsoft.AspNet.SignalR.Transports.WebSocketTransport.AcceptWebSocketRequest(Func`2 callback)
+   at Microsoft.AspNet.SignalR.PersistentConnection.ProcessRequestPostGroupRead(HostContext context, String groupsToken)
+   at Microsoft.AspNet.SignalR.TaskAsyncHelper.FromMethod[T1,T2,T3,TResult](Func`4 func, T1 arg1, T2 arg2, T3 arg3)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Mapping.MapMiddleware.<Invoke>d__3.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContextStage.<RunApp>d__7.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.IntegratedPipelineContext.<DoFinalWork>d__12.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at Microsoft.Owin.Host.SystemWeb.IntegratedPipeline.StageAsyncResult.End(IAsyncResult ar)
+   at System.Web.HttpApplication.AsyncEventExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-02 14:08:46.2771|ERROR|ASP.global_asax|Error inside Application_Error

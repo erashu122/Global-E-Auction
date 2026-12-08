@@ -1,0 +1,26 @@
+2026-11-12 12:40:07.3633|INFO|_Default|default page postback
+2026-11-12 12:40:23.8415|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|File Name: 
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|Method Name: 
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|Line Number: 0
+2026-11-12 12:40:23.8486|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-12 12:40:49.0153|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|Error Message: Object reference not set to an instance of an object.
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|Error Type: System.NullReferenceException
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|File Name: d:\Globaleauction\SIgnalRBHEL\CreateSubEvent.aspx.cs
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|Method Name: Page_PreInit
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|Line Number: 22
+2026-11-12 12:40:49.0382|ERROR|ASP.global_asax|Stack Trace:    at CreateSubEvent.Page_PreInit(Object sender, EventArgs e) in d:\Globaleauction\SIgnalRBHEL\CreateSubEvent.aspx.cs:line 22
+   at System.Web.UI.Page.OnPreInit(EventArgs e)
+   at System.Web.UI.Page.PerformPreInit()
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)

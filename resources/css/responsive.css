@@ -1,0 +1,199 @@
+@media (max-width:  576px){
+	.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+  overflow-x: hidden;
+  transition: 0.5s;
+}
+    #bidpan{
+        overflow:auto;
+    }
+	#header-inner {
+	display: flex;
+}
+#header {
+	padding: 0px 15px 10px 15px;
+}
+#header #header-inner {
+	background-size: contain;
+	height: 100%;
+	border-bottom: none;
+}
+#header #header-inner #quick li {
+	margin-bottom: 5px;
+}
+#content #left #menu {
+	margin: 5px 10px 0 10px;
+}
+#content {
+	background-size: 100%;
+	background: none;
+}
+#content #left #date-picker {
+	margin: 5px 10px 0 10px;
+}
+#content #left {
+	width: 100%;
+	position: relative;
+	height: 41px;
+	overflow: hidden;
+	transition: 0.5s;
+}
+/*#content #left:hover {
+	height: 100%;
+}*/
+#content #right{
+	margin: 0;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+#content #left #menu {
+	margin: 0;
+	padding: 0px 15px;
+}
+#content div.box table th.selected {
+	padding: 10px;
+}
+#content div.box div.table {
+	padding: 10px;
+}
+#content div.box div.pagination div.results{
+text-align: left;
+float: initial;
+display: block;
+margin: auto;
+width: max-content;
+}
+.pager {
+	display: block;
+	margin: auto !important;
+	width: max-content;
+	float: initial !important;
+	clear: both;
+	padding-top: 10px !important;
+	height: initial;
+}
+#content div.box div.action {
+	width: 100%;
+	display: flex;
+}
+#content div.box div.action div.button {
+	margin-top: 0px;
+}
+#content div.box div.action {
+	width: max-content;
+	display: flex;
+	float: initial;
+	margin: auto;
+	padding-top: 20px;
+}
+#content div.box img.right {
+	margin: 10px 0 10px 10px;
+	border: none;
+	float: initial;
+	width: 100%;
+	margin: 0;
+	/* border: 2px solid #376ea5; */
+	border-radius: 5px;
+	box-shadow: 0 3px 1px -2px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.14),0 1px 5px 0 rgba(0,0,0,.12);
+	margin-bottom: 10px;
+}
+div.form div.fields div.field div.label {
+	position: initial;
+	display: block;
+	padding: 0;
+	margin-bottom: 5px;
+}
+div.form div.fields div.field div.input {
+	margin: 0;
+}
+div.form div.fields div.field div.select {
+	margin: 0;
+	width: 100% !important;
+}
+div.form div.fields div.field div.textarea {
+	margin: 0;
+	width: 100% !important;
+}
+div.form div.fields div.field div.input input.date {
+	width: 90%;
+}
+div.form div.fields div.field div.input input.small {
+	width: 49%;
+}
+div.form div.fields div.field div.select a.ui-selectmenu {
+	color: #565656;
+	text-decoration: none;
+	width: 94% !important;
+}
+div.form div.fields div.field div.checkboxes {
+	margin: 0;
+	padding: 0;
+}
+div.form div.fields div.field div.radios {
+	margin: 0;
+	padding: 0;
+}
+div.form div.fields div.field div.input-file input {
+	width: calc(93% - 26px) !important;
+}
+div.form div.fields div.field div.textarea {
+	margin: 0;
+	width: 99% !important;
+}
+div.form div.fields div.buttons {
+	padding-top: 10px;
+	margin: 0;
+}
+
+#content div.box-left {
+	width: 100%;
+}
+#content div.box-right {
+	width: 100%;
+}
+#colors-switcher {
+	z-index: 99;
+}
+#header #header-inner #quick ul {
+	left: 0;
+	width: min-content;
+}
+#header #header-inner #quick li ul li {
+    border-bottom: 1px solid #dddddd;
+    width: max-content;
+}
+#header #header-inner #quick li ul li a{
+	width: max-content;
+}
+#footer p {
+	margin: auto;
+	display: block;
+	width: max-content;
+}
+#box-left-forms div.form div.fields div.field div.textarea {
+	margin: 0;
+	width: 93% !important;
+}
+#content div.box table {
+	border: 1px solid #ced4da;
+}
+.Formobile{
+	display: block !important;
+}
+.OpenButton{
+	display:block; margin-left: auto; margin-right: 15px
+}
+.Closebtn{
+	display:block; margin-left: auto;
+}
+}
+
+.Formobile{
+	display: none;
+}

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sale Intimation Letter - BHEL SIM 26034</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; color: #111; line-height: 1.8; }
+  .page { max-width: 850px; margin: 0 auto 40px; padding: 35px 45px; box-sizing: border-box; }
+  .page + .page { page-break-before: always; }
+  h1 { font-size: 20px; text-align: center; margin-bottom: 25px; }
+  h2 { font-size: 16px; margin-top: 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  td, th { border: 1px solid #444; padding: 7px 9px; vertical-align: top; }
+  .no-border td { border: 0; padding: 2px 0; }
+  .bullet { margin: 5px 0 5px 20px; }
+  .signature { margin-top: 28px; }
+  @media print {
+    body { margin: 0; }
+    .page { min-height: 100vh; margin: 0; }
+  }
+    .page {
+        margin: 0 auto;
+        padding: 25px 35px;
+        box-sizing: border-box;
+    }
+
+    .page-break {
+        page-break-before: always;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .h1-report {
+        table-layout: fixed;
+        width: 100%;
+    }
+
+        .h1-report th,
+        .h1-report td {
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+    
+
+   
+
+
+    .header-line {
+        border: 0;
+        border-top: 3px solid #2365a5;
+        margin: 5px 0 20px;
+    }
+
+</style>
+</head>
+<body>
+
+    <section class="page">
+        <table width="100%" border="0" cellpadding="0" cellspacing="0"
+               style="width:100%; border:0; border-collapse:collapse;">
+            <tr>
+                <td width="20%" align="left" valign="middle"
+                    border="0" style="border:0; padding:0;">
+                    <img src="resources/images/logo.png" width="90" height="70" />
+                </td>
+
+                <td width="60%" align="center" valign="middle"
+                    height="80"
+                    style="border:0; padding:0; vertical-align:middle; text-align:center;">
+
+                    <h2 style="font-size:18px;font-weight:600; margin:0; padding:0;">
+                        SALE INTIMATION LETTER
+                    </h2>
+
+                </td>
+
+                <td width="20%" align="right" valign="middle"
+                    border="0" style="border:0; padding:0;">
+                    <img src="img/bhel.png" width="90" height="70" />
+                </td>
+            </tr>
+        </table>
+
+        <hr class="header-line" />
+
+        <p><strong>To,</strong></p>
+        <p>M/s. {{CompanyName}}<br>{{city}}, {{state}}<br>Email ID: {{Email}}</p>
+
+        <p><strong>Subject: Confirmation of {{BidRank}} Bid – {{AuctionType}} Auction</strong></p>
+
+        <p>Dear Sir,</p>
+        <p>Greetings of the Day!</p>
+
+        <p>We are pleased to inform you that M/s. {{CompanyName}} has declared as the {{BidRank}} (Highest) Bidder in the Forward Auction conducted on behalf of Bharat Heavy Electricals Limited (BHEL), Bhopal held on Date: {{Date}}</p>
+
+        <h2>Auction Details:</h2>
+        <p><strong>Event Name:</strong> {{Item}},</p>
+        <table class="h1-report" style="margin-top:10px">
+
+            <!-- Title -->
+            <thead>
+                <tr>
+                    <th colspan="10" class="report-title">
+                        {{BidRank}} Report
+                    </th>
+                </tr>
+
+                <!-- Column Headers -->
+                <tr class="header">
+                    <th class="sl-no">
+                        SL<br>No.
+                    </th>
+
+                    <th class="auction-no">
+                        Auction<br>No.
+                    </th>
+
+                    <th class="item-col">
+                        Item
+                    </th>
+
+                    <th class="quantity">
+                        Quantity
+                    </th>
+
+                    <th class="uom">
+                        UOM
+                    </th>
+
+                    <th class="start-bid">
+                        Start<br>Bid/Unit<br>(RS)
+                    </th>
+
+                    <th class="highest-bid">
+                        Highest<br>Bid/Unit<br>(RS)
+                    </th>
+
+                    <th class="company-col">
+                        Company
+                    </th>
+
+                    <th class="contact">
+                        Contact No.
+                    </th>
+
+                    <th class="email-col">
+                        Email ID
+                    </th>
+                </tr>
+            </thead>
+
+            <!-- Data -->
+            <tbody>
+                <tr>
+
+                    <td class="center">
+                        1
+                    </td>
+
+                    <td class="center">
+                        <strong>{{EventNo}}</strong>
+                    </td>
+
+                    <td class="item">
+                        {{Item}}
+                    </td>
+
+                    <td class="center">
+                        <strong>{{Quantity}}</strong>
+                    </td>
+
+                    <td class="center">
+                        <strong>{{Unit}}</strong>
+                    </td>
+
+                    <td class="center">
+                        <strong>{{startprice}}</strong>
+                    </td>
+
+                    <td class="center">
+                        <strong>{{finalPrice}}</strong>
+                    </td>
+
+                    <td class="company">
+                        {{CompanyName}}
+                    </td>
+
+                    <td class="center">
+                        <strong>{{Mobile}}</strong>
+                    </td>
+
+                    <td class="email">
+                        {{Email}}
+                    </td>
+
+                </tr>
+            </tbody>
+
+        </table>
+    </section>
+    <style>
+        body {
+            margin: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+        }
+
+        .h1-report {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            font-size: 14px;
+        }
+
+            .h1-report th,
+            .h1-report td {
+                border: 1px solid #222;
+                padding: 8px;
+                vertical-align: middle;
+            }
+
+            /* Report title */
+            .h1-report .report-title {
+                background: #e2efda;
+                color: #000;
+                font-size: 20px;
+                font-weight: bold;
+                text-align: left;
+                padding: 5px 8px;
+            }
+
+            /* Header */
+            .h1-report thead tr.header th {
+                background: #1f4e78;
+                color: white;
+                font-weight: bold;
+                text-align: center;
+                vertical-align: middle;
+            }
+
+            /* Body */
+            .h1-report tbody td {
+                background: #fff;
+                color: #000;
+            }
+
+        .center {
+            text-align: center;
+        }
+
+        .item {
+            text-align: left;
+            font-weight: bold;
+            line-height: 1.35;
+        }
+
+        .company {
+            text-align: center;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+
+        .email {
+            text-align: center;
+            font-weight: bold;
+            word-break: break-word;
+        }
+
+        /* Column widths */
+        .sl-no {
+            width: 4%;
+        }
+
+        .auction-no {
+            width: 5.5%;
+        }
+
+        .item-col {
+            width: 18%;
+        }
+
+        .quantity {
+            width: 7%;
+        }
+
+        .uom {
+            width: 7%;
+        }
+
+        .start-bid {
+            width: 8.5%;
+        }
+
+        .highest-bid {
+            width: 9%;
+        }
+
+        .company-col {
+            width: 12%;
+        }
+
+        .contact {
+            width: 10.5%;
+        }
+
+        .email-col {
+            width: 18.5%;
+        }
+    </style>
+
+
+    <section class="page">
+
+        <h2>1. BHEL Security Deposit requirement before issue of Sale order.</h2>
+        <p>You are hereby requested to deposit the Security Deposit of Rs. {{BalanceAmount}}/-, calculated as follows:</p>
+
+        <table style="margin-top:10px">
+            <tr><td>Material Value</td><td>₹ {{TotalAmount}}/-</td></tr>
+            <tr><td>Security Deposit @ 10%</td><td>₹ {{Sdeposit}}/-</td></tr>
+            <tr><td>GST @ 18% on Security Deposit</td><td>₹ {{GSTAmount}}/-</td></tr>
+            <tr><td>Total Security Deposit</td><td>₹ {{SCTamount}}/-</td></tr>
+            <tr><td>Less: EMD</td><td>₹ {{EMDdeposit}}/-</td></tr>
+            <tr><td><strong>Balance Security Deposit Payable</strong></td><td><strong>₹ {{BalanceAmount}}/-</strong></td></tr>
+            <tr><td>Payment deadline</td><td>{{PaymentDate}}</td></tr>
+        </table>
+
+        <p>As per the applicable Auction Terms &amp; Conditions, you are requested to deposit the Security Deposit, directly into the designated BHEL bank account, within 4 working days (by {{PaymentDate}}) from the date of this communication.</p>
+
+        <p>After making the payment towards the total Security Deposit, the successful bidder is required to submit the payment details, including UTR No., Deposit Amount, Date of Payment, etc., against the allotted lot, as per the Special Terms &amp; Conditions of the E-Auction.</p>
+    </section>
+    <section class="page">
+        <h2>BHEL Account Details for Security Deposit:</h2>
+        <table>
+            <tr><td>Name of Bank</td><td>State Bank of India</td></tr>
+            <tr><td>Branch</td><td>HET Piplani, Bhopal – 462021 (MP)</td></tr>
+            <tr><td>Account Type</td><td>Current Account</td></tr>
+            <tr><td>Account Name</td><td>Bharat Heavy Electricals Limited (BHEL)</td></tr>
+            <tr><td>Account No.</td><td>30855948540</td></tr>
+            <tr><td>IFSC Code</td><td>SBIN0000519</td></tr>
+            <tr><td>MICR Code</td><td>462002011</td></tr>
+            <tr><td>PAN No.</td><td>AAACB4146P</td></tr>
+        </table>
+
+        <h2>2. Global e-Auction Service Fee – Payable to Global e-Auction</h2>
+
+        <p>Further, as per the BHEL Auction Catalogue / applicable Auction Terms &amp; Conditions, the successful H1 bidder is required to pay Global e-Auction's service fee @ 1.2% of the total Bid Value, plus applicable GST.</p>
+
+        <p>For the present auction, the service fee calculation is as follows:</p>
+
+        <table style="margin-top:10px">
+            <tr><td>Total Bid Value</td><td>₹ {{TotalAmount}}/-</td></tr>
+            <tr><td>Global e-Auction Service Fee @ 1.2%</td><td>₹ 2,810.4/-</td></tr>
+            <tr><td>GST @ 18% on GEA Service Fee</td><td>₹ 505.87/-</td></tr>
+            <tr><td><strong>Total Amount to be Deposited</strong></td><td><strong>₹ 3,316.27/-</strong></td></tr>
+        </table>
+
+        <p>This amount is required to be deposited into the designated Global e-Auction bank account.</p>
+        <p>The Global e-Auction bank account details are provided in the Auction Catalogue attached with the mail.</p>
+
+        <p>The bidder shall ensure that the Security Deposit is deposited within the stipulated time. Failure to deposit the required amount within the prescribed timeline shall be dealt with as per the applicable terms and conditions of the E-Auction.</p>
+
+        <p>The Seller, i.e. BHEL, upon receipt of the Security Deposit (SD) amount as specified above, shall intimate the Service Provider, GEAP and provide confirmation for issuance of the Sale Order.</p>
+
+        <p>Please note that in case, you fail to make payment towards Security Deposit/ Material Value for any or all lots, your deposit is liable to be forfeited and/ or any action as deemed fit may be initiated against you.</p>
+
+        <div class="signature">
+            <p>Thanks &amp; Kind regards</p>
+            <p>
+                <strong>Ravi Kant</strong><br>
+                Mob:- 9582263207<br>
+                E-mail: operation@global-eauction.com
+            </p>
+
+            <p>
+                S-10, IInd Floor "Star City Mall", Mayur Palace<br>
+                Mayur Vihar-I, (Extn.) New Delhi-110091, India<br>
+                Telephone: +91-11-47087983
+            </p>
+
+            <p>
+                Web: www.globaleauction.com : For All Type of e-Auctions<br>
+                www.global-e-auction.com : For All Type of e-Auctions
+            </p>
+        </div>
+    </section>
+    <section class="page">
+        <p>www.globaleauctions.in : For Logistics and Bank e-Auctions</p>
+        <p>www.instituteforecommerce.com : For Imparting Training on e-Commerce</p>
+
+        <p><em>"Global e-Auction --- A team of professionals as pioneers of e-auctions since 2000"</em></p>
+    </section>
+</body>
+</html>

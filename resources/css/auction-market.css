@@ -1,0 +1,151 @@
+﻿.auction-market {
+    --auction-ink: var(--portal-ink, #1b3043);
+    --auction-muted: var(--portal-muted, #425669);
+    --auction-accent: var(--portal-accent, #243f58);
+    --auction-border: var(--portal-border, #bacbd7);
+    display: grid;
+    gap: 18px;
+    min-width: 0;
+    color: var(--auction-ink);
+    font: 1rem/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+.auction-heading {
+    grid-column: 1 / -1;
+    padding: clamp(22px, 4vw, 38px);
+    border: 1px solid #dce3f4;
+    border-inline-start: 4px solid #b78234;
+    border-radius: 16px;
+    background: var(--portal-active, #d6e5ef);
+    color: var(--auction-ink);
+}
+
+.auction-market .auction-heading h1 {
+    margin: 0 0 6px;
+    color: var(--auction-ink);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.04em;
+}
+
+.auction-market .auction-heading p { margin: 0; color: var(--auction-muted); }
+.auction-section {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--auction-border);
+    border-radius: 14px;
+    background: var(--portal-surface, #eaf0f4);
+    box-shadow: 0 2px 4px rgba(30, 41, 59, .04);
+}
+
+.auction-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--auction-border);
+}
+
+.auction-section-icon, .auction-empty > i {
+    display: grid;
+    flex: 0 0 40px;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 9px;
+    background: #eef1fa;
+    color: var(--auction-accent);
+}
+
+.auction-market .auction-section-heading h2 {
+    margin: 0 0 2px;
+    color: var(--auction-ink);
+    font-size: 1.125rem;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.auction-market .auction-section-heading p,
+.auction-market .auction-empty p {
+    margin: 0;
+    color: var(--auction-muted);
+    font-size: .875rem;
+}
+
+.auction-table-wrap { overflow-x: auto; }
+.auction-market .auction-grid {
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-collapse: collapse;
+    text-align: left;
+    font: .875rem/1.45 "Segoe UI", system-ui, sans-serif;
+}
+
+.auction-grid:has(th) { min-width: 730px; }
+.auction-market .auction-grid > tbody > tr > th,
+.auction-market .auction-grid > tbody > tr > td {
+    padding: 12px 14px;
+    border: 0;
+    border-bottom: 1px solid #e8edf4;
+    vertical-align: middle;
+}
+
+.auction-market .auction-grid > tbody > tr > th {
+    background: var(--portal-active, #d6e5ef);
+    color: var(--auction-ink);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.auction-market .auction-grid > tbody > tr:last-child > td { border-bottom: 0; }
+.auction-grid > tbody > tr:has(.auction-action-label):hover { background: #f8f9fd; }
+
+.auction-market .auction-grid a:has(.auction-action-label) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 38px;
+    padding: 6px 10px;
+    border: 1px solid #dbe2f2;
+    border-radius: 7px;
+    background: #f2f4fb;
+    color: #334688;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.auction-market .auction-grid a:has(.auction-action-label):hover { background: #e8edfb; }
+.auction-market a:focus-visible, .auction-table-wrap:focus-visible {
+    outline: 2px solid #4658a6;
+    outline-offset: -2px;
+}
+
+.auction-empty {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    min-height: 150px;
+    align-content: center;
+    padding: 12px;
+    text-align: center;
+}
+
+.auction-empty > i { margin-bottom: 5px; }
+.auction-market .auction-empty .auction-empty-title {
+    color: var(--auction-ink);
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+@media (min-width: 1040px) {
+    .auction-market:has(#live-auctions):has(.auction-section:first-of-type .auction-empty):has(.auction-section:last-of-type .auction-empty) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .auction-section-heading { padding: 14px; }
+}

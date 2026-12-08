@@ -1,0 +1,23 @@
+2026-11-07 15:01:00.6771|ERROR|ASP.global_asax|Unhandled Application Error
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|Error Message: The file '/register.aspx' does not exist.
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|Error Type: System.Web.HttpException
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|File Name: 
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|Method Name: 
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|Line Number: 0
+2026-11-07 15:01:00.7327|ERROR|ASP.global_asax|Stack Trace:    at System.Web.UI.Util.CheckVirtualFileExists(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.CreateInstanceFromVirtualPath(VirtualPath virtualPath, Type requiredBaseType, HttpContext context, Boolean allowCrossApp)
+   at System.Web.UI.PageHandlerFactory.GetHandlerHelper(HttpContext context, String requestType, VirtualPath virtualPath, String physicalPath)
+   at System.Web.HttpApplication.MaterializeHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+2026-11-07 15:03:04.2108|INFO|login|Login Page Start.
+2026-11-07 15:03:06.0577|INFO|login|Login Failed Due to Invalid ID : admin
+2026-11-07 15:03:06.4725|INFO|login|Login successfully------------admin
+2026-11-07 15:05:18.1961|ERROR|EMDtransaction|Input string was not in a correct format.
+2026-11-07 15:09:43.8579|ERROR|EMDtransaction|Input string was not in a correct format.
+2026-11-07 15:10:14.8589|ERROR|EMDtransaction|Unable to cast object of type '<>f__AnonymousType2`12[System.Int64,System.String,System.String,System.String,System.Decimal,System.DateTime,System.String,System.Decimal,System.Nullable`1[System.DateTime],System.String,System.String,System.String]' to type 'System.Data.DataRowView'.
+2026-11-07 15:12:16.0064|ERROR|EMDtransaction|Unable to cast object of type '<>f__AnonymousType0`12[System.Int64,System.String,System.String,System.String,System.Decimal,System.DateTime,System.String,System.Decimal,System.Nullable`1[System.DateTime],System.String,System.String,System.String]' to type 'System.Data.DataRowView'.
+2026-11-07 15:14:05.6180|ERROR|EMDtransaction|Unable to cast object of type '<>f__AnonymousType3`12[System.Int64,System.String,System.String,System.String,System.Decimal,System.DateTime,System.String,System.Decimal,System.Nullable`1[System.DateTime],System.String,System.String,System.String]' to type 'System.Data.DataRowView'.

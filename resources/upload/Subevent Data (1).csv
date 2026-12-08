@@ -1,0 +1,22 @@
+SubEventName,Location,SubEvent Type,Rule,Serial No,StartVal,MinIncrement,Start On,End On,Specification,Details
+Event 1,Noida,Timed Auction,123,1,10000,1000,23-09-2015 12:00,23-09-2015 12:03,assdfd,qwerty
+Event 2,Noida,Timed Auction,123,2,12000,1500,23-09-2015 12:03,23-09-2015 12:06,assdfd,qwerty
+Event 3,Noida,Timed Auction,123,3,14000,2000,23-09-2015 12:06,23-09-2015 12:09,assdfd,qwerty
+Event 4,Noida,Timed Auction,123,4,16000,2500,23-09-2015 12:09,23-09-2015 12:12,assdfd,qwerty
+Event 5,Noida,Timed Auction,123,5,18000,3000,23-09-2015 12:12,23-09-2015 12:15,assdfd,qwerty
+Event 6,Noida,Timed Auction,123,6,20000,3500,23-09-2015 12:15,23-09-2015 12:18,assdfd,qwerty
+Event 7,Noida,Timed Auction,123,7,22000,4000,23-09-2015 12:18,23-09-2015 12:21,assdfd,qwerty
+Event 8,Noida,Timed Auction,123,8,24000,4500,23-09-2015 12:21,23-09-2015 12:24,assdfd,qwerty
+Event 9,Noida,Timed Auction,123,9,26000,5000,23-09-2015 12:24,23-09-2015 12:27,assdfd,qwerty
+Event 10,Noida,Timed Auction,123,10,28000,5000,23-09-2015 12:27,23-09-2015 12:30,assdfd,qwerty
+Event 11,Noida,Timed Auction,123,11,30000,5000,23-09-2015 12:30,23-09-2015 12:33,assdfd,qwerty
+Event 12,Noida,Timed Auction,123,12,32000,5000,23-09-2015 12:33,23-09-2015 12:36,assdfd,qwerty
+Event 13,Noida,Timed Auction,123,13,34000,5000,23-09-2015 12:36,23-09-2015 12:39,assdfd,qwerty
+Event 14,Noida,Timed Auction,123,14,36000,5000,23-09-2015 12:39,23-09-2015 12:42,assdfd,qwerty
+Event 15,Noida,Timed Auction,123,15,38000,5000,23-09-2015 12:42,23-09-2015 12:45,assdfd,qwerty
+Event 16,Noida,Timed Auction,123,16,40000,5000,23-09-2015 12:45,23-09-2015 12:48,assdfd,qwerty
+Event 17,Noida,Timed Auction,123,17,42000,5000,23-09-2015 12:48,23-09-2015 12:51,assdfd,qwerty
+Event 18,Noida,Timed Auction,123,18,44000,5000,23-09-2015 12:51,23-09-2015 12:54,assdfd,qwerty
+Event 19,Noida,Timed Auction,123,19,46000,5000,23-09-2015 12:54,23-09-2015 12:57,assdfd,qwerty
+Event 20,Noida,Timed Auction,123,19,48000,5000,23-09-2015 12:57,23-09-2015 13:00,assdfd,qwerty
+,,,,,,,,,,
